@@ -3,6 +3,28 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-11-28 — X sweep 2026-11-05 to 11-28
+
+- **Sources covered:** X posts and replies 2026-11-05 to 2026-11-28 (profile Posts and Replies
+  tabs, 10 items). Bearblog, GitHub repos and gists, Hacker News, and talks: nothing new since
+  2026-11-07. Posts from 2026-11-29 and 30 come in a top-up before the 2026.12 release.
+- **Added:** 2 ideas. The collection now has 205 ideas (146 practice, 59 view).
+  - [Let an agent turn public data into a game map you can browse](ideas/2026-11-26-turn-public-data-into-a-game-map.md)
+    (practice)
+  - [A whole country as a digital twin](ideas/2026-11-27-a-country-as-a-digital-twin.md) (view)
+- **Changed:** [Build a bespoke app in a weekend by only talking to Claude](ideas/2026-11-01-hackertube-weekend-app.md)
+  gets two sources in `also` and a Context line on the TristanTube viewer.
+- **Superseded:** none.
+- **Not added:** four replies with no idea (praise of other people's work, a space-habitat aside,
+  a one-word reply).
+
+### Checklist impact
+
+No change to [checklist.md](checklist.md) with this sweep.
+
+- `2026-11-26-turn-public-data-into-a-game-map`: none: task-level.
+- `2026-11-27-a-country-as-a-digital-twin`: none: view.
+
 ## 2026-11-16 — recommend by the cost seen, a "retired" outcome (no new ideas)
 
 - **Why:** two field reports from one real revisit (issues 10 and 11). The review graded each gap

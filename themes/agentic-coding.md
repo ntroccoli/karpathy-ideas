@@ -4,14 +4,15 @@
 
 Coding with agents: workflows, IDEs, review, vibe coding vs agentic engineering.
 
-59 ideas, newest first.
+60 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://x.com/karpathy/status/2056753169888334312), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 51, newest first.
+Ways of working you can apply. 52, newest first.
 
+- 2026-11-26 · [Let an agent turn public data into a game map you can browse](../ideas/2026-11-26-turn-public-data-into-a-game-map.md) — An agent can join dozens of public datasets on one grid and show them in a game's terms, which makes dry statistics fun to explore. *(Anthropic period)*
 - 2026-11-01 · [Build a bespoke app in a weekend by only talking to Claude](../ideas/2026-11-01-hackertube-weekend-app.md) — Hand a data task to cheap models in bulk and let a strong model build and deploy the app, so only keys, domain and server stay manual. *(Anthropic period)*
 - 2026-09-12 · [Show big codebases as spatial maps, not file lists](../ideas/2026-09-12-codebases-as-spatial-maps.md) — Large software is an invisible structure; code explorers could cluster modules in space and show public interfaces, private parts and live diffs.
 - 2026-08-20 · [Agents make old software abstractions optional](../ideas/2026-08-20-tear-down-abstractions-with-agents.md) — Many abstractions exist because people had limited attention; agents can do the checks, so a plain spec may compile down and frameworks become an IR.

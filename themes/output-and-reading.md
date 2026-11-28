@@ -4,12 +4,15 @@
 
 Output formats, simplified English, HTML, diagrams, reading with LLMs.
 
-18 ideas, newest first.
+19 ideas, newest first.
+
+*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://x.com/karpathy/status/2056753169888334312), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 18, newest first.
+Ways of working you can apply. 19, newest first.
 
+- 2026-11-26 · [Let an agent turn public data into a game map you can browse](../ideas/2026-11-26-turn-public-data-into-a-game-map.md) — An agent can join dozens of public datasets on one grid and show them in a game's terms, which makes dry statistics fun to explore. *(Anthropic period)*
 - 2026-10-02 · [Make model output easier to understand, from STE to video](../ideas/2026-10-02-make-model-outputs-easy-to-understand.md) — To follow what LLMs produce, ask for controlled English, then diagrams, then HTML pages, then custom explainer videos, each easier to take in.
 - 2026-09-12 · [Show big codebases as spatial maps, not file lists](../ideas/2026-09-12-codebases-as-spatial-maps.md) — Large software is an invisible structure; code explorers could cluster modules in space and show public interfaces, private parts and live diffs.
 - 2026-04-02 · [Convert books and PDFs with an agent, in chunks](../ideas/2026-04-02-convert-documents-with-an-agent.md) — For good results with long documents, use EPUB over PDF, convert with an agent, and summarise chapter by chapter with book context.

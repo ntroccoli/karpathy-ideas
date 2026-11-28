@@ -7,6 +7,76 @@ Summaries and Apply steps are our own words under CC BY 4.0 (Apply steps transla
 
 ---
 
+Date: 2026-11-27 · Kind: view · Source: https://x.com/karpathy/status/2126347015198302437 · Themes: agent-native-software, ai-progress · Status: current
+
+# A whole country as a digital twin
+
+Karpathy replied to a team that built an India version of his US data map, with 3D terrain and a
+time slider. He said the idea behind it is one he has been obsessed with: the digital twin. A
+digital twin is a dynamic virtual model of a physical object or system. His example is a
+factory. Here the system is a whole country, assembled from public
+datasets. Our reading: he sees these data maps as early, playful steps toward such a model, not
+only as games. He did not say how it should be kept up to date or used.
+
+## In his words
+
+> "the idea that i've been obsessed with is that of a "digital twin""
+> — Andrej Karpathy, 2026-11-27
+
+## Context
+
+- A reply on 2026-11-27, the day after his US map post:
+  [Let an agent turn public data into a game map you can browse](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-26-turn-public-data-into-a-game-map.md).
+- The India version used 21 public datasets on 20 km hex tiles.
+
+---
+
+Date: 2026-11-26 · Kind: practice · Source: https://x.com/karpathy/status/2125779541952246039 · Themes: agentic-coding, output-and-reading · Status: current · Anthropic period
+
+# Let an agent turn public data into a game map you can browse
+
+Karpathy asked Claude to fill a Civilization-style map with real data about the United States.
+Opus 5.5 downloaded and parsed 31 public sources, such as the Census, BLS, NOAA and USGS.
+It placed elevation, land cover, GDP, jobs, plants, ports, parks and more on one hex grid of
+25 km cells. Each number then got a game meaning: gold is GDP, a city's districts are its real
+industries, and its citizens are its real workforce. Wonders follow published rules, for example
+national parks by visitor numbers. The site has 19 map lenses, a view for 524 metro areas, and
+an explorer that shows any county column as a table and a scatter plot linked to the map. The
+run took about seven hours and 45,000 lines of code. Claude left out a few states and
+territories. He does not know where the project goes next, but finds it fun to browse.
+
+## In his words
+
+> "The data is converted into Civilization language, e.g. Gold yield is GDP."
+> — Andrej Karpathy, 2026-11-26
+
+## Apply
+
+Our reading: all steps below go further than the idea itself.
+
+- Pick a familiar game or interface as the language for dry data, and ask the agent to map each
+  column to one of its terms.
+- Ask for one shared grid or key that every source is joined on, so the views stay linked.
+- Ask the agent to choose special items by a stated, published rule, and to show that rule.
+- After the run, list what the agent left out (he found missing states) before you publish.
+- Put the source link on the page, as his "?" button does.
+
+## Context
+
+- He built it in the Claude Code desktop app with Opus 5.5 at medium effort and ultracode
+  turned on. In a reply he says it ran on his regular subscription, and it used about half of
+  his weekly limit.
+- Within two days other people built versions for France and India. Asked whether anyone was
+  building a China version, he answered at least 50 people, judging by his quote posts.
+- His broader interest here is a digital twin of a whole country:
+  [A whole country as a digital twin](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-27-a-country-as-a-digital-twin.md).
+- Related: [Test frontier models with a large creative job](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-08-02-big-budget-creative-test-for-models.md)
+  (custom worlds and games on demand) and
+  [Build a bespoke app in a weekend by only talking to Claude](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-hackertube-weekend-app.md).
+- Site: karpathy.ai/usaciv.
+
+---
+
 Date: 2026-11-04 · Kind: view · Source: https://x.com/karpathy/status/2118048337018712423 · Themes: ai-progress · Status: current
 
 # How you could have predicted LLMs from the 1970s
@@ -56,6 +126,9 @@ about one million Opus tokens. He also published the data so others can rebuild.
   [fewer bits](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-shorter-prompts-fewer-bits.md).
 - He first posted it on his blog on 2026-10-31 ([HackerTube](https://karpathy.bearblog.dev/hacker-tube/)).
   The site has recommendations without accounts, keyboard shortcuts and a data export.
+- On 2026-11-07 he built a second viewer, TristanTube, from Tristan's published list of top
+  YouTube channels (about 47,000 videos, with a TV mode). He says Claude Code one-shotted it in
+  three minutes from a one-sentence prompt.
 
 ---
 
