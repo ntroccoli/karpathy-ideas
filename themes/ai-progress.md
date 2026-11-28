@@ -35,7 +35,7 @@ Ways of working you can apply. 18, newest first.
 
 How he sees the field: context, not steps. 34, newest first.
 
-- 2026-11-27 · [A whole country as a digital twin](../ideas/2026-11-27-a-country-as-a-digital-twin.md) — He is drawn to digital twins, live virtual models of real systems, built here for an entire country from public data. *(view)*
+- 2026-11-27 · [A whole country as a digital twin](../ideas/2026-11-27-a-country-as-a-digital-twin.md) — Commenting on others' country maps, he says he is drawn to digital twins, live software models of real systems, at the scale of a country. *(view)*
 - 2026-11-04 · [How you could have predicted LLMs from the 1970s](../ideas/2026-11-04-predicting-llms-from-the-1970s.md) — Getting AI right in 1970 needs a chain of six leaps from digital work to scaling laws, and a bet against hand-programmed robots. *(view)*
 - 2026-04-10 · [Big labs' roadmaps are predictable, which leaves room for startups](../ideas/2026-04-10-lab-roadmaps-leave-room-for-startups.md) — AI labs focus on a clear set of products; promising ideas they drop are a gap that a careful startup can fill. *(view)*
 - 2026-04-10 · [LLM simulators are the tractable form of brain upload](../ideas/2026-04-10-llm-simulators-as-brain-upload.md) — A lossy "upload" of a person, built by finetuning an LLM on long interviews, is much nearer than scanning brains; he calls it possible, odd and dystopian. *(view)*

@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2126347015198302437
 also: []
 themes: [agent-native-software, ai-progress]
-summary: He is drawn to digital twins, live virtual models of real systems, built here for an entire country from public data.
+summary: Commenting on others' country maps, he says he is drawn to digital twins, live software models of real systems, at the scale of a country.
 status: current
 superseded_by:
 anthropic: false
@@ -16,9 +16,9 @@ kind: view
 
 Karpathy replied to a team that built an India version of his US data map, with 3D terrain and a
 time slider. He said the idea behind it is one he has been obsessed with: the digital twin. A
-digital twin is a dynamic virtual model of a physical object or system. His example is a
-factory. Here the system is a whole country, assembled from public
-datasets. Our reading: he sees these data maps as early, playful steps toward such a model, not
+digital twin is a live software model of something real, which changes as its subject does; his
+example is a factory. In this case the subject is a whole country, assembled by the India team
+from public datasets. Our reading: he sees these data maps as early, playful steps toward such a model, not
 only as games. He did not say how it should be kept up to date or used.
 
 ## In his words

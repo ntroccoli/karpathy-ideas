@@ -17,11 +17,12 @@ kind: practice
 Karpathy asked Claude to fill a Civilization-style map with real data about the United States.
 Opus 5.5 downloaded and parsed 31 public sources, such as the Census, BLS, NOAA and USGS.
 It placed elevation, land cover, GDP, jobs, plants, ports, parks and more on one hex grid of
-25 km cells. Each number then got a game meaning: gold is GDP, a city's districts are its real
-industries, and its citizens are its real workforce. Wonders follow published rules, for example
-national parks by visitor numbers. The site has 19 map lenses, a view for 524 metro areas, and
-an explorer that shows any county column as a table and a scatter plot linked to the map. The
-run took about seven hours and 45,000 lines of code. Claude left out a few states and
+25 km cells. Each number then got a game meaning: gold stands for GDP, the buildings of a city
+show what its economy does best, and its people show what jobs its residents hold. Special sites
+are picked by fixed public criteria, such as how many people visit a park. The site has 19 map
+lenses, a view for 524 metro areas, and a tool that lists or plots any county figure and stays in
+sync with the map. The
+run took about seven hours and 45,000 lines of code. Claude chose to leave out a few states and
 territories. He does not know where the project goes next, but finds it fun to browse.
 
 ## In his words
@@ -37,7 +38,8 @@ Our reading: all steps below go further than the idea itself.
   column to one of its terms.
 - Ask for one shared grid or key that every source is joined on, so the views stay linked.
 - Ask the agent to choose special items by a stated, published rule, and to show that rule.
-- After the run, list what the agent left out (he found missing states) before you publish.
+- After the run, list what the agent left out (Claude chose to skip some states) before you
+  publish.
 - Put the source link on the page, as his "?" button does.
 
 ## Context
@@ -45,7 +47,7 @@ Our reading: all steps below go further than the idea itself.
 - He built it in the Claude Code desktop app with Opus 5.5 at medium effort and ultracode
   turned on. In a reply he says it ran on his regular subscription, and it used about half of
   his weekly limit.
-- Within two days other people built versions for France and India. Asked whether anyone was
+- Other people soon built versions for France and India. Asked whether anyone was
   building a China version, he answered at least 50 people, judging by his quote posts.
 - His broader interest here is a digital twin of a whole country:
   [A whole country as a digital twin](2026-11-27-a-country-as-a-digital-twin.md).

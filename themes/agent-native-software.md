@@ -47,7 +47,7 @@ Ways of working you can apply. 30, newest first.
 
 How he sees the field: context, not steps. 10, newest first.
 
-- 2026-11-27 · [A whole country as a digital twin](../ideas/2026-11-27-a-country-as-a-digital-twin.md) — He is drawn to digital twins, live virtual models of real systems, built here for an entire country from public data. *(view)*
+- 2026-11-27 · [A whole country as a digital twin](../ideas/2026-11-27-a-country-as-a-digital-twin.md) — Commenting on others' country maps, he says he is drawn to digital twins, live software models of real systems, at the scale of a country. *(view)*
 - 2026-06-23 · [The third LLM interface is a persistent teammate](../ideas/2026-06-23-claude-tag-third-llm-ux.md) — First the LLM was a website, then an app; the third form is a persistent, asynchronous teammate with org-wide tools and context. *(view, Anthropic period)*
 - 2026-04-10 · [Big labs' roadmaps are predictable, which leaves room for startups](../ideas/2026-04-10-lab-roadmaps-leave-room-for-startups.md) — AI labs focus on a clear set of products; promising ideas they drop are a gap that a careful startup can fill. *(view)*
 - 2025-11-12 · [One big neural net can replace a hand-written stack, if data and compute scale](../ideas/2025-11-12-one-neural-net-replaces-the-handwritten-stack.md) — In self-driving, sensor streams go into one network and controls come out; this scales with fleet data, not hand-built rules. *(view)*

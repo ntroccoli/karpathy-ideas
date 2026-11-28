@@ -41,4 +41,4 @@ about one million Opus tokens. He also published the data so others can rebuild.
   The site has recommendations without accounts, keyboard shortcuts and a data export.
 - On 2026-11-07 he built a second viewer, TristanTube, from Tristan's published list of top
   YouTube channels (about 47,000 videos, with a TV mode). He says Claude Code one-shotted it in
-  three minutes from a one-sentence prompt.
+  three minutes; asked for the prompt, he could only recall it roughly, as a short request.
