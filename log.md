@@ -3,6 +3,34 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-05 — the checklist argued against itself (no new ideas)
+
+- **Why:** we applied his [argue the opposite](ideas/2026-03-28-ask-llm-to-argue-the-opposite.md)
+  idea to the checklist itself. A fresh agent, given only the checklist, the idea files and the 16
+  field reports, argued against every item; we checked each claim against the reports and the
+  ideas. Of 17 items, 9 answered their strongest counter-case only in part. Several "failed" or
+  "stopped holding" reports came from an item applied to the wrong thing: B3 as a usage log, A4
+  graded by the peak of large packages, B7 applied to every ruling. One more case had no answer:
+  an agent can make a check pass by changing the check.
+- **Changed:** one or two sentences per item, each traced to an idea, the rest marked "Our
+  reading".
+  - A3: one strong model everywhere is not a gap without a measured cost or weak answer.
+  - A4: a large, high-stakes task is his exam case; judge the scope line on quick tasks.
+  - A6: where the sources fit in one context, give them whole; a compiled page is worth its
+    upkeep only where they do not.
+  - B1: his program.md names the judge file read-only. The item now asks whether an agent can
+    change the check it is judged by (changed tests, goldens, baselines, allow-lists, new skips),
+    and reads a check that suddenly passes as a reason to read the diff.
+  - B3: without performance work the question does not apply; a usage log is not the loop.
+  - B5: count reviews by an agent and by a person apart.
+  - B7: his case was one argument worked on for hours; measure the decisions of that weight.
+  - B8: his connect-your-tools idea pulls the other way; the two meet in an agent with scoped
+    credentials that has some of the three parts, not all.
+  - C3 stays as it is: no idea of his backs the counter-case.
+- **Checklist impact:** A3, A4, A6, B1, B3, B5, B7, B8 (no idea changed). On a revisit: re-check
+  B1 for checks an agent changed, and re-grade A3, A4, B3, B5 and B7 where the record graded them
+  on the cases above.
+
 ## 2026-11-28 — X sweep 2026-11-05 to 11-28
 
 - **Sources covered:** X posts and replies 2026-11-05 to 2026-11-28 (profile Posts and Replies

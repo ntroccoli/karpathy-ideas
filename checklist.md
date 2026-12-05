@@ -64,6 +64,8 @@ read [corrections.md](corrections.md) first.
    - Trade-off / when not: thinking models help most on hard math and code; for simple questions
      they only add waiting time. In a later reply he said the real choice is whether a question is
      important enough to wait for. Model names date fast; the habit does not depend on them.
+     Our reading: the idea asks that you know which model does each job; one strong model
+     everywhere is not a gap unless a measured cost or a weak answer comes with it.
 4. **Do requests state scope and depth?**
    - His idea: [models too agentic](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-08-09-models-too-agentic-state-stakes-and-scope.md):
      tuned models over-think simple questions and search the whole repo, so tell them the scope
@@ -73,7 +75,9 @@ read [corrections.md](corrections.md) first.
    - Ask: Do briefs and prompts name the files to read and the depth? Measure the share of recent
      briefs that do, and the searches and reads on tasks meant to be quick.
    - Trade-off / when not: the depth should match the stakes, from a quick look to thirty minutes
-     and certain. A model does not know which case applies, so the prompt must say it.
+     and certain. A model does not know which case applies, so the prompt must say it. A large,
+     high-stakes task is his exam case, where a deep run is expected. Our reading: judge the line
+     by the searches on quick tasks, not by the peak of large ones.
 5. **Where do lessons go?**
    - His idea: [system prompt learning](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-05-10-system-prompt-learning.md):
      a missing learning paradigm: after a task, the model reviews what happened and writes
@@ -109,7 +113,10 @@ read [corrections.md](corrections.md) first.
      pointers lead to files that exist, and do older files contradict newer decisions? Measure the
      stale pointers and the contradictions, as the knowledge-base idea's lint passes look for
      contradictions and gaps.
-   - Trade-off / when not: the wiki saves writing, not reading and thinking.
+   - Trade-off / when not: the wiki saves writing, not reading and thinking. Where the sources fit
+     in one context, he gives them whole
+     ([put the whole text in context](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-01-put-the-whole-text-in-context-not-rag.md)).
+     Our reading: a compiled page is worth its upkeep only where they do not.
 
 ## B. How it is built
 
@@ -118,13 +125,20 @@ read [corrections.md](corrections.md) first.
      agents loop well toward a checkable goal; describe the goal and the test, not the steps.
      Also [automate what you can verify](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-17-software-2-automates-what-you-can-verify.md):
      classic software automates what you can specify and trained models automate what you can
-     verify, so verifiability predicts where AI improves fastest.
+     verify, so verifiability predicts where AI improves fastest. Also
+     [program.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-06-program-md-is-the-research-org.md):
+     name the judge file read-only, so the agent cannot change the check it is judged by.
    - In a project: tasks and briefs that list steps but no "Done when" and no check an agent can
-     run.
+     run; an agent makes a check pass by changing the check: goldens regenerated, tests skipped,
+     baselines or allow-lists widened.
    - Ask: Does each task say when it is done? Measure the share of recent briefs or tasks with
-     "Done when" and a runnable check, and the tasks closed with no check run.
+     "Done when" and a runnable check, and the tasks closed with no check run. Can an agent change
+     the check it is judged by? Measure, in agent diffs, the changed tests, goldens, baselines and
+     allow-lists and the new skips, and which a person approved.
    - Trade-off / when not: creative, strategic and context-heavy tasks lag. Where no automatic
-     check exists, expect weak results and put human review there.
+     check exists, expect weak results and put human review there. Our reading of
+     [an LLM judge gets gamed](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-08-07-rlhf-is-just-barely-rl.md):
+     a check that suddenly passes is a reason to read the diff, not proof.
 2. **Are rules enforced by tools or only written in prose?**
    - His idea: [agents ignore style rules](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-21-agents-ignore-code-style-rules.md):
      coding agents copy-paste, bloat abstractions and skip style rules; hooks or review may be
@@ -148,7 +162,9 @@ read [corrections.md](corrections.md) first.
      kept or reverted. When was the headline number last measured? Measure its value and date.
    - Trade-off / when not: only where a result can be measured; he says you cannot loop on what
      you cannot evaluate. Agents implement ideas well but invent creative ones poorly. He weighs
-     each gain against the code it adds.
+     each gain against the code it adds. Our reading: without performance work, this question
+     does not apply. His loop is a fixed run that keeps or reverts each change on the number; a
+     log of usage is not one.
 4. **Can agents work alone for long stretches?**
    - His idea: [delegate long tasks](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-25-delegate-long-tasks-decompose-well.md):
      coding agents now run 30-minute tasks alone; gains come from clear specs, decomposition and
@@ -174,7 +190,9 @@ read [corrections.md](corrections.md) first.
    - In a project: agent changes merged on their summary; large patches no one reads.
    - Ask: Are diffs reviewed, and for what? Measure the share of merged changes with a review and
      what reviews found: wrong assumptions, bloat, unrelated edits. How large is a change handed to
-     review? Measure the lines per change.
+     review? Measure the lines per change. Count reviews by an agent and by a person apart: an
+     agent's review finds mistakes, but the person's understanding is what directs the next
+     change (understanding is the bottleneck).
    - Trade-off / when not: the caution is about code you care about. His autoresearch runs alone
      only where a metric checks each result. Short rules in CLAUDE.md did not fix the mistakes.
 6. **Are dependencies few and pinned?**
@@ -199,7 +217,9 @@ read [corrections.md](corrections.md) first.
    - Ask: Which big decisions were tested against the opposite case? Measure the design records
      with a counter-argument written down.
    - Trade-off / when not: decide yourself; the two cases are inputs, not a verdict. Ask for them
-     in fresh sessions, so the first does not bias the second.
+     in fresh sessions, so the first does not bias the second. His case was one argument he had
+     worked on for hours, not each ruling. Our reading: measure the decisions that took that much
+     work.
 8. **What may agents run and read?**
    - His idea: [agent security](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-16-agent-security-is-the-wild-west.md):
      prompt injection is like early computer viruses; risk peaks with local agents and with chat
@@ -225,7 +245,10 @@ read [corrections.md](corrections.md) first.
      is a few specific action types instead of any bash script, for example no shell for an agent
      that reads web pages. In his test, the hidden prompt worked only with explicit decoding hints.
      Our reading, as in B2: a deny that names the alternative costs the owner less than an ask on
-     routine work.
+     routine work. His
+     [connect your tools](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-12-28-aggressively-jit-your-work.md)
+     idea pulls the other way: tasks should need almost no manual steps. Our reading: the two meet
+     in an agent with scoped credentials that has some of the three parts, not all of them.
      Our addition (the Unicode standard; his post names no range): variation selectors are
      U+FE00-U+FE0F and U+E0100-U+E01EF; normal emoji use a single U+FE0F after a visible
      character and U+200D between emoji, so keep those and strip runs of selectors.
