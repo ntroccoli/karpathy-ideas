@@ -27,15 +27,18 @@ Newest first.
   - B8: his connect-your-tools idea pulls the other way; the two meet in an agent with scoped
     credentials that has some of the three parts, not all.
   - C3 stays as it is: no idea of his backs the counter-case.
-- **Checklist impact:** A3, A4, A6, B1, B3, B5, B7, B8 (no idea changed). On a revisit: re-check
-  B1 for checks an agent changed, and re-grade A3, A4, B3, B5 and B7 where the record graded them
-  on the cases above.
+  - Outside review fixes: Apply steps of ours that read as his are now labelled "Our reading"
+    in 51 idea files, two Context lines corrected (game map, HackerTube), one number of ours
+    removed (RSS reader).
+- **Checklist impact:** A3, A4, A6, B1, B3, B5, B7, B8 (no idea's claim changed). On a
+  revisit: re-check B1 for checks an agent changed, and re-grade A3, A4, B3, B5 and B7 where the
+  record graded them on the cases above.
 
 ## 2026-11-28 — X sweep 2026-11-05 to 11-28
 
 - **Sources covered:** X posts and replies 2026-11-05 to 2026-11-28 (profile Posts and Replies
   tabs, 10 items). Bearblog, GitHub repos and gists, Hacker News, and talks: nothing new since
-  2026-11-07. Posts from 2026-11-29 and 30 come in a top-up before the 2026.12 release.
+  2026-11-07. A top-up of 2026-11-29 to 12-05 found nothing new on X or Bearblog.
 - **Added:** 2 ideas. The collection now has 205 ideas (146 practice, 59 view).
   - [Let an agent turn public data into a game map you can browse](ideas/2026-11-26-turn-public-data-into-a-game-map.md)
     (practice)
