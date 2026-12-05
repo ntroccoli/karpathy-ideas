@@ -45,8 +45,8 @@ Our reading: all steps below go further than the idea itself.
 ## Context
 
 - He built it in the Claude Code desktop app with Opus 5.5 at medium effort and ultracode
-  turned on. In a reply he says it ran on his regular subscription, and it used about half of
-  his weekly limit.
+  turned on. In the post he says he has only about half of his weekly Claude quota left. In a
+  reply he says it ran on his regular subscription.
 - Other people soon built versions for France and India. Asked whether anyone was
   building a China version, he answered at least 50 people, judging by his quote posts.
 - His broader interest here is a digital twin of a whole country:

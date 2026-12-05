@@ -25,7 +25,7 @@ Karpathy reproduced GPT-2 level quality (CORE score) in nanochat on one 8xH100 n
 
 - Fix a target quality (a benchmark score), then measure time or cost to reach it. Use that as your tracking metric.
 - Measure real speedups end to end. Low precision may be slower when matrices are small.
-- Add changes one at a time and keep only those that improve the metric.
+- Our reading: add changes one at a time and keep only those that improve the metric.
 
 ## Context
 

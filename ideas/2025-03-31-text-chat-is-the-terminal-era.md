@@ -33,9 +33,9 @@ default), and later interactive video made by a diffusion model.
 
 - End a prompt with "Structure your response as HTML", then open the saved file in a browser.
 - Ask for a diagram, table, chart or infographic when a text answer gets long.
-- For a one-off task, ask for a throwaway UI, not a long list of command flags.
+- Our reading: for a one-off task, ask for a throwaway UI, not a long list of command flags.
 - Try "Present this as a slideshow" for material you must explain to other people.
-- Keep the HTML file in your project as the readable record of long research results.
+- Our reading: keep the HTML file in your project as the readable record of long research results.
 
 ## Context
 

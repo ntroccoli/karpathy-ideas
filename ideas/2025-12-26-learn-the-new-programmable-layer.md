@@ -23,8 +23,8 @@ In late December 2025 Karpathy said he had never felt so behind as a programmer.
 
 ## Apply
 
-- Pick one feature you do not use (hooks, subagents, skills, LSP) each week and wire it into a real task.
-- Keep short notes on what each feature does well and where it fails.
+- Our reading: pick one feature you do not use (hooks, subagents, skills, LSP) each week and wire it into a real task.
+- Our reading: keep short notes on what each feature does well and where it fails.
 - Treat agent output as fallible: plan for review and checks.
 - Re-test what agents can do about once a month. A view from a month ago can already be out of date.
 

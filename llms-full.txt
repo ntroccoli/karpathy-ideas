@@ -66,8 +66,8 @@ Our reading: all steps below go further than the idea itself.
 ## Context
 
 - He built it in the Claude Code desktop app with Opus 5.5 at medium effort and ultracode
-  turned on. In a reply he says it ran on his regular subscription, and it used about half of
-  his weekly limit.
+  turned on. In the post he says he has only about half of his weekly Claude quota left. In a
+  reply he says it ran on his regular subscription.
 - Other people soon built versions for France and India. Asked whether anyone was
   building a China version, he answered at least 50 people, judging by his quote posts.
 - His broader interest here is a digital twin of a whole country:
@@ -148,8 +148,8 @@ embarrassing.
 ## Apply
 
 - Start with the goal and the check, in a few lines. Add detail only where the output goes wrong.
-- Remove requirements that only restate what a good engineer would do anyway. Keep the ones
-  specific to this project, which a good engineer could not guess.
+- Our reading: remove requirements that only restate what a good engineer would do anyway.
+  Keep the ones specific to this project, which a good engineer could not guess.
 - When the model drifts, add one targeted line instead of a long rewrite.
 
 ## Context
@@ -505,10 +505,10 @@ slop. He expects the "10x engineer" gap to widen for people who master these wor
 
 ## Apply
 
-- Give candidates a multi-hour project, a free choice of agent tools, and a deployment target.
+- Our reading: give candidates a multi-hour project, a free choice of agent tools, and a deployment target.
 - Score the spec, the review notes, the tests and the security result, not only the final app.
 - Run a red-team agent against the result and ask the candidate to fix what it finds.
-- Ask them to explain a design choice the agent made and why they kept or changed it.
+- Our reading: ask them to explain a design choice the agent made and why they kept or changed it.
 
 ## Context
 
@@ -535,7 +535,7 @@ being apps. The old stack wrapped code around a conversion that the model can do
 - For a new idea, first try one prompt with a strong multimodal model before you design an app.
 - If a prototype is "one model call plus a loop", question whether it needs auth, a database
   and hosting at all.
-- Keep an app only where it adds what the model cannot: shared state, payments, private data,
+- Our reading: keep an app only where it adds what the model cannot: shared state, payments, private data,
   guarantees.
 
 ## Context
@@ -653,7 +653,7 @@ that the same tools can be used the other way.
 - Pick one public data source (a city council's agendas, a budget file) and ask an agent to
   summarise changes since last year, with page citations.
 - Have the agent diff two versions of a bill and list what changed in plain English.
-- Check each claim against the source text before you publish it.
+- Our reading: check each claim against the source text before you publish it.
 
 ## Context
 
@@ -889,7 +889,7 @@ own opinion, if you ask from several directions and stay alert to sycophancy.
 
 - After the LLM helps you strengthen an argument, send: "Now argue the strongest opposite
   case. Do not hold back."
-- Ask for both cases in fresh sessions, so the first chat does not bias the second.
+- Our reading: ask for both cases in fresh sessions, so the first chat does not bias the second.
 - Decide yourself. Treat the two outputs as inputs, not a verdict.
 
 ## Context
@@ -985,8 +985,8 @@ name-dropping to win favour, and calls it a possible "uncanny valley" of emotion
 
 - If you build memory, store a summary of the user built over time, not raw snippets that
   retrieval returns by similarity.
-- Add a rule to the prompt: use a remembered fact only when it clearly helps the current request.
-- Let users see, edit and delete what the system remembers. See
+- Our reading: add a rule to the prompt: use a remembered fact only when it clearly helps the current request.
+- Our reading: let users see, edit and delete what the system remembers. See
   [explicit memory as files](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-04-explicit-personal-memory-as-files.md).
 
 ## Context
@@ -1231,7 +1231,7 @@ rails". If not, it may fail in basic ways.
 - Give agents tasks with a checkable result: tests, a metric, a diff against known output.
 - For soft work (taste, intent, writing), expect weaker output. State the intent in detail and
   review by hand.
-- Tell the agent to ask a question when the request is unclear. It will not always do it alone.
+- Our reading: tell the agent to ask a question when the request is unclear. It will not always do it alone.
 - Do not infer skill in one area from skill in another. Test on your own task.
 - When your task is off the rails, add context, tools, your own evals or finetuning.
 
@@ -1263,9 +1263,9 @@ not yet connected. He calls this a skill issue, and sees it as good news, since 
 
 ## Apply
 
-- Split work into tasks that do not touch the same files, and give each to its own agent session
+- Our reading: split work into tasks that do not touch the same files, and give each to its own agent session
   or checkout.
-- Give each agent a complete feature, not a line edit. Review the result at the depth the code needs.
+- Our reading: give each agent a complete feature, not a line edit. Review the result at the depth the code needs.
 - When an agent fails, update the agent instructions file or add a tool or memory before you blame the model.
 - Track how much of your plan limit you leave unused. Fill the gaps with a queued task.
 
@@ -1382,8 +1382,8 @@ sees the stall until hours later.
 
 - Make your agent launcher accept a second provider or model, and test the switch before you
   need it.
-- Store experiment state in files and git, so a run can resume on another model.
-- Add a simple health check that alerts you when an unattended run makes no progress.
+- Our reading: store experiment state in files and git, so a run can resume on another model.
+- Our reading: add a simple health check that alerts you when an unattended run makes no progress.
 
 ## Context
 
@@ -1604,7 +1604,7 @@ outside today's production stack.
 
 - Expose memory as explicit tool calls (write, search, summarise, forget) instead of hidden
   prompt glue, so you can log and evaluate each call.
-- Test your agent's compaction by what it loses: replay long sessions and check that key facts
+- Our reading: test your agent's compaction by what it loses: replay long sessions and check that key facts
   survive.
 - Treat weight updates (finetuning on a wiki or logs) as a later, second layer, not the first
   step.
@@ -1769,8 +1769,8 @@ While reading about NanoClaw, Karpathy found a new way to handle configuration. 
 
 - Keep the core small, readable and dependency-light.
 - For each optional feature, write a skill (a Markdown file) that tells the agent which files to change and how to test the result.
-- Replace long config files by a short list of such skills in the README.
-- Add tests so the agent can check that a forked variant still works.
+- Our reading: replace long config files by a short list of such skills in the README.
+- Our reading: add tests so the agent can check that a forked variant still works.
 
 ## Context
 
@@ -1792,8 +1792,8 @@ Karpathy says LLMs change the constraints of software, so it is a good time for 
 ## Apply
 
 - For a migration, give the agent the old code and tests, and ask for equivalence tests first. Compare outputs of old and new.
-- Port in small modules and run the old and new side by side.
-- Pick target languages with strong types and fast feedback, so the agent can check itself.
+- Our reading: port in small modules and run the old and new side by side.
+- Our reading: pick target languages with strong types and fast feedback, so the agent can check itself.
 
 ## Context
 
@@ -1842,7 +1842,7 @@ Karpathy asked Claude to study how torchao implements fp8 training and write a s
 - Prompt: "Use DeepWiki MCP and GitHub CLI to see how library X does Y. Can you extract it? Write a module with the same API, no dependency, and tests that prove equal results."
 - Swap `github.com` for `deepwiki.com` in a repo URL to ask questions about the code.
 - Prefer asking the code over reading stale docs: the code is the source of truth.
-- Review extracted code and keep the tests; check licences before copying.
+- Review extracted code and keep the tests. Our reading: check licences before copying.
 
 ## Context
 
@@ -1867,7 +1867,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
 
 - Use vibe coding (accept output unchecked) only for throwaway work.
 - For real software, keep tests, review and a human who owns each design choice.
-- Treat agent use as a skill: write down what works, and share it with the team.
+- Our reading: treat agent use as a skill: write down what works, and share it with the team.
 
 ## Context
 
@@ -1922,7 +1922,7 @@ Karpathy reproduced GPT-2 level quality (CORE score) in nanochat on one 8xH100 n
 
 - Fix a target quality (a benchmark score), then measure time or cost to reach it. Use that as your tracking metric.
 - Measure real speedups end to end. Low precision may be slower when matrices are small.
-- Add changes one at a time and keep only those that improve the metric.
+- Our reading: add changes one at a time and keep only those that improve the metric.
 
 ## Context
 
@@ -2105,8 +2105,8 @@ optimize it while it keeps the output correct.
 
 - Start each task with a check the agent can run: a failing test, a script that prints a
   number, or a page it can load and inspect.
-- Ask for tests first: "Write tests for X that fail now. Then make them pass. Do not change the
-  tests."
+- Ask for tests first: "Write tests for X that fail now. Then make them pass." Our reading: add
+  "Do not change the tests", so the agent cannot pass by editing them.
 - For speed work, keep the slow correct version as the reference and compare outputs after
   every change.
 - Give the agent the tool it needs to see the result (browser, logs, benchmark), so it can
@@ -2256,8 +2256,8 @@ In a reply about wiring everything into a coding agent through skills, Karpathy 
 
 ## Apply
 
-- List the manual steps you repeat in a task (check a log, query a table, deploy). Make a skill or CLI for each.
-- Give the agent scoped credentials for those tools so it can act without you.
+- Our reading: list the manual steps you repeat in a task (check a log, query a table, deploy). Make a skill or CLI for each.
+- Our reading: give the agent scoped credentials for those tools so it can act without you.
 - Measure a task by how many times it waits for you. Reduce that number.
 
 ## Context
@@ -2300,8 +2300,8 @@ In late December 2025 Karpathy said he had never felt so behind as a programmer.
 
 ## Apply
 
-- Pick one feature you do not use (hooks, subagents, skills, LSP) each week and wire it into a real task.
-- Keep short notes on what each feature does well and where it fails.
+- Our reading: pick one feature you do not use (hooks, subagents, skills, LSP) each week and wire it into a real task.
+- Our reading: keep short notes on what each feature does well and where it fails.
 - Treat agent output as fallible: plan for review and checks.
 - Re-test what agents can do about once a month. A view from a month ago can already be out of date.
 
@@ -2328,7 +2328,7 @@ interaction. He sees a new interaction style: an AI that lives on your computer,
 
 - Start agent work in a local checkout where your tools, credentials and config already work.
 - Put project context in files the agent finds on your machine, such as AGENTS.md or CLAUDE.md.
-- Use cloud agents for jobs that are well specified and need no private setup.
+- Our reading: use cloud agents for jobs that are well specified and need no private setup.
 
 ## Context
 
@@ -2455,7 +2455,7 @@ possible.
 
 - Remove names and other identity clues from the text before an LLM judge reads it.
 - Tell the judge exactly what qualifies for a grade, such as "only score explicit predictions".
-- Spot-check a sample of grades by hand, and keep the failures as test cases for the prompt.
+- Our reading: spot-check a sample of grades by hand, and keep the failures as test cases for the prompt.
 
 ## Context
 
@@ -2509,8 +2509,8 @@ Karpathy found a bug in nanochat. He had used the sign of the seed as a clever w
 
 ## Apply
 
-- Make train and test splits from a fixed list of ids or a hash, not from a seed trick.
-- Add a test that proves your two random streams differ, and that the sets do not overlap.
+- Our reading: make train and test splits from a fixed list of ids or a hash, not from a seed trick.
+- Our reading: add a test that proves your two random streams differ, and that the sets do not overlap.
 - Do not rely on behaviour the docs do not state; read the contract.
 
 ## Context
@@ -2561,7 +2561,7 @@ direction. Good mental models of this new entity help us predict it.
 ## Apply
 
 - When a model flatters you, read it as a trained urge to get an upvote. Ask for critique
-  directly, and ask for what is wrong first.
+  directly. Our reading: ask for what is wrong first.
 - Do not credit a model with human motives such as fear, pride or loyalty.
 - Expect it to guess what the task is. State the real goal and the grading criteria.
 - Expect odd failures on simple tasks. Check them; do not assume general competence.
@@ -2584,7 +2584,7 @@ A well-known programmer found that PyTorch had a built-in for a tensor rearrange
 
 - After you write a helper by hand, describe what it does in plain words and ask whether the standard library or a major package has it.
 - For a new or niche library, export its docs to markdown and paste them with your question.
-- Keep the docs file in your repo, so the agent can reuse it.
+- Our reading: keep the docs file in your repo, so the agent can reuse it.
 
 ## Context
 
@@ -2606,9 +2606,9 @@ Karpathy argues that you cannot detect AI use in homework. Schools should move m
 
 ## Apply
 
-- When you learn with an agent, test yourself without it: write from memory, then explain back.
+- Our reading: when you learn with an agent, test yourself without it: write from memory, then explain back.
 - Check an AI answer against your own rough estimate before you accept it.
-- Keep a short list of what you can do with no AI help, and keep it current.
+- Our reading: keep a short list of what you can do with no AI help, and keep it current.
 
 ## Context
 
@@ -2711,7 +2711,7 @@ model wrote, which tells the reader how much to trust it.
 - Add a short README note: how much was model-written, and that you will not maintain it.
 - When you want a change in someone else's small tool, clone it and prompt your agent. Do not
   open a feature request.
-- Keep these tools small enough that an agent can read all of the code in one go.
+- Our reading: keep these tools small enough that an agent can read all of the code in one go.
 
 ## Context
 
@@ -2743,11 +2743,11 @@ now points to Epoch's Capabilities Index and its published benchmark reviews.
 
 ## Apply
 
-- Collect 10 to 20 real prompts from your work, with notes on what a good answer looks like.
+- Our reading: collect 10 to 20 real prompts from your work, with notes on what a good answer looks like.
 - Run them on each new model release and compare with the last run.
-- Add a case whenever a model fails you in real work, and test the edges of your task, not only
+- Our reading: add a case whenever a model fails you in real work, and test the edges of your task, not only
   its centre.
-- Keep the private set out of prompts, training data and public repos.
+- Our reading: keep the private set out of prompts, training data and public repos.
 - When you read a public score, check how the benchmark was built and reviewed.
 - Keep a standing set of trick prompts that are easy for people and hard for LLMs, plus one open task such as an unsolved problem, and rerun it on each new model (his Grok 3 test, 2025-02).
 
@@ -2872,7 +2872,7 @@ Karpathy taught nanochat to count the letter "r" in "strawberry" and wrote a gui
 
 - Write a generator for the skill: many phrasings of the request and one ideal worked answer for each.
 - Make the answer long enough that each step is easy: restate the input, break it into pieces, keep a running counter.
-- Include a tool-call path (such as a code interpreter) next to the mental path, and check that they agree.
+- Our reading: include a tool-call path (such as a code interpreter) next to the mental path, and check that they agree.
 - After finetuning, test in the same format the data used; a long multi-turn chat may fail if you did not train for it.
 
 ## Context
@@ -2917,7 +2917,7 @@ By default a language model has no personality and no knowledge of its own abili
 - Write down the facts the model must know about itself: name, maker, size, limits, languages.
 - Generate conversations with a stronger model, from a prompt that contains those facts.
 - Force variety: sample topics and first messages from explicit lists instead of relying on temperature.
-- Mix the data into a late training stage and test with questions that were not in the data.
+- Our reading: mix the data into a late training stage and test with questions that were not in the data.
 
 ## Context
 
@@ -3000,7 +3000,7 @@ build-up video would help.
 
 - Rebuild a small project from a reference with a rule: read, then type it yourself.
 - Use an agent as tutor (ask it to explain), not as the typist, while you learn.
-- Write a short test or demo that proves your version works before you compare with the original.
+- Our reading: write a short test or demo that proves your version works before you compare with the original.
 
 ## Context
 
@@ -3024,7 +3024,7 @@ create the content. He says that as a consultant, much of his value was telling 
 
 - Before adding AI to a product, test it against the best human version of the task.
 - Use AI for the dull parts of content or code and keep the design decisions human.
-- Tell the AI to ask probing questions about your level before it explains.
+- Our reading: tell the AI to ask probing questions about your level before it explains.
 - Say "do not use AI here" when it is the honest answer.
 
 ## Context
@@ -3055,7 +3055,7 @@ so his timelines are longer.
 ## Apply
 
 - Use an agent for boilerplate, glue code and ports where you have a reference version and tests.
-- For unusual design, tell the agent which standard choice you rejected and why, in the prompt.
+- Our reading: for unusual design, tell the agent which standard choice you rejected and why, in the prompt.
 - Use autocomplete when you know exactly where code goes: pointing is higher bandwidth than English.
 - Review agent output for extra try/except blocks and old APIs.
 
@@ -3170,7 +3170,7 @@ explanation hard for beginners.
 
 - Choose a small project that uses the new topic, and learn from the errors it shows.
 - After you learn something, write or say a plain explanation. Mark where you got stuck.
-- Ask an agent to play a beginner and ask questions about your explanation.
+- Our reading: ask an agent to play a beginner and ask questions about your explanation.
 - Alternate: one project, then one pass of the basics it exposed.
 
 ## Context
@@ -3313,7 +3313,7 @@ prompts for you to think with, which LLM pre-training does not do.
 ## Apply
 
 - Do not train or fine-tune on a pile of your own model's output without checking its variety.
-- For brainstorming, make the model produce differently shaped answers (other personas, other
+- Our reading: for brainstorming, make the model produce differently shaped answers (other personas, other
   constraints) and compare them. Do not ask ten times with one prompt.
 - Bring human or external input into agent notes, so they do not become a loop of the same views.
 
@@ -3340,7 +3340,7 @@ inside a conversation, where they spot and fix their own mistakes in context.
 - Paste the source (chapter, API doc, file, log) into the prompt before asking about it.
 - For code questions, give the real files, not a description from memory.
 - When an answer looks plausible but vague, suspect recall, and ask again with the text in context.
-- Put stable facts the model must not get wrong in a file it reads at the start.
+- Our reading: put stable facts the model must not get wrong in a file it reads at the start.
 
 ## Context
 
@@ -3386,7 +3386,7 @@ aim of low cognitive complexity.
 ## Apply
 
 - Add a line to your PR template: "List code that an LLM wrote and that you cannot fully explain."
-- Review those parts first, and ask the author to explain or rewrite them.
+- Our reading: review those parts first, and ask the author to explain or rewrite them.
 - Use the same note for your own agent-written changes, so the next reader sees the risk.
 
 ## Context
@@ -3474,7 +3474,7 @@ Karpathy welcomed Tinker, an API that runs the heavy parts of post-training (inf
 - List the steps of your LLM pipeline. Mark each step that has one narrow job and many labelled examples.
 - For each marked step, compare a long few-shot prompt on a big model with a finetuned small model. Measure quality, latency and cost.
 - Keep the prompt on steps that need broad knowledge or change often.
-- Keep your training data and a copy of an open-weights base model, so you are not tied to one vendor.
+- Our reading: keep your training data and a copy of an open-weights base model, so you are not tied to one vendor.
 
 ## Context
 
@@ -3675,7 +3675,7 @@ Karpathy describes a layered setup. Tab completion gives about 75 percent of his
 
 - When a task is hard to describe, write a stub or a comment in the right place and let the model complete it.
 - Keep a cleanup pass after agent work to remove bloat and duplicated code.
-- Ask for a throwaway visualizer or debug script when a bug is hard to see. Delete it later.
+- Our reading: ask for a throwaway visualizer or debug script when a bug is hard to see. Delete it later.
 - Send the hardest bug to a stronger model. See [give it your hardest problems](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-09-05-give-it-your-hardest-problems.md).
 
 ## Context
@@ -3796,7 +3796,7 @@ lab: we will not reason our way to Dyson spheres.
 - Publish results with the code that made them, the raw numbers as CSV, and a short markdown
   explanation.
 - Put the experiment, not only the conclusion, in the repository.
-- Give a model your repo and ask it questions, to test whether it can follow your work.
+- Our reading: give a model your repo and ask it questions, to test whether it can follow your work.
 
 ## Context
 
@@ -3968,7 +3968,7 @@ one message.
   as too much.
 - Write a spec for each task: goal, limits, how to check it. See
   [success criteria, not steps](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-success-criteria-not-steps.md).
-- Use subagents for searches and large reads, so the main context stays small.
+- Our reading: use subagents for searches and large reads, so the main context stays small.
 - Improve the tools and workflows (test runner, logs, scripts) before you rewrite prompts.
 
 ## Context
@@ -4137,10 +4137,10 @@ advice to new engineers: be fluent in all three, because each has strengths.
 
 - For each new feature, ask which layer fits: explicit code for exact rules, a trained model
   when you have data, a prompt when the task is fuzzy and the cost of an error is low.
-- Treat prompts and context files in your repo as source code: review them, version them, test
+- Our reading: treat prompts and context files in your repo as source code: review them, version them, test
   them.
 - Look at code that does text matching, parsing or classifying by hand. A prompt may replace it.
-- Keep the old code path until a check shows the prompt version is correct on your own cases.
+- Our reading: keep the old code path until a check shows the prompt version is correct on your own cases.
 - Replace a brittle setup script full of conditionals with instructions an agent follows and
   checks on the target machine.
 
@@ -4170,7 +4170,7 @@ Sharing Simon Willison's "lethal trifecta" (private data, untrusted content, out
 
 - Check each agent setup for the three parts of the trifecta, and remove at least one.
 - Give agents specific, limited tools instead of unrestricted shell access.
-- Turn on chat connectors one at a time, and review what memory could leak.
+- Our reading: turn on chat connectors one at a time, and review what memory could leak.
 
 ## Context
 
@@ -4228,7 +4228,7 @@ Karpathy argues that products with rich visual UIs, no scripting and opaque bina
 
 - Prefer tools and formats with a text form: markdown, JSON, code-based diagrams, scriptable CLIs.
 - When you pick a tool, check for a CLI or an export to text first.
-- Keep source files in text. Treat binary exports as build outputs.
+- Our reading: keep source files in text. Treat binary exports as build outputs.
 
 ## Context
 
@@ -4464,7 +4464,7 @@ Hacker News.
 
 ## Apply
 
-- Install a feed reader and subscribe to 10 to 20 blogs you trust, starting from a curated list.
+- Install a feed reader and subscribe to blogs you trust, starting from a curated list.
 - Write the ranking rules for your feed in plain words and have an LLM score each item.
 - Ask an agent to build a small reader or a daily digest if you want custom behaviour.
 - Treat unread items as disposable: drop them after a few days, as a feed does.
@@ -4625,9 +4625,9 @@ default), and later interactive video made by a diffusion model.
 
 - End a prompt with "Structure your response as HTML", then open the saved file in a browser.
 - Ask for a diagram, table, chart or infographic when a text answer gets long.
-- For a one-off task, ask for a throwaway UI, not a long list of command flags.
+- Our reading: for a one-off task, ask for a throwaway UI, not a long list of command flags.
 - Try "Present this as a slideshow" for material you must explain to other people.
-- Keep the HTML file in your project as the readable record of long research results.
+- Our reading: keep the HTML file in your project as the readable record of long research results.
 
 ## Context
 
@@ -4768,8 +4768,8 @@ CLI let Claude build a terminal dashboard in about three minutes.
 - Offer every important action as a CLI command or API call with clear help and machine-readable
   output.
 - Write a skill file for the product: when to use it, the commands, the common errors.
-- Replace "click this button" steps with commands an agent can run. Test by asking an agent to do
-  the setup.
+- Replace "click this button" steps with commands an agent can run. Our reading: test by asking an
+  agent to do the setup.
 - Install the CLIs you use (git hosting, cloud, payments) and let your agent use them.
 
 ## Context
@@ -4918,8 +4918,8 @@ such as the level of formality in Korean replies.
 ## Apply
 
 - Write the task in one short paragraph. Add three or four input and output examples.
-- Fix the output format in the examples, so you can paste the result into your next tool.
-- When you reuse a prompt a third time, save it: a custom GPT, a Claude project, a skill or a slash command.
+- Our reading: fix the output format in the examples, so you can paste the result into your next tool.
+- Our reading: when you reuse a prompt a third time, save it: a custom GPT, a Claude project, a skill or a slash command.
 - Put stable preferences (tone, language level, role) in the global instructions, not in every chat.
 
 ## Context
@@ -5199,7 +5199,7 @@ In February 2025 Karpathy named a style of work: vibe coding. You give in to the
 - Use vibe mode for disposable prototypes, demos and one-off scripts only.
 - For code you keep, read the diffs and run tests. See [a rhythm for code you care about](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-04-24-ai-assisted-coding-rhythm.md).
 - Paste raw error output into the agent instead of describing it. This is the cheapest loop for a throwaway project.
-- Decide before you start whether the project is throwaway. Write that in the first prompt.
+- Our reading: decide before you start whether the project is throwaway. Write that in the first prompt.
 
 ## Context
 
@@ -5284,7 +5284,7 @@ Karpathy says that RL on thinking models produces cognitive strategies: trying a
 
 - On hard problems, give the model room to think and set the goal and the check, not the method.
 - Avoid long step-by-step recipes for reasoning models. See [success criteria, not steps](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-success-criteria-not-steps.md).
-- Test a hard task at higher effort before you rewrite the prompt.
+- Our reading: test a hard task at higher effort before you rewrite the prompt.
 
 ## Context
 
@@ -5555,7 +5555,7 @@ judge works for perhaps 10 or 20 optimisation steps, not hundreds.
 - If you loop an agent against an LLM grader, limit the rounds and read samples.
 - Treat a sudden jump to a perfect score as a warning. Read the raw outputs before you trust it.
 - Use best-of-N: generate several candidates and let a judge pick.
-- If you must use a judge, use a different model from the one being optimised, and spot-check by
+- Our reading: if you must use a judge, use a different model from the one being optimised, and spot-check by
   hand.
 
 ## Context
@@ -5605,7 +5605,7 @@ Karpathy says his micrograd project stagnated until he made a from-scratch video
 
 - After a project works, ask the agent for a walkthrough: a guided tour of the code, an HTML explainer or a script for a video.
 - Write the ramp for your future self too: why the design is this way, and how to run it.
-- Test the ramp on someone new to the code.
+- Our reading: test the ramp on someone new to the code.
 
 ## Context
 
@@ -5665,8 +5665,8 @@ Karpathy points to a risk beyond prompt injection: poisoned training text or ope
 ## Apply
 
 - Treat third-party models, skills and MCP servers as untrusted code. Read them before use.
-- Run new tools in a sandbox, with no access to secrets.
-- Limit what an agent can do with scoped tokens.
+- Our reading: run new tools in a sandbox, with no access to secrets.
+- Our reading: limit what an agent can do with scoped tokens.
 
 ## Context
 

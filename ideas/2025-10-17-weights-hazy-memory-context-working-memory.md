@@ -26,7 +26,7 @@ inside a conversation, where they spot and fix their own mistakes in context.
 - Paste the source (chapter, API doc, file, log) into the prompt before asking about it.
 - For code questions, give the real files, not a description from memory.
 - When an answer looks plausible but vague, suspect recall, and ask again with the text in context.
-- Put stable facts the model must not get wrong in a file it reads at the start.
+- Our reading: put stable facts the model must not get wrong in a file it reads at the start.
 
 ## Context
 

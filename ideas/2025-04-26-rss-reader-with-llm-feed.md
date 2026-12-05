@@ -30,7 +30,7 @@ Hacker News.
 
 ## Apply
 
-- Install a feed reader and subscribe to 10 to 20 blogs you trust, starting from a curated list.
+- Install a feed reader and subscribe to blogs you trust, starting from a curated list.
 - Write the ranking rules for your feed in plain words and have an LLM score each item.
 - Ask an agent to build a small reader or a daily digest if you want custom behaviour.
 - Treat unread items as disposable: drop them after a few days, as a feed does.

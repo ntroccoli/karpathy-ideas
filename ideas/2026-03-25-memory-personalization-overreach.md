@@ -31,8 +31,8 @@ name-dropping to win favour, and calls it a possible "uncanny valley" of emotion
 
 - If you build memory, store a summary of the user built over time, not raw snippets that
   retrieval returns by similarity.
-- Add a rule to the prompt: use a remembered fact only when it clearly helps the current request.
-- Let users see, edit and delete what the system remembers. See
+- Our reading: add a rule to the prompt: use a remembered fact only when it clearly helps the current request.
+- Our reading: let users see, edit and delete what the system remembers. See
   [explicit memory as files](2026-04-04-explicit-personal-memory-as-files.md).
 
 ## Context

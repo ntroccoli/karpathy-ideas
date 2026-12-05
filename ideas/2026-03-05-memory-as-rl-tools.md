@@ -30,7 +30,7 @@ outside today's production stack.
 
 - Expose memory as explicit tool calls (write, search, summarise, forget) instead of hidden
   prompt glue, so you can log and evaluate each call.
-- Test your agent's compaction by what it loses: replay long sessions and check that key facts
+- Our reading: test your agent's compaction by what it loses: replay long sessions and check that key facts
   survive.
 - Treat weight updates (finetuning on a wiki or logs) as a later, second layer, not the first
   step.

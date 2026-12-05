@@ -23,8 +23,8 @@ Karpathy found a bug in nanochat. He had used the sign of the seed as a clever w
 
 ## Apply
 
-- Make train and test splits from a fixed list of ids or a hash, not from a seed trick.
-- Add a test that proves your two random streams differ, and that the sets do not overlap.
+- Our reading: make train and test splits from a fixed list of ids or a hash, not from a seed trick.
+- Our reading: add a test that proves your two random streams differ, and that the sets do not overlap.
 - Do not rely on behaviour the docs do not state; read the contract.
 
 ## Context

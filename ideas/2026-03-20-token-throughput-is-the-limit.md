@@ -24,9 +24,9 @@ not yet connected. He calls this a skill issue, and sees it as good news, since 
 
 ## Apply
 
-- Split work into tasks that do not touch the same files, and give each to its own agent session
+- Our reading: split work into tasks that do not touch the same files, and give each to its own agent session
   or checkout.
-- Give each agent a complete feature, not a line edit. Review the result at the depth the code needs.
+- Our reading: give each agent a complete feature, not a line edit. Review the result at the depth the code needs.
 - When an agent fails, update the agent instructions file or add a tool or memory before you blame the model.
 - Track how much of your plan limit you leave unused. Fill the gaps with a queued task.
 

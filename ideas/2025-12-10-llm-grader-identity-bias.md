@@ -24,7 +24,7 @@ possible.
 
 - Remove names and other identity clues from the text before an LLM judge reads it.
 - Tell the judge exactly what qualifies for a grade, such as "only score explicit predictions".
-- Spot-check a sample of grades by hand, and keep the failures as test cases for the prompt.
+- Our reading: spot-check a sample of grades by hand, and keep the failures as test cases for the prompt.
 
 ## Context
 

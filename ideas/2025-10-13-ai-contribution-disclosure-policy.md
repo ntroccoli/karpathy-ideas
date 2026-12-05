@@ -28,7 +28,7 @@ aim of low cognitive complexity.
 ## Apply
 
 - Add a line to your PR template: "List code that an LLM wrote and that you cannot fully explain."
-- Review those parts first, and ask the author to explain or rewrite them.
+- Our reading: review those parts first, and ask the author to explain or rewrite them.
 - Use the same note for your own agent-written changes, so the next reader sees the risk.
 
 ## Context

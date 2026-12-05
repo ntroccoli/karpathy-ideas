@@ -33,7 +33,7 @@ lab: we will not reason our way to Dyson spheres.
 - Publish results with the code that made them, the raw numbers as CSV, and a short markdown
   explanation.
 - Put the experiment, not only the conclusion, in the repository.
-- Give a model your repo and ask it questions, to test whether it can follow your work.
+- Our reading: give a model your repo and ask it questions, to test whether it can follow your work.
 
 ## Context
 

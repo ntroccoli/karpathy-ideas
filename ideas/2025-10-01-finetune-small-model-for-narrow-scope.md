@@ -21,7 +21,7 @@ Karpathy welcomed Tinker, an API that runs the heavy parts of post-training (inf
 - List the steps of your LLM pipeline. Mark each step that has one narrow job and many labelled examples.
 - For each marked step, compare a long few-shot prompt on a big model with a finetuned small model. Measure quality, latency and cost.
 - Keep the prompt on steps that need broad knowledge or change often.
-- Keep your training data and a copy of an open-weights base model, so you are not tied to one vendor.
+- Our reading: keep your training data and a copy of an open-weights base model, so you are not tied to one vendor.
 
 ## Context
 

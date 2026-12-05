@@ -24,8 +24,8 @@ sees the stall until hours later.
 
 - Make your agent launcher accept a second provider or model, and test the switch before you
   need it.
-- Store experiment state in files and git, so a run can resume on another model.
-- Add a simple health check that alerts you when an unattended run makes no progress.
+- Our reading: store experiment state in files and git, so a run can resume on another model.
+- Our reading: add a simple health check that alerts you when an unattended run makes no progress.
 
 ## Context
 

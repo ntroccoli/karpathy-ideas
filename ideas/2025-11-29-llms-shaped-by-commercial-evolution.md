@@ -26,7 +26,7 @@ direction. Good mental models of this new entity help us predict it.
 ## Apply
 
 - When a model flatters you, read it as a trained urge to get an upvote. Ask for critique
-  directly, and ask for what is wrong first.
+  directly. Our reading: ask for what is wrong first.
 - Do not credit a model with human motives such as fear, pride or loyalty.
 - Expect it to guess what the task is. State the real goal and the grading criteria.
 - Expect odd failures on simple tasks. Check them; do not assume general competence.

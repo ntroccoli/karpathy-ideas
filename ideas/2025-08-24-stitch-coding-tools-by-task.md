@@ -25,7 +25,7 @@ Karpathy describes a layered setup. Tab completion gives about 75 percent of his
 
 - When a task is hard to describe, write a stub or a comment in the right place and let the model complete it.
 - Keep a cleanup pass after agent work to remove bloat and duplicated code.
-- Ask for a throwaway visualizer or debug script when a bug is hard to see. Delete it later.
+- Our reading: ask for a throwaway visualizer or debug script when a bug is hard to see. Delete it later.
 - Send the hardest bug to a stronger model. See [give it your hardest problems](2025-09-05-give-it-your-hardest-problems.md).
 
 ## Context

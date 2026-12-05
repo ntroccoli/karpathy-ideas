@@ -30,7 +30,7 @@ prompts for you to think with, which LLM pre-training does not do.
 ## Apply
 
 - Do not train or fine-tune on a pile of your own model's output without checking its variety.
-- For brainstorming, make the model produce differently shaped answers (other personas, other
+- Our reading: for brainstorming, make the model produce differently shaped answers (other personas, other
   constraints) and compare them. Do not ask ten times with one prompt.
 - Bring human or external input into agent notes, so they do not become a loop of the same views.
 

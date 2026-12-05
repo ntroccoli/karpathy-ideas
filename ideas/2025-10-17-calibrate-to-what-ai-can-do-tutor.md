@@ -25,7 +25,7 @@ create the content. He says that as a consultant, much of his value was telling 
 
 - Before adding AI to a product, test it against the best human version of the task.
 - Use AI for the dull parts of content or code and keep the design decisions human.
-- Tell the AI to ask probing questions about your level before it explains.
+- Our reading: tell the AI to ask probing questions about your level before it explains.
 - Say "do not use AI here" when it is the honest answer.
 
 ## Context

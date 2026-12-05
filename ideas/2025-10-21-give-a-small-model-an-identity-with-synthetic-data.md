@@ -26,7 +26,7 @@ By default a language model has no personality and no knowledge of its own abili
 - Write down the facts the model must know about itself: name, maker, size, limits, languages.
 - Generate conversations with a stronger model, from a prompt that contains those facts.
 - Force variety: sample topics and first messages from explicit lists instead of relying on temperature.
-- Mix the data into a late training stage and test with questions that were not in the data.
+- Our reading: mix the data into a late training stage and test with questions that were not in the data.
 
 ## Context
 

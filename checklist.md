@@ -216,10 +216,10 @@ read [corrections.md](corrections.md) first.
    - In a project: designs chosen after one model agreed with them.
    - Ask: Which big decisions were tested against the opposite case? Measure the design records
      with a counter-argument written down.
-   - Trade-off / when not: decide yourself; the two cases are inputs, not a verdict. Ask for them
-     in fresh sessions, so the first does not bias the second. His case was one argument he had
-     worked on for hours, not each ruling. Our reading: measure the decisions that took that much
-     work.
+   - Trade-off / when not: decide yourself; the two cases are inputs, not a verdict. His case was one
+     argument he had worked on for hours, not each ruling. Our reading: ask for the two cases in
+     fresh sessions, so the first does not bias the second, and measure the decisions that took
+     that much work.
 8. **What may agents run and read?**
    - His idea: [agent security](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-16-agent-security-is-the-wild-west.md):
      prompt injection is like early computer viruses; risk peaks with local agents and with chat

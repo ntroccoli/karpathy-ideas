@@ -26,7 +26,7 @@ Karpathy asked Claude to study how torchao implements fp8 training and write a s
 - Prompt: "Use DeepWiki MCP and GitHub CLI to see how library X does Y. Can you extract it? Write a module with the same API, no dependency, and tests that prove equal results."
 - Swap `github.com` for `deepwiki.com` in a repo URL to ask questions about the code.
 - Prefer asking the code over reading stale docs: the code is the source of truth.
-- Review extracted code and keep the tests; check licences before copying.
+- Review extracted code and keep the tests. Our reading: check licences before copying.
 
 ## Context
 

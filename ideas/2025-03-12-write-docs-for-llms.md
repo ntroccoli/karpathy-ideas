@@ -35,8 +35,8 @@ CLI let Claude build a terminal dashboard in about three minutes.
 - Offer every important action as a CLI command or API call with clear help and machine-readable
   output.
 - Write a skill file for the product: when to use it, the commands, the common errors.
-- Replace "click this button" steps with commands an agent can run. Test by asking an agent to do
-  the setup.
+- Replace "click this button" steps with commands an agent can run. Our reading: test by asking an
+  agent to do the setup.
 - Install the CLIs you use (git hosting, cloud, payments) and let your agent use them.
 
 ## Context

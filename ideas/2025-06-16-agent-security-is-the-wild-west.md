@@ -25,7 +25,7 @@ Sharing Simon Willison's "lethal trifecta" (private data, untrusted content, out
 
 - Check each agent setup for the three parts of the trifecta, and remove at least one.
 - Give agents specific, limited tools instead of unrestricted shell access.
-- Turn on chat connectors one at a time, and review what memory could leak.
+- Our reading: turn on chat connectors one at a time, and review what memory could leak.
 
 ## Context
 

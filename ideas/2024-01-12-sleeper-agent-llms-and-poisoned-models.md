@@ -19,8 +19,8 @@ Karpathy points to a risk beyond prompt injection: poisoned training text or ope
 ## Apply
 
 - Treat third-party models, skills and MCP servers as untrusted code. Read them before use.
-- Run new tools in a sandbox, with no access to secrets.
-- Limit what an agent can do with scoped tokens.
+- Our reading: run new tools in a sandbox, with no access to secrets.
+- Our reading: limit what an agent can do with scoped tokens.
 
 ## Context
 

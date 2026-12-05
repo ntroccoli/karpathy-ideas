@@ -33,7 +33,7 @@ that the same tools can be used the other way.
 - Pick one public data source (a city council's agendas, a budget file) and ask an agent to
   summarise changes since last year, with page citations.
 - Have the agent diff two versions of a bill and list what changed in plain English.
-- Check each claim against the source text before you publish it.
+- Our reading: check each claim against the source text before you publish it.
 
 ## Context
 

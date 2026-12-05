@@ -20,7 +20,7 @@ A well-known programmer found that PyTorch had a built-in for a tensor rearrange
 
 - After you write a helper by hand, describe what it does in plain words and ask whether the standard library or a major package has it.
 - For a new or niche library, export its docs to markdown and paste them with your question.
-- Keep the docs file in your repo, so the agent can reuse it.
+- Our reading: keep the docs file in your repo, so the agent can reuse it.
 
 ## Context
 

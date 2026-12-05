@@ -31,7 +31,7 @@ so his timelines are longer.
 ## Apply
 
 - Use an agent for boilerplate, glue code and ports where you have a reference version and tests.
-- For unusual design, tell the agent which standard choice you rejected and why, in the prompt.
+- Our reading: for unusual design, tell the agent which standard choice you rejected and why, in the prompt.
 - Use autocomplete when you know exactly where code goes: pointing is higher bandwidth than English.
 - Review agent output for extra try/except blocks and old APIs.
 

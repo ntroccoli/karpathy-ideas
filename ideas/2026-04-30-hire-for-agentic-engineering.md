@@ -23,10 +23,10 @@ slop. He expects the "10x engineer" gap to widen for people who master these wor
 
 ## Apply
 
-- Give candidates a multi-hour project, a free choice of agent tools, and a deployment target.
+- Our reading: give candidates a multi-hour project, a free choice of agent tools, and a deployment target.
 - Score the spec, the review notes, the tests and the security result, not only the final app.
 - Run a red-team agent against the result and ask the candidate to fix what it finds.
-- Ask them to explain a design choice the agent made and why they kept or changed it.
+- Our reading: ask them to explain a design choice the agent made and why they kept or changed it.
 
 ## Context
 

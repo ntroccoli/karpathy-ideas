@@ -29,7 +29,7 @@ rails". If not, it may fail in basic ways.
 - Give agents tasks with a checkable result: tests, a metric, a diff against known output.
 - For soft work (taste, intent, writing), expect weaker output. State the intent in detail and
   review by hand.
-- Tell the agent to ask a question when the request is unclear. It will not always do it alone.
+- Our reading: tell the agent to ask a question when the request is unclear. It will not always do it alone.
 - Do not infer skill in one area from skill in another. Test on your own task.
 - When your task is off the rails, add context, tools, your own evals or finetuning.
 

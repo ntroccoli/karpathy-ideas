@@ -30,7 +30,7 @@ build-up video would help.
 
 - Rebuild a small project from a reference with a rule: read, then type it yourself.
 - Use an agent as tutor (ask it to explain), not as the typist, while you learn.
-- Write a short test or demo that proves your version works before you compare with the original.
+- Our reading: write a short test or demo that proves your version works before you compare with the original.
 
 ## Context
 

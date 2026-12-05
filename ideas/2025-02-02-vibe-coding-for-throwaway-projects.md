@@ -26,7 +26,7 @@ In February 2025 Karpathy named a style of work: vibe coding. You give in to the
 - Use vibe mode for disposable prototypes, demos and one-off scripts only.
 - For code you keep, read the diffs and run tests. See [a rhythm for code you care about](2025-04-24-ai-assisted-coding-rhythm.md).
 - Paste raw error output into the agent instead of describing it. This is the cheapest loop for a throwaway project.
-- Decide before you start whether the project is throwaway. Write that in the first prompt.
+- Our reading: decide before you start whether the project is throwaway. Write that in the first prompt.
 
 ## Context
 

@@ -29,7 +29,7 @@ own opinion, if you ask from several directions and stay alert to sycophancy.
 
 - After the LLM helps you strengthen an argument, send: "Now argue the strongest opposite
   case. Do not hold back."
-- Ask for both cases in fresh sessions, so the first chat does not bias the second.
+- Our reading: ask for both cases in fresh sessions, so the first chat does not bias the second.
 - Decide yourself. Treat the two outputs as inputs, not a verdict.
 
 ## Context

@@ -20,7 +20,7 @@ Karpathy taught nanochat to count the letter "r" in "strawberry" and wrote a gui
 
 - Write a generator for the skill: many phrasings of the request and one ideal worked answer for each.
 - Make the answer long enough that each step is easy: restate the input, break it into pieces, keep a running counter.
-- Include a tool-call path (such as a code interpreter) next to the mental path, and check that they agree.
+- Our reading: include a tool-call path (such as a code interpreter) next to the mental path, and check that they agree.
 - After finetuning, test in the same format the data used; a long multi-turn chat may fail if you did not train for it.
 
 ## Context

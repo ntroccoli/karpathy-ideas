@@ -30,8 +30,8 @@ optimize it while it keeps the output correct.
 
 - Start each task with a check the agent can run: a failing test, a script that prints a
   number, or a page it can load and inspect.
-- Ask for tests first: "Write tests for X that fail now. Then make them pass. Do not change the
-  tests."
+- Ask for tests first: "Write tests for X that fail now. Then make them pass." Our reading: add
+  "Do not change the tests", so the agent cannot pass by editing them.
 - For speed work, keep the slow correct version as the reference and compare outputs after
   every change.
 - Give the agent the tool it needs to see the result (browser, logs, benchmark), so it can

@@ -25,8 +25,8 @@ While reading about NanoClaw, Karpathy found a new way to handle configuration. 
 
 - Keep the core small, readable and dependency-light.
 - For each optional feature, write a skill (a Markdown file) that tells the agent which files to change and how to test the result.
-- Replace long config files by a short list of such skills in the README.
-- Add tests so the agent can check that a forked variant still works.
+- Our reading: replace long config files by a short list of such skills in the README.
+- Our reading: add tests so the agent can check that a forked variant still works.
 
 ## Context
 

@@ -23,9 +23,9 @@ Karpathy argues that you cannot detect AI use in homework. Schools should move m
 
 ## Apply
 
-- When you learn with an agent, test yourself without it: write from memory, then explain back.
+- Our reading: when you learn with an agent, test yourself without it: write from memory, then explain back.
 - Check an AI answer against your own rough estimate before you accept it.
-- Keep a short list of what you can do with no AI help, and keep it current.
+- Our reading: keep a short list of what you can do with no AI help, and keep it current.
 
 ## Context
 

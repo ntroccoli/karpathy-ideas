@@ -24,8 +24,8 @@ Karpathy says LLMs change the constraints of software, so it is a good time for 
 ## Apply
 
 - For a migration, give the agent the old code and tests, and ask for equivalence tests first. Compare outputs of old and new.
-- Port in small modules and run the old and new side by side.
-- Pick target languages with strong types and fast feedback, so the agent can check itself.
+- Our reading: port in small modules and run the old and new side by side.
+- Our reading: pick target languages with strong types and fast feedback, so the agent can check itself.
 
 ## Context
 

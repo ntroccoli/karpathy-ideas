@@ -26,7 +26,7 @@ being apps. The old stack wrapped code around a conversion that the model can do
 - For a new idea, first try one prompt with a strong multimodal model before you design an app.
 - If a prototype is "one model call plus a loop", question whether it needs auth, a database
   and hosting at all.
-- Keep an app only where it adds what the model cannot: shared state, payments, private data,
+- Our reading: keep an app only where it adds what the model cannot: shared state, payments, private data,
   guarantees.
 
 ## Context

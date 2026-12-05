@@ -25,7 +25,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
 
 - Use vibe coding (accept output unchecked) only for throwaway work.
 - For real software, keep tests, review and a human who owns each design choice.
-- Treat agent use as a skill: write down what works, and share it with the team.
+- Our reading: treat agent use as a skill: write down what works, and share it with the team.
 
 ## Context
 

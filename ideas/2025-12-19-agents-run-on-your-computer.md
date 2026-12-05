@@ -26,7 +26,7 @@ interaction. He sees a new interaction style: an AI that lives on your computer,
 
 - Start agent work in a local checkout where your tools, credentials and config already work.
 - Put project context in files the agent finds on your machine, such as AGENTS.md or CLAUDE.md.
-- Use cloud agents for jobs that are well specified and need no private setup.
+- Our reading: use cloud agents for jobs that are well specified and need no private setup.
 
 ## Context
 

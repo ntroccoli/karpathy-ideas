@@ -32,7 +32,7 @@ model wrote, which tells the reader how much to trust it.
 - Add a short README note: how much was model-written, and that you will not maintain it.
 - When you want a change in someone else's small tool, clone it and prompt your agent. Do not
   open a feature request.
-- Keep these tools small enough that an agent can read all of the code in one go.
+- Our reading: keep these tools small enough that an agent can read all of the code in one go.
 
 ## Context
 

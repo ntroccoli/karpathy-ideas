@@ -18,8 +18,8 @@ In a reply about wiring everything into a coding agent through skills, Karpathy 
 
 ## Apply
 
-- List the manual steps you repeat in a task (check a log, query a table, deploy). Make a skill or CLI for each.
-- Give the agent scoped credentials for those tools so it can act without you.
+- Our reading: list the manual steps you repeat in a task (check a log, query a table, deploy). Make a skill or CLI for each.
+- Our reading: give the agent scoped credentials for those tools so it can act without you.
 - Measure a task by how many times it waits for you. Reduce that number.
 
 ## Context

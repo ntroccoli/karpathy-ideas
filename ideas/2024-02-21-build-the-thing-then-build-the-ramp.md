@@ -25,7 +25,7 @@ Karpathy says his micrograd project stagnated until he made a from-scratch video
 
 - After a project works, ask the agent for a walkthrough: a guided tour of the code, an HTML explainer or a script for a video.
 - Write the ramp for your future self too: why the design is this way, and how to run it.
-- Test the ramp on someone new to the code.
+- Our reading: test the ramp on someone new to the code.
 
 ## Context
 

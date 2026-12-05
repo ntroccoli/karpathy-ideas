@@ -25,8 +25,8 @@ such as the level of formality in Korean replies.
 ## Apply
 
 - Write the task in one short paragraph. Add three or four input and output examples.
-- Fix the output format in the examples, so you can paste the result into your next tool.
-- When you reuse a prompt a third time, save it: a custom GPT, a Claude project, a skill or a slash command.
+- Our reading: fix the output format in the examples, so you can paste the result into your next tool.
+- Our reading: when you reuse a prompt a third time, save it: a custom GPT, a Claude project, a skill or a slash command.
 - Put stable preferences (tone, language level, role) in the global instructions, not in every chat.
 
 ## Context

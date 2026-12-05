@@ -3,7 +3,7 @@ title: Build a bespoke app in a weekend by only talking to Claude
 date: 2026-11-01
 source: x
 url: https://x.com/karpathy/status/2116957135661945283
-also: [https://karpathy.bearblog.dev/hacker-tube/, https://news.ycombinator.com/item?id=50319793, https://news.ycombinator.com/item?id=50321177, https://x.com/karpathy/status/2116970707867566106, https://x.com/karpathy/status/2117431189074330032, https://x.com/karpathy/status/2119114537442189652, https://x.com/karpathy/status/2119130029699547594]
+also: [https://karpathy.bearblog.dev/hacker-tube/, https://news.ycombinator.com/item?id=50319793, https://news.ycombinator.com/item?id=50321177, https://news.ycombinator.com/item?id=50322851, https://x.com/karpathy/status/2116970707867566106, https://x.com/karpathy/status/2117431189074330032, https://x.com/karpathy/status/2119114537442189652, https://x.com/karpathy/status/2119130029699547594]
 themes: [agentic-coding, agent-native-software]
 summary: Hand a data task to cheap models in bulk and let a strong model build and deploy the app, so only keys, domain and server stay manual.
 status: current

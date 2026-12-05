@@ -29,7 +29,7 @@ judge works for perhaps 10 or 20 optimisation steps, not hundreds.
 - If you loop an agent against an LLM grader, limit the rounds and read samples.
 - Treat a sudden jump to a perfect score as a warning. Read the raw outputs before you trust it.
 - Use best-of-N: generate several candidates and let a judge pick.
-- If you must use a judge, use a different model from the one being optimised, and spot-check by
+- Our reading: if you must use a judge, use a different model from the one being optimised, and spot-check by
   hand.
 
 ## Context

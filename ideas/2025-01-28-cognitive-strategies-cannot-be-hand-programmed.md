@@ -20,7 +20,7 @@ Karpathy says that RL on thinking models produces cognitive strategies: trying a
 
 - On hard problems, give the model room to think and set the goal and the check, not the method.
 - Avoid long step-by-step recipes for reasoning models. See [success criteria, not steps](2026-01-26-success-criteria-not-steps.md).
-- Test a hard task at higher effort before you rewrite the prompt.
+- Our reading: test a hard task at higher effort before you rewrite the prompt.
 
 ## Context
 

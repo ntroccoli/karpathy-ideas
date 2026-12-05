@@ -30,11 +30,11 @@ now points to Epoch's Capabilities Index and its published benchmark reviews.
 
 ## Apply
 
-- Collect 10 to 20 real prompts from your work, with notes on what a good answer looks like.
+- Our reading: collect 10 to 20 real prompts from your work, with notes on what a good answer looks like.
 - Run them on each new model release and compare with the last run.
-- Add a case whenever a model fails you in real work, and test the edges of your task, not only
+- Our reading: add a case whenever a model fails you in real work, and test the edges of your task, not only
   its centre.
-- Keep the private set out of prompts, training data and public repos.
+- Our reading: keep the private set out of prompts, training data and public repos.
 - When you read a public score, check how the benchmark was built and reviewed.
 - Keep a standing set of trick prompts that are easy for people and hard for LLMs, plus one open task such as an unsolved problem, and rerun it on each new model (his Grok 3 test, 2025-02).
 

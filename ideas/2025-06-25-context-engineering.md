@@ -37,7 +37,7 @@ one message.
   as too much.
 - Write a spec for each task: goal, limits, how to check it. See
   [success criteria, not steps](2026-01-26-success-criteria-not-steps.md).
-- Use subagents for searches and large reads, so the main context stays small.
+- Our reading: use subagents for searches and large reads, so the main context stays small.
 - Improve the tools and workflows (test runner, logs, scripts) before you rewrite prompts.
 
 ## Context

@@ -28,10 +28,10 @@ advice to new engineers: be fluent in all three, because each has strengths.
 
 - For each new feature, ask which layer fits: explicit code for exact rules, a trained model
   when you have data, a prompt when the task is fuzzy and the cost of an error is low.
-- Treat prompts and context files in your repo as source code: review them, version them, test
+- Our reading: treat prompts and context files in your repo as source code: review them, version them, test
   them.
 - Look at code that does text matching, parsing or classifying by hand. A prompt may replace it.
-- Keep the old code path until a check shows the prompt version is correct on your own cases.
+- Our reading: keep the old code path until a check shows the prompt version is correct on your own cases.
 - Replace a brittle setup script full of conditionals with instructions an agent follows and
   checks on the target machine.
 

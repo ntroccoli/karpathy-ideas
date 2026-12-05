@@ -20,7 +20,7 @@ Karpathy argues that products with rich visual UIs, no scripting and opaque bina
 
 - Prefer tools and formats with a text form: markdown, JSON, code-based diagrams, scriptable CLIs.
 - When you pick a tool, check for a CLI or an export to text first.
-- Keep source files in text. Treat binary exports as build outputs.
+- Our reading: keep source files in text. Treat binary exports as build outputs.
 
 ## Context
 

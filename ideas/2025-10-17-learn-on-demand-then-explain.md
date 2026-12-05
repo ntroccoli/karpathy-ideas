@@ -25,7 +25,7 @@ explanation hard for beginners.
 
 - Choose a small project that uses the new topic, and learn from the errors it shows.
 - After you learn something, write or say a plain explanation. Mark where you got stuck.
-- Ask an agent to play a beginner and ask questions about your explanation.
+- Our reading: ask an agent to play a beginner and ask questions about your explanation.
 - Alternate: one project, then one pass of the basics it exposed.
 
 ## Context
