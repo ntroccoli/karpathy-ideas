@@ -5,6 +5,9 @@ Newest first.
 
 ## 2026-12-05 — the checklist argued against itself (no new ideas)
 
+- **What changed for you:** the checklist proposes less where an idea does not fit your project,
+  and it now asks whether an agent can change the test it is judged by. Run the review again if
+  you use agents that write or edit tests.
 - **Why:** we applied his [argue the opposite](ideas/2026-03-28-ask-llm-to-argue-the-opposite.md)
   idea to the checklist itself. A fresh agent, given only the checklist, the idea files and the 16
   field reports, argued against every item; we checked each claim against the reports and the
@@ -36,6 +39,8 @@ Newest first.
 
 ## 2026-11-28 — X sweep 2026-11-05 to 11-28
 
+- **What changed for you:** two new ideas to read. The checklist is the same, so there is no need
+  to run the review again.
 - **Sources covered:** X posts and replies 2026-11-05 to 2026-11-28 (profile Posts and Replies
   tabs, 10 items). Bearblog, GitHub repos and gists, Hacker News, and talks: nothing new since
   2026-11-07. A top-up of 2026-11-29 to 12-05 found nothing new on X or Bearblog.
@@ -58,6 +63,9 @@ No change to [checklist.md](checklist.md) with this sweep.
 
 ## 2026-11-16 — recommend by the cost seen, a "retired" outcome (no new ideas)
 
+- **What changed for you:** the review recommends a change only for a problem your project has
+  already had, and says what the change costs you each week. Run it again if you applied rules
+  that nobody follows; it can now propose to retire them.
 - **Why:** two field reports from one real revisit (issues 10 and 11). The review graded each gap
   against the idea, not against a cost in the project, and wrote "do" on every gap; four applied
   rules did not fit, and one was removed the same day. Rules applied at the first review that

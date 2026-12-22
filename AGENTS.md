@@ -108,6 +108,9 @@ Field rules:
   Context), except parts marked "Our reading" or "our addition". Every item links its ideas.
 - `corrections.md` lists errors in what we told projects to do, with how to recognise and repair
   them; a revisit reads it first. Add an entry whenever a published instruction proves wrong.
+  A dated "run the review again" notice for a correction (README, `scripts/build.mjs` for
+  `llms.txt`, the top of `corrections.md`) stays for two monthly releases, then goes; the
+  entry itself stays, so a later revisit still finds it. The C1 notice goes with 2027.01.
 - Apply steps are our translation of his idea into practice (README, llms.txt and llms-full.txt
   say so). A step marked "Our reading" or "our addition" goes further than the idea itself.
   When every Apply step does, drop the per-step labels and put one line right under
@@ -134,7 +137,9 @@ Field rules:
    Never edit those generated files by hand.
 3. Run `node scripts/validate.mjs` and `npx markdownlint-cli2 "**/*.md"`. Both must pass before
    you commit.
-4. Add an entry to `log.md` for each sweep: date, period covered, ideas added and changed.
+4. Add an entry to `log.md` for each sweep: date, period covered, ideas added and changed. Start
+   it with one "**What changed for you:**" line in plain words, for a reader who only applies the
+   ideas: what is new, and whether to run the review again.
 5. Commit with Conventional Commits (below). One logical change per commit.
 
 ## Commit messages
