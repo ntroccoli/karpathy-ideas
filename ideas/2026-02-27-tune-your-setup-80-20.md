@@ -23,9 +23,10 @@ Karpathy comments on a chart from Cursor that shows agent requests overtaking ta
 
 ## Apply
 
-- Reserve a fixed block each week (one afternoon) to try one new agent technique on a low-risk task.
-- Write down the result. Move it into your main setup only if it beat the old way.
-- Re-test things that failed three months ago, because models change.
+- Reserve about a fifth of your time to try the next step up in your agent setup.
+- Our reading: try it on a low-risk task.
+- Our reading: write down the result. Move it into your main setup only if it beat the old way.
+- Our reading: re-test things that failed before, because the best setup keeps changing.
 
 ## Context
 

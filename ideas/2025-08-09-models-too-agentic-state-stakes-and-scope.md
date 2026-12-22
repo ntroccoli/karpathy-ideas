@@ -24,7 +24,7 @@ Karpathy notes that models tuned hard on benchmarks are agentic by default. They
 ## Apply
 
 - Begin prompts with the scope: 'quick look, this one file, no tools' or 'deep, verify every claim'.
-- Match the effort setting to the task. Use low effort for lookups and high for risky changes.
+- Our reading: match the effort setting to the task. Use low effort for lookups and high for risky changes.
 - Name the files the agent should read, so it does not search everything.
 
 ## Context

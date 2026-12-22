@@ -14,7 +14,7 @@ kind: practice
 
 # LLMs need the practice problems of a textbook
 
-Karpathy notes that a textbook has three kinds of content. Exposition matches pretraining. Worked problems match supervised finetuning. Practice problems with answers match RL. LLMs have plenty of the first two. The third is the nascent frontier. Later posts extend this. In November 2024 he said exercise pages gathered at scale now move billions of weights, so textbooks are partly written for LLMs. In August 2025 he proposed turning each textbook into LLM-first material: markdown exposition, worked problems as examples, practice problems as RL environments with answer keys, and problem generators.
+Karpathy notes that a textbook has three kinds of content. Exposition matches pretraining. Worked problems match supervised finetuning. Practice problems with answers match RL. LLMs have plenty of the first two. The third is the nascent frontier. Later posts extend this. In November 2024 he said that collecting exercise pages at scale now moves billions of dollars, and that textbooks are now written mainly for LLMs. In August 2025 he proposed turning each textbook into LLM-first material: markdown exposition, worked problems as examples, practice problems as RL environments with answer keys, and problem generators.
 
 ## In his words
 

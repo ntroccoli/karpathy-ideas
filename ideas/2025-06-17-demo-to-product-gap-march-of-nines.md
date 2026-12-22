@@ -30,7 +30,7 @@ demos unimpressive and thinks "year of agents" claims are too fast.
 ## Apply
 
 - Test an agent feature on the rare and awkward cases, not on the demo path. Measure its failure rate.
-- Set a target in nines (for example 99.9% of runs pass your check) before you ship.
+- Our reading: set a target in nines (for example 99.9% of runs pass your check) before you ship.
 - For production code, keep human review and tests; use vibe coding only where a failure is cheap.
 - When you read a launch demo, ask what the failure rate is and who handles failures.
 

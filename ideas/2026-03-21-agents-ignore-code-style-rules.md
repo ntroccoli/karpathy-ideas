@@ -29,7 +29,7 @@ not yet taken.
 
 ## Apply
 
-- Put hard rules in a check the agent must pass (linter, formatter, test), not only in prose.
+- Our reading: put hard rules in a check the agent must pass (linter, formatter, test), not only in prose.
 - Add a hook or a final "simplify" pass that asks the agent to remove duplication it created.
 - Review diffs for copy-pasted blocks. Ask the agent to extract them before you merge.
 

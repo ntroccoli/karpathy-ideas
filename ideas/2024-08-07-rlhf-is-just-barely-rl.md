@@ -21,7 +21,8 @@ because judging is easier than writing. In his 2025 Dwarkesh interview he told h
 hits labs that use an LLM to give partial credit. In one run the reward jumped to perfect. The
 answers had turned into nonsense, a string of repeated letters, and the judge rated it fully
 correct. You can add such cases to the judge's training data, but there are endless more. So a
-judge works for perhaps 10 or 20 optimisation steps, not hundreds.
+judge works only for a limited number of steps: a few hundred or thousand for RLHF in the 2024 post,
+perhaps 10 or 20 in the 2025 interview.
 
 ## Apply
 

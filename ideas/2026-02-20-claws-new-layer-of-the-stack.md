@@ -26,7 +26,7 @@ Karpathy bought a Mac mini to try "claws": persistent personal agents that handl
 - Prefer a claw whose core you can read in one session. Count the lines before you trust it.
 - Run it in containers with only the credentials and folders it needs.
 - Treat community skills as untrusted code. Read them before install.
-- Do not point an always-on agent at your main accounts until you have tested its limits.
+- Our reading: do not point an always-on agent at your main accounts until you have tested its limits.
 
 ## Context
 

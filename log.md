@@ -11,6 +11,13 @@ Newest first.
 - **Changed:** the measuring part of the checklist names Codex's log folder and usage records, and
   says to write "not shown" where a log does not hold a number. Log entries now start with "What
   changed for you" (added to the three before this one).
+- **Fixed:** we checked seven early posts (2023-12 to 2024-12) against their full text.
+  - [LLMs need the practice problems of a textbook](ideas/2025-01-30-textbooks-exposition-worked-problems-practice.md):
+    he said exercise pages move billions of dollars, not billions of weights.
+  - [An LLM judge gets gamed](ideas/2024-08-07-rlhf-is-just-barely-rl.md): the limit on steps
+    differs between his 2024 post and his 2025 interview; the file now gives both.
+  - Steps and remarks of ours in eight more idea files are now labelled "Our reading"; two numbers
+    of ours (one afternoon, three months) are gone from the 80/20 idea.
 - **Checklist impact:** procedure only (measuring from session logs); no question changed.
 
 ## 2026-12-05 — the checklist argued against itself (no new ideas)

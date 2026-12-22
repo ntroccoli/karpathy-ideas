@@ -1053,7 +1053,7 @@ not yet taken.
 
 ## Apply
 
-- Put hard rules in a check the agent must pass (linter, formatter, test), not only in prose.
+- Our reading: put hard rules in a check the agent must pass (linter, formatter, test), not only in prose.
 - Add a hook or a final "simplify" pass that asks the agent to remove duplication it created.
 - Review diffs for copy-pasted blocks. Ask the agent to extract them before you merge.
 
@@ -1692,9 +1692,10 @@ Karpathy comments on a chart from Cursor that shows agent requests overtaking ta
 
 ## Apply
 
-- Reserve a fixed block each week (one afternoon) to try one new agent technique on a low-risk task.
-- Write down the result. Move it into your main setup only if it beat the old way.
-- Re-test things that failed three months ago, because models change.
+- Reserve about a fifth of your time to try the next step up in your agent setup.
+- Our reading: try it on a low-risk task.
+- Our reading: write down the result. Move it into your main setup only if it beat the old way.
+- Our reading: re-test things that failed before, because the best setup keeps changing.
 
 ## Context
 
@@ -1745,7 +1746,7 @@ Karpathy bought a Mac mini to try "claws": persistent personal agents that handl
 - Prefer a claw whose core you can read in one session. Count the lines before you trust it.
 - Run it in containers with only the credentials and folders it needs.
 - Treat community skills as untrusted code. Read them before install.
-- Do not point an always-on agent at your main accounts until you have tested its limits.
+- Our reading: do not point an always-on agent at your main accounts until you have tested its limits.
 
 ## Context
 
@@ -3734,7 +3735,7 @@ Karpathy notes that models tuned hard on benchmarks are agentic by default. They
 ## Apply
 
 - Begin prompts with the scope: 'quick look, this one file, no tools' or 'deep, verify every claim'.
-- Match the effort setting to the task. Use low effort for lookups and high for risky changes.
+- Our reading: match the effort setting to the task. Use low effort for lookups and high for risky changes.
 - Name the files the agent should read, so it does not search everything.
 
 ## Context
@@ -4013,7 +4014,7 @@ demos unimpressive and thinks "year of agents" claims are too fast.
 ## Apply
 
 - Test an agent feature on the rare and awkward cases, not on the demo path. Measure its failure rate.
-- Set a target in nines (for example 99.9% of runs pass your check) before you ship.
+- Our reading: set a target in nines (for example 99.9% of runs pass your check) before you ship.
 - For production code, keep human review and tests; use vibe coding only where a failure is cheap.
 - When you read a launch demo, ask what the failure rate is and who handles failures.
 
@@ -5252,7 +5253,7 @@ Date: 2025-01-30 · Kind: practice · Source: https://x.com/karpathy/status/1885
 
 # LLMs need the practice problems of a textbook
 
-Karpathy notes that a textbook has three kinds of content. Exposition matches pretraining. Worked problems match supervised finetuning. Practice problems with answers match RL. LLMs have plenty of the first two. The third is the nascent frontier. Later posts extend this. In November 2024 he said exercise pages gathered at scale now move billions of weights, so textbooks are partly written for LLMs. In August 2025 he proposed turning each textbook into LLM-first material: markdown exposition, worked problems as examples, practice problems as RL environments with answer keys, and problem generators.
+Karpathy notes that a textbook has three kinds of content. Exposition matches pretraining. Worked problems match supervised finetuning. Practice problems with answers match RL. LLMs have plenty of the first two. The third is the nascent frontier. Later posts extend this. In November 2024 he said that collecting exercise pages at scale now moves billions of dollars, and that textbooks are now written mainly for LLMs. In August 2025 he proposed turning each textbook into LLM-first material: markdown exposition, worked problems as examples, practice problems as RL environments with answer keys, and problem generators.
 
 ## In his words
 
@@ -5547,7 +5548,8 @@ because judging is easier than writing. In his 2025 Dwarkesh interview he told h
 hits labs that use an LLM to give partial credit. In one run the reward jumped to perfect. The
 answers had turned into nonsense, a string of repeated letters, and the judge rated it fully
 correct. You can add such cases to the judge's training data, but there are endless more. So a
-judge works for perhaps 10 or 20 optimisation steps, not hundreds.
+judge works only for a limited number of steps: a few hundred or thousand for RLHF in the 2024 post,
+perhaps 10 or 20 in the 2025 interview.
 
 ## Apply
 
@@ -5609,7 +5611,7 @@ Karpathy says his micrograd project stagnated until he made a from-scratch video
 
 ## Context
 
-- Posted 2024-02-21. This post was about teaching; AI makes the ramp cheap to produce.
+- Posted 2024-02-21. This post was about teaching. Our reading: AI makes the ramp cheap to produce.
 
 ---
 
@@ -5617,7 +5619,7 @@ Date: 2024-02-10 · Kind: practice · Source: https://x.com/karpathy/status/1756
 
 # Learning takes effort, unlike entertainment
 
-Karpathy says much "educational" short video is entertainment. Learning should feel like effort, like sweating at the gym. He suggests you declare your intent as binary: you are entertained, or you are learning. For learning, go to the meal (textbooks, docs, papers), set aside about four hours, take notes, reread and rephrase. The idea matters more with LLMs, because a model can make passive explanations that feel like learning and are not.
+Karpathy says much "educational" short video is entertainment. Learning should feel like effort, like sweating at the gym. He suggests you declare your intent as binary: you are entertained, or you are learning. For learning, go to the meal (textbooks, docs, papers), set aside about four hours, take notes, reread and rephrase. Our reading: the idea matters more with LLMs, because a model can make passive explanations that feel like learning and are not.
 
 ## In his words
 
@@ -5626,7 +5628,7 @@ Karpathy says much "educational" short video is entertainment. Learning should f
 
 ## Apply
 
-- Ask the model to quiz you, to make you rebuild a result from memory, and to critique your explanation, not only to summarize.
+- Our reading: ask the model to quiz you, to make you rebuild a result from memory, and to critique your explanation, not only to summarize.
 - Block a long focused session for a new topic. Take notes by hand or in your own words.
 - Say at the start whether you want entertainment or learning.
 
@@ -5664,13 +5666,14 @@ Karpathy points to a risk beyond prompt injection: poisoned training text or ope
 
 ## Apply
 
-- Treat third-party models, skills and MCP servers as untrusted code. Read them before use.
+- Treat a third-party model as untrusted, even after safety finetuning.
+- Our reading: treat third-party skills and MCP servers the same way. Read them before use.
 - Our reading: run new tools in a sandbox, with no access to secrets.
 - Our reading: limit what an agent can do with scoped tokens.
 
 ## Context
 
-- Posted 2024-01-12, from a paper on sleeper agents. Still relevant to skills and MCP servers.
+- Posted 2024-01-12, from a paper on sleeper agents. Our reading: still relevant to skills and MCP servers.
 
 ---
 
