@@ -2,8 +2,8 @@
 max_concurrency = 4
 # 429 and 503 mean rate-limited (Hacker News answers bots with 503), not a broken link.
 accept = ["200..=299", "429", "503"]
-# x.com and twitter.com block automated clients; their links are checked by humans.
-exclude = ['^https://(x|twitter)\.com/', '^https://raw\.githubusercontent\.com/ntroccoli/karpathy-ideas/']
+# x.com, twitter.com and Medium block automated clients; their links are checked by humans.
+exclude = ['^https://(x|twitter)\.com/', '^https://karpathy\.medium\.com/', '^https://raw\.githubusercontent\.com/ntroccoli/karpathy-ideas/']
 exclude_path = ["node_modules", "CODE_OF_CONDUCT.md"]
 cache = true
 max_cache_age = "7d"
