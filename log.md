@@ -3,6 +3,16 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-21 — where other agents keep their logs (no new ideas)
+
+- **What changed for you:** if you use Codex, the review now says where its session logs are. If
+  you use Cursor, it says which numbers may be missing. There is no need to run the review again.
+- **Why:** an outside review found that "measuring from session logs" described Claude Code only.
+- **Changed:** the measuring part of the checklist names Codex's log folder and usage records, and
+  says to write "not shown" where a log does not hold a number. Log entries now start with "What
+  changed for you" (added to the three before this one).
+- **Checklist impact:** procedure only (measuring from session logs); no question changed.
+
 ## 2026-12-05 — the checklist argued against itself (no new ideas)
 
 - **What changed for you:** the checklist proposes less where an idea does not fit your project,

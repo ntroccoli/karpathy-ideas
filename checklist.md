@@ -386,7 +386,15 @@ per reply (context at the first call and at the peak, A1 and step 5); `message.m
 tool calls and their inputs (B2, B5, B8). A reply with several content blocks is written as
 several lines with the same `message.id` and usage: count one API call per message id, or calls
 and tokens double. Count tool calls, not all text: a search over all text
-also matches the rules quoted in the loaded instructions. Other agents keep similar logs.
+also matches the rules quoted in the loaded instructions.
+
+Other agents, as found in 2026-12; check your version. Codex keeps one JSONL file per session in
+`~/.codex/sessions/YYYY/MM/DD/` (or under `CODEX_HOME`), with older ones in `archived_sessions/`.
+Its `token_count` events hold the last and the total usage, and its newer usage records carry a
+`response_id`: count each one once
+([source](https://github.com/openai/codex/blob/main/codex-rs/protocol/src/protocol.rs)). For Cursor
+we found no official description of its chat files, and users report missing or zero token
+counts. Where an agent's logs do not hold a number, write "not shown" and do not estimate it.
 
 Two counts that are easy to miss. For A2, count the messages that wake a long session, times the
 context each one re-reads: in one setup (the maintainer's own, 2026-11), 2,320 wake-ups in a week each re-read more than 300k
