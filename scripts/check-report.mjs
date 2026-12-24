@@ -22,13 +22,14 @@ export const ENUMS = {
   outcome: ['applied', 'later', 'skipped', 'retired', 'none'],
   proof: ['proven', 'waiting', 'stopped_holding', 'failed', 'not_shown', 'none'],
   basis: ['measured', 'inferred', 'judged'],
+  lives_in: ['check', 'template', 'page', 'always_loaded', 'one_off'], // optional, since 2026-12-24
 };
 export const EXAMPLE_ID = '3f1c2a9e-7b4d-4e8a-9c61-2d5b8e0f4a17'; // the id in docs/field-reports.md
 export const FEEDBACK = ['unclear', 'hard_to_measure', 'not_covered', 'done_when', 'low_value'];
 export const CONSENT = 'I read the exact text; it has no confidential details, code or secrets; I license it under CC BY 4.0.';
 const TOP = ['schema', 'report_id', 'date', 'log_entry', 'checklist_commit', 'run', 'reviewer', 'level', 'project',
   'agent', 'model', 'items', 'feedback'];
-const ITEM = ['q', 'grade', 'outcome', 'proof', 'basis', 'measure', 'method', 'pitfall', 'idea'];
+const ITEM = ['q', 'grade', 'outcome', 'proof', 'basis', 'measure', 'method', 'pitfall', 'idea', 'lives_in'];
 
 // Invisible and bidi code points: variation selectors, tags, zero-width, word joiner, bidi controls, BOM.
 const INVISIBLE = /[\u{FE00}-\u{FE0F}\u{E0100}-\u{E01EF}\u{E0000}-\u{E007F}\u{200B}-\u{200F}\u{2060}-\u{2064}\u{202A}-\u{202E}\u{2066}-\u{2069}\u{061C}\u{FEFF}\u{00AD}]/u;
@@ -136,6 +137,7 @@ export function validate(r) {
       oneOf(`${f}.outcome`, it.outcome, ENUMS.outcome);
       oneOf(`${f}.proof`, it.proof, ENUMS.proof);
       oneOf(`${f}.basis`, it.basis, ENUMS.basis);
+      if (it.lives_in !== undefined) oneOf(`${f}.lives_in`, it.lives_in, ENUMS.lives_in);
       if (it.outcome === 'applied' && it.proof === 'none') err(`${f}.proof`, 'is "none" for an applied change', 'use proven, waiting, stopped_holding, failed or not_shown');
       if (it.measure !== undefined) {
         const m = it.measure;

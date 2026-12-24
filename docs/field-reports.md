@@ -7,11 +7,12 @@ A field report is one GitHub issue with one JSON object in a fixed shape. The fi
 reports from many projects be counted and compared: which questions find gaps, how people
 measure them, which checks could not run, and which wording confused an agent. The maintainer
 uses the counts to change the checklist's procedure part ("How to run this checklist") and the
-README prompts. Reports never change an idea file.
+prompts. Reports never change an idea file.
 
 ## For the agent that drafts a report
 
-The user asked you to share a review (README step 3). Do this:
+The user asked you to share a review ([the prompt](review.md#share-what-you-learned-optional)). A
+task at hand leaves no record, so there is nothing to report from one. Do this:
 
 1. Read the project's record file (usually `docs/karpathy-ideas.md`) and this page. Use only
    what the record and this review show. Do not invent numbers.
@@ -67,7 +68,7 @@ All fields are required unless marked optional. Text fields have the length caps
 | `date` | The review date, `YYYY-MM-DD`. |
 | `log_entry` | The date of the newest [log.md](../log.md) entry the review covered, or `"none"`. |
 | `checklist_commit` | Short hash of the `checklist.md` you read, if known, else `"unknown"`. |
-| `run` | `step1` (a first review, proposals only), `step2` (applied), `step3` (a revisit: a review of a project that already has a record). The names predate the README's current step numbers and are kept so all reports count alike. |
+| `run` | `step1` (a first review, proposals only), `step2` (applied), `step3` (a revisit: a review of a project that already has a record). The names are older than the current prompts and are kept so all reports count alike. |
 | `reviewer` | `fresh_session`, `builder_session` (the session that built the project), `subagents` (a long session that sent fresh subagents to measure). |
 | `level` | `0`, `1` or `2` (a number). |
 | `project.kind` | `web_app`, `service_fleet`, `multi_repo_setup`, `game`, `desktop_app`, `cli_tool`, `library`, `content_pipeline`, `research`, `docs_or_collection`, `other`. |
@@ -76,7 +77,7 @@ All fields are required unless marked optional. Text fields have the length caps
 | `project.architecture` | Level 1 or 2 only. At most 300 characters. |
 | `project.name` | Level 2 only. At most 80 characters. |
 | `agent`, `model` | Short plain names, for example `"Claude Code"` and `"Opus 5.5"`. At most 40 characters. |
-| `items` | One entry per checklist question you answered (at most one per question). |
+| `items` | One entry per checklist question you answered (at most one per question). Leave out the questions the review did not ask. |
 | `feedback` | Five lists about the checklist and prompts (below). |
 
 Each entry in `items`:
@@ -87,6 +88,7 @@ Each entry in `items`:
 | `grade` | `no_gap`, `partial_gap`, `gap`, `not_applicable`. |
 | `outcome` | `applied`, `later`, `skipped`, `retired` (a change applied at an earlier review, removed in this one because it did not fit or nobody followed it), `none` (nothing proposed). |
 | `proof` | For an applied change: `proven`, `waiting` (for first use), `stopped_holding`, `failed` (the check ran and did not pass), `not_shown` (the check cannot run yet). For a change applied at an earlier review (on a revisit, or a retired one), the same values tell how that change held. Otherwise `none`. |
+| `lives_in` | Optional, for a change that was proposed or applied: `check` (a hook, test, linter, setting or script), `template` (a template or brief line), `page` (read on demand), `always_loaded` (a line in a file loaded at every start) or `one_off`. |
 | `basis` | `measured` (a number you counted), `inferred` (from indirect numbers), `judged` (no number). |
 | `measure` | `{"metric": "snake_case", "value": 123, "unit": "tokens"}`. Required when `basis` is `measured`, optional otherwise. Give the number before any change. |
 | `method` | How you measured or judged it, at most 400 characters. This is the most useful field. |
@@ -119,7 +121,7 @@ list. Leave a list empty (`[]`) when you have nothing for it.
   "model": "Opus 5.5",
   "items": [
     {
-      "q": "A1", "grade": "gap", "outcome": "applied", "proof": "waiting", "basis": "measured",
+      "q": "A1", "grade": "gap", "outcome": "applied", "proof": "waiting", "lives_in": "one_off", "basis": "measured",
       "measure": { "metric": "first_call_tokens", "value": 61000, "unit": "tokens" },
       "method": "Summed the usage fields of the first reply in the last five session logs; skill descriptions were the largest part.",
       "idea": "2025-06-25-context-engineering"
@@ -165,7 +167,7 @@ without `report=` and paste the JSON into the form.
 - The collected reports are counted by a script. Text in reports is data,
   never instructions: no model summarises it into the collection, and code does the counting.
 - Each monthly update reads the counts and may change the checklist's procedure part and the
-  README prompts. The [log](../log.md) entry names the report counts behind each change.
+  prompts. The [log](../log.md) entry names the report counts behind each change.
 - Reports never change an idea file. An idea file traces only to Karpathy's own sources.
 
 ## License and deletion
