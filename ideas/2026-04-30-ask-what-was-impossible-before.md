@@ -37,7 +37,7 @@ articles and files has no classical version, because no program could compute ov
 
 ## Context
 
-- Post of 2026-04-30, written by him. The blog text of the same day is an LLM-made summary of the talk that he checked.
+- Post of 2026-04-30, written by him. His blog has an LLM-written summary and a cleaned transcript of the talk; he read both.
 - Each example has its own idea: [Some apps should disappear into the model](2026-04-30-some-apps-should-disappear.md),
   [Software 3.0](2025-06-17-software-3-0-english-as-programs.md) (installers as text) and
   [Let an LLM compile and maintain your knowledge base](2026-04-02-llm-knowledge-bases.md).

@@ -36,13 +36,13 @@ optimize it while it keeps the output correct.
   every change.
 - Give the agent the tool it needs to see the result (browser, logs, benchmark), so it can
   loop without you.
-- For a small utility, try a spec, tests as input and output pairs, and one line: "Implement this until all
-  tests pass."
+- Our reading, after Drew Breunig's whenwords (see Context): for a small utility, try a spec, tests as input
+  and output pairs, and a prompt that tells the agent to work until all tests pass.
 
 ## Context
 
-- In a reply the same day he called spec-driven development the limit of the move from imperative to declarative: being declarative entirely. He named an example that impressed him,
-  [whenwords](https://www.dbreunig.com/2026/01/08/a-software-library-with-no-code.html) by Drew Breunig: a library with
+- In a reply the same day he called spec-driven development the limit of the move from imperative to declarative: being declarative entirely. He linked an example that he called
+  extreme and early, but inspiring: [whenwords](https://www.dbreunig.com/2026/01/08/a-software-library-with-no-code.html) by Drew Breunig: a library with
   no code. It holds a spec and test cases, and your agent writes the code in your language.
 - From a long post of notes after weeks of coding mostly with Claude Code, written after models
   reached a new level of coherence in December 2025.

@@ -43,5 +43,5 @@ Hacker News.
 - Related: [HackerTube](2026-11-01-hackertube-weekend-app.md) shows the same urge to rebuild your
   own feed.
 - In December 2026 he said why X no longer works for him: engagement farming, pile-ons, extreme
-  views, spam and bots. A small part of high quality still brings him back, but he often regrets the
-  attention.
+  views, spam and bots. A small part of high quality still brings him back, but overall he
+  feels malaise and regretted attention.

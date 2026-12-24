@@ -17,10 +17,10 @@ kind: practice
 The line in the title is by @yacineMTB (2026-02-04), and Karpathy cites it often. He said he
 thinks about this often, because he feels it become the bottleneck. What is in his head is private
 to the LLM. It does not know what he knows, and he does not know what he does not know, so the
-"mind meld" works only moderately well. He returned to the line at Sequoia Ascent 2026. Even if
-agents do more of the work, a human must know what is worth building, which question matters,
-which result looks wrong and which trade-off is fine. This is why he likes LLM knowledge bases:
-they turn information into understanding, not only answers. A reply on his wiki workflow makes
+"mind meld" works only moderately well. He returned to the line at Sequoia Ascent 2026. The
+agents still need someone to direct them. That person must know the goal, the reason for it and what to
+ask for, and without understanding they direct badly. This is one reason why he likes
+LLM knowledge bases: each new view of the same information gives him insight. A reply on his wiki workflow makes
 the same point: LLM tools let you skip writing, but not reading and thinking.
 
 ## In his words
@@ -41,7 +41,7 @@ the same point: LLM tools let you skip writing, but not reading and thinking.
 ## Context
 
 - X reply of 2026-03-31; Sequoia Ascent 2026 fireside chat, published on his blog on 2026-04-30.
-  The blog text is an LLM-made summary that he checked and posted.
+  The points here are in its transcript.
 - Related: [LLM knowledge bases](2026-04-02-llm-knowledge-bases.md),
   [Explain things to agents](2026-03-20-explain-to-agents-not-people.md) and
   [Work rises into oversight](2026-10-02-oversight-and-discardable-software.md).

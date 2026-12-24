@@ -33,7 +33,7 @@ surprising; he guessed at taste, a small sample, or weak examples, and waited fo
 ## Apply
 
 - Compare a new large model with the older one on creative and open tasks, not only on math or code.
-- Compare two models blind, as he did: one prompt, two answers side by side labelled only A and B,
+- Compare two models blind, as readers did in his poll: one prompt, two answers side by side labelled only A and B,
   the new model not always on the same side. Choose first, reveal after.
 - Judge with careful side-by-side reading; a quick poll mixes taste levels and small samples.
 - Look for the odd phrases, tropes and formulaic parts in the older answer, which a careful reader

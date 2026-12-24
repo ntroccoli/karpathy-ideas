@@ -53,5 +53,5 @@ picks sources and asks questions; the LLM does the bookkeeping that makes people
 - How to structure it: [An LLM wiki has three layers and three operations](2026-04-04-llm-wiki-layers-and-operations.md).
   Ownership: [Personal AI memory should be explicit files](2026-04-04-explicit-personal-memory-as-files.md).
   Inputs: [Convert books and PDFs with an agent](2026-04-02-convert-documents-with-an-agent.md).
-- At Sequoia 2026 he called this his clearest example of information work that no classical
+- At Sequoia 2026 he gave this as an example of information work that no classical
   program could do: see [understanding is the bottleneck](2026-03-31-understanding-is-the-bottleneck.md).

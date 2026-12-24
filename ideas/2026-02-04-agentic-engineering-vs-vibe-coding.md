@@ -24,7 +24,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
 ## Apply
 
 - Use vibe coding (accept output unchecked) only for throwaway work.
-- For real software, do the whole job as he lists it: design the spec, supervise the plan, read the diffs, write tests, build evaluation loops, manage permissions, and give each agent its own worktree.
+- For real software, do the whole job, as the LLM-written summary of his 2026 talk lists it (he read and published it): design the spec, supervise the plan, read the diffs, write tests, build evaluation loops, manage permissions, and give each agent its own worktree.
 - Our reading: treat agent use as a skill: write down what works, and share it with the team.
 
 ## Context
@@ -33,7 +33,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
   does not replace that idea: he still calls vibe coding fine for throwaway work and prototypes,
   and adds a professional mode beside it.
 - Related: [Coding agents make subtle conceptual mistakes, so watch them](2026-01-26-coding-agents-make-subtle-conceptual-mistakes.md) and [Expertise may matter more with agents, not less](2026-01-26-expertise-multiplier-generalists-and-10x.md).
-- Sequoia 2026 summary (blog): vibe coding raises the floor, agentic engineering raises the
+- At Sequoia 2026 (transcript on his blog): vibe coding raises the floor, agentic engineering raises the
   ceiling. His example of why a human must review: in MenuGen the agent matched Stripe payments
   to users by email, which can differ from the login email. He insisted on persistent user IDs.
   See [Vibe coding a real app](2025-04-27-vibe-coding-real-app-lessons.md).

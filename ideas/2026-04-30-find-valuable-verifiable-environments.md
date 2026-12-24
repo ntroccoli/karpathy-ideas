@@ -14,12 +14,12 @@ kind: practice
 
 # Find valuable domains that are verifiable and undertrained
 
-Karpathy gives founders one concrete angle. Look for a field that is worth a lot, easy to check and
-little trained on by frontier labs. If you can build an environment where a model tries actions and
-gets a reliable reward, you may improve it by finetuning or reinforcement learning even when
-the base model is weak there. Coding and maths are already heavily targeted. Many economically
-important fields may have verifiable structure that nobody has used yet. He calls this a
-startup wedge.
+Asked what founders should do while the labs race ahead in coding and maths, Karpathy gives one
+angle. A task that can be checked is tractable, because reinforcement learning can train on it at
+length. That holds even when the labs do not focus on it. If you can build such an environment, or
+diverse examples, you can finetune a model yourself, with good results. He says
+that there are valuable environments that are not in the mix of the frontier labs, and he keeps his
+own examples to himself. The LLM-written summary of the talk calls this a startup wedge.
 
 ## Apply
 
@@ -33,5 +33,5 @@ startup wedge.
 - Builds on [Jagged intelligence follows verifiability and training focus](2026-03-20-jagged-intelligence-follows-verifiability.md) and
   [Software 2.0 automates what you can verify](2025-11-17-software-2-automates-what-you-can-verify.md).
 - Our reading: this is a founder hypothesis from a talk, not a tested result.
-- Source: his blog post of 2026-04-30, an LLM-made summary of his Sequoia Ascent 2026 talk that
-  he checked and published, with the video linked.
+- Source: the transcript of his Sequoia Ascent 2026 talk, cleaned by an LLM. He published it on his blog on
+  2026-04-30 after an LLM-written summary, and read both.

@@ -25,5 +25,5 @@ Karpathy asked for a measurable definition of "slop". He feels he can judge a sl
 
 - Post and replies of 2025-11-22. He suggested using small series of LLMs and thinking-token budgets as ways to measure it.
 - Related: [The slopacolypse of 2026](2026-01-26-slopacolypse-2026.md) and [Self-distillation: slop leaks](2026-05-01-self-distillation-slop-leaks.md).
-- In December 2025 he described the opposite, "food for thought": a text that makes your own
-  thinking after it rewarding. He says that LLMs have no equivalent of this.
+- In December 2025 he described "food for thought": a text that makes your own thinking after it rewarding.
+  He says that LLMs have no equivalent of this. Our reading: it is the opposite of slop.

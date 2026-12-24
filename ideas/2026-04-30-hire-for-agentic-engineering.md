@@ -17,15 +17,15 @@ kind: practice
 If agentic engineering is the new core skill, interviews should test it. Karpathy finds coding
 puzzles a poor match now. He suggests a different task: for example, build a copy of Twitter
 that agents use, get it to a high and safe standard, and let agents simulate activity on it. Then ten Codex agents try to
-break it, and they should fail. This tests
-whether the candidate can split work for agents, write useful specs, keep quality while moving
-fast, review generated work, harden a system, and use agents as leverage instead of producing
-slop. He expects the "10x engineer" gap to widen for people who master these workflows.
+break it, and they should fail. He would watch
+people build a bigger project with the tools they use. The LLM-written summary of the talk lists what this
+tests: splitting work for agents, useful specs, quality at speed, review of generated work, and
+hardening a system. He expects the "10x engineer" gap to widen for people who are very good at this.
 
 ## Apply
 
 - Our reading: give candidates a multi-hour project, a free choice of agent tools, and a deployment target.
-- Score the spec, the review notes, the tests and the security result, not only the final app.
+- Our reading: score the spec, the review notes, the tests and the security result, not only the final app.
 - Run a red-team agent against the result and ask the candidate to fix what it finds.
 - Our reading: ask them to explain a design choice the agent made and why they kept or changed it.
 
@@ -33,5 +33,5 @@ slop. He expects the "10x engineer" gap to widen for people who master these wor
 
 - It follows from
   [Vibe coding raises the floor; agentic engineering raises the ceiling](2026-02-04-agentic-engineering-vs-vibe-coding.md).
-- Source: his blog post of 2026-04-30, an LLM-made summary of his Sequoia Ascent 2026 talk that
-  he checked and published, with the video linked.
+- Source: the transcript of his Sequoia Ascent 2026 talk, cleaned by an LLM. He published it on his blog on
+  2026-04-30 after an LLM-written summary, and read both.

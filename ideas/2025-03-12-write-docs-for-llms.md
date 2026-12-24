@@ -37,8 +37,8 @@ CLI let Claude build a terminal dashboard in about three minutes.
   model would wrongly assume, such as what the library does not work with, and then gives each link
   one line.
 - Offer every important action as a CLI command or API call with clear help and machine-readable
-  output. His 2026 list adds structured logs, setup without a screen, limited permissions and a
-  record of each action.
+  output. The LLM-written summary of his 2026 talk, which he read and
+  published, adds structured logs, setup without a screen, limited permissions and a record of each action.
 - Search your docs for the word "click" and put a command beside each one. He showed Vercel doing
   this with cURL. Our reading: test by asking an agent to do the setup, and count the steps that
   need an account or a browser.
@@ -49,8 +49,8 @@ CLI let Claude build a terminal dashboard in about three minutes.
 
 - Posts of 2025-03-12, 2025-04-21 and 2025-07-10 (what would a paper for an LLM look like?), the
   YC talk of 2025-06-17, and the "Build. For. Agents." post of 2026-02-24. At Sequoia 2026 he
-  listed the same surfaces: markdown docs, CLIs, APIs, MCP servers, schemas and copy-paste agent
-  instructions.
+  asked again for docs made for agents, with a text to paste into his own. The longer list of surfaces
+  (APIs, MCP servers, schemas, logs) is only in the LLM-written summary of that talk.
 - Related facets: [Make the whole DevOps lifecycle agent-native](2026-03-26-devops-as-code-for-agents.md),
   [Apps should be APIs](2026-03-20-apps-become-apis-agents-are-glue.md),
   [Explain things to agents](2026-03-20-explain-to-agents-not-people.md) and
