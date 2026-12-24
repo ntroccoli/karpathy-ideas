@@ -67,7 +67,7 @@ Keep at most twelve ideas, the ones that would change most here; fewer when fewe
 those idea files and read it in full before you write a word about it.** Follow `superseded_by` to his
 newer view. Drop an idea that, once read, does not fit: do not stretch one. A problem that none of his
 ideas speaks to gets one line in the report and no proposal: this check-up proposes only what his ideas
-bring.
+bring. Before you write "none", search once more by the cause of the problem, not by its symptom.
 
 ## 5. Weigh
 
