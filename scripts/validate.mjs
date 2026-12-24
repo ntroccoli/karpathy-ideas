@@ -113,7 +113,13 @@ for (const { file, meta, body, error } of ideas) {
     if (seen.has(file)) err('try.md', `links to ${file} twice`);
     seen.add(file);
   }
-  if (!seen.size) err('try.md', 'has no entries, such as "- **[name](ideas/file.md)**"');
+  const page = readFileSync(join(IDEAS_DIR, '..', 'try.md'), 'utf8');
+  const bullets = page.match(/^[-*+]\s/gm)?.length ?? 0;
+  if (bullets !== seen.size) err('try.md', `${bullets} bullets, ${seen.size} entries: each must start with "- **[name](ideas/file.md)"`);
+  for (const entry of page.split(/^- /m).slice(1)) {
+    const idea = ideas.find(i => entry.includes(`](ideas/${i.file})`));
+    if (idea && (idea.meta.anthropic === true) !== entry.includes('*(Anthropic period)*')) err('try.md', `${idea.file}: "*(Anthropic period)*" must stand there only for an idea marked so`);
+  }
 }
 
 // The README says that the plugin adds nothing to other sessions: that holds while only the user can call the skills.

@@ -39,8 +39,9 @@ for easy copying. He prefers EPUB to PDF because code can parse it into clean te
   objections.
 - Use one chat per chapter so the window stays small and the discussion stays on topic.
 - Have your own reader: ask the agent for one local page with three columns, like the one he made in February 2025
-  (his later reader3 has no question box). Left the
-  chapters, in the middle the text in paragraphs, right one question box with the answer under it. A click
+  (his later reader3 has no question box). The
+  chapters are on the left, the text is in the middle in paragraphs, and one question box with the answer under it
+  is on the right. A click
   chooses a paragraph. The question goes to the model with the name of the book, the whole chapter and the
   paragraph. Our reading: the page can call the command line of the agent you already have, or only copy all
   this for you to paste into a chat.

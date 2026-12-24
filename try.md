@@ -12,7 +12,8 @@ Build this for me, for my case. Read the whole file first, not a summary of it: 
 
 He shared his wiki [in this way](ideas/2026-04-04-idea-file-instead-of-code.md): you get the idea, and
 your agent builds the version that fits you. The page behind each link says what he did, with the source,
-and gives the steps; the steps are ours. Unofficial: he did not write or check this page.
+and gives the steps; the steps are ours. *(Anthropic period)*: he made it with Claude after he joined
+Anthropic in May 2026. Unofficial: he did not write or check this page.
 
 ## Understand something
 
@@ -25,6 +26,7 @@ and gives the steps; the steps are ours. Unofficial: he did not write or check t
 - **[Your town or country as a game map](ideas/2026-11-26-turn-public-data-into-a-game-map.md).** Public
   numbers about people, work and nature on one map that is fun to walk through. *He made one of the
   United States in November 2026, in seven hours; a reader says France took 30 minutes.*
+  *(Anthropic period)*
 
 ## Decide
 
@@ -65,15 +67,13 @@ and gives the steps; the steps are ours. Unofficial: he did not write or check t
 - **[Something that gets better overnight](ideas/2026-03-07-autoresearch-loop.md).** An agent tries,
   measures and keeps what helps, and you find a report and a chart in the morning. Only for things with a
   number, such as a slow page. *He made it for his own research in March 2026, and uses it.*
--
-  **[A list of every time you had to step in](ideas/2025-12-31-review-every-intervention-until-zero.md).**
+- **[A list of every time you had to step in](ideas/2025-12-31-review-every-intervention-until-zero.md).**
   Where you corrected your agent last month, sorted by cause, so you can fix the causes. *His team at
   Tesla did this for the car; for your agent is our version.*
 
 ## Keep what you know
 
--
-  **[A wiki that your agent keeps, with a map of it](ideas/2026-04-04-llm-wiki-layers-and-operations.md).**
+- **[A wiki that your agent keeps, with a map of it](ideas/2026-04-04-llm-wiki-layers-and-operations.md).**
   You drop in articles, notes or book chapters. The agent writes and links the pages and answers from
   them, and the map shows what hangs together. For anyone who follows a subject, a book or a trip for
   weeks. *He made it and uses it, April 2026.*
@@ -104,12 +104,11 @@ and gives the steps; the steps are ours. Unofficial: he did not write or check t
   by hand in 2013, and in 2026 gave a one-sentence request for a similar one.*
 - **[Your own video site](ideas/2026-11-01-hackertube-weekend-app.md).** Only videos from a list that you
   trust, with honest pictures and no account. *He made two, one in two hours (October 2026) and one in
-  three minutes (November 2026).*
+  three minutes (November 2026).* *(Anthropic period)*
 - **[A feed that learns from what you save](ideas/2017-03-14-a-feed-that-learns-from-what-you-save.md).**
   New papers, job adverts or articles, with those like your saved ones on top. *He made it for research
   papers and ran it for years; it is described in 2017 and 2021.*
--
-  **[One page for every device at home](ideas/2025-12-28-let-an-agent-reverse-engineer-your-home-devices.md).**
+- **[One page for every device at home](ideas/2025-12-28-let-an-agent-reverse-engineer-your-home-devices.md).**
   Lights, heating and music in one place, without the makers' apps. For homes with devices on the
   network. *He began in December 2025; in March 2026 he told of an assistant that runs his home by text
   message.*

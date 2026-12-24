@@ -19,7 +19,7 @@ kind: practice
 Karpathy wanted to lower his resting heart rate from 50 to 45 in eight weeks. He says that he should not have to look for an
 app for this. In about an hour Claude made a page for this one experiment. On top stand a few numbers: minutes done, the target, weeks
 done. Under them is a row for each week with a field per day, a bar, a target range and a short note
-on what this week still needs. The present week is bright, and later weeks are dim. The data came from his
+on what this week still needs. The data came from his
 treadmill, whose cloud service Claude had to work out. He had to find errors himself, for example mixed
 units and days on the wrong dates. He had made simpler ones before. A calorie page from 2024 has a number that
 runs down by itself all day and two buttons, one for food and one for exercise.

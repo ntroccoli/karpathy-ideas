@@ -26,8 +26,8 @@ paste it into a chat and discuss it with no code.
 
 ## Apply
 
-- Take any list that is too long to read: jobs, flats, schools, suppliers, papers. His was a public table of
-  occupations. Write one question that a number from 0 to 10 can answer, and have the agent score each item with it.
+- His list was a public table of occupations. Our reading: any list that is too long to read will do, such as job
+  adverts, flats, schools, suppliers or papers. Write one question that a number from 0 to 10 can answer, and have the agent score each item with it.
 - Score items with a rubric that has calibration anchors per band, and store the rationale
   next to each score.
 - Try the first ten items and read the reasons before you run the whole list. Save after each item, so a stopped run

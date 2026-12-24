@@ -18,8 +18,7 @@ kind: practice
 
 Karpathy wanted to sleep better, and asked first how to measure it. Four devices offered a score, so he used
 all four for about two months. Each morning he put their numbers in one sheet: one row per day,
-one group of columns per device, an average, and notes on what was special that day, such as a hotel or an
-illness. Then he looked in three ways. How are the scores of each device spread? Two gave top
+one group of columns per device, and notes on what was special, such as a hotel or an illness. Then he looked in three ways. How are the scores of each device spread? Two gave top
 marks far too easily, and a third a little. Which devices agree with each other? The best pair had a correlation of 0.65,
 the worst 0.14. And which one matches how he felt? Two devices passed, and the one he had worn for
 months before was close to a random number. The same sheet showed that his resting heart

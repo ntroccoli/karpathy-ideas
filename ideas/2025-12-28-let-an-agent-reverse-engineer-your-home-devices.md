@@ -35,6 +35,7 @@ Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code
 ## Context
 
 - Post of 2025-12-28 and replies the same day. The routines and the camera are from the No Priors podcast of
-  2026-03-20: see [Apps should be APIs](2026-03-20-apps-become-apis-agents-are-glue.md). That the vision model runs on
+  2026-03-20, where he also tells how the agent found his music system and played a song in the study after about three
+  requests: see [Apps should be APIs](2026-03-20-apps-become-apis-agents-are-glue.md). That the vision model runs on
   a machine of his own is from his [post of 2026-02-25](https://x.com/karpathy/status/2026731645169185220).
 - Related: [Arrange your work so that it needs almost no action from you](2025-12-28-aggressively-jit-your-work.md) and [Some apps should disappear](2026-04-30-some-apps-should-disappear.md).

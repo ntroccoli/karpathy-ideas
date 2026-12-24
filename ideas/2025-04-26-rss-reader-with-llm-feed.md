@@ -34,7 +34,8 @@ Hacker News.
 
 - Install a feed reader and subscribe to blogs you trust, starting from a curated list.
 - Write the ranking rules for your feed in plain words and have an LLM score each item.
-- Ask an agent to build a small reader or a daily digest if you want custom behaviour.
+- Ask an agent to build a small reader or a daily digest if you want custom behaviour. A digest he likes, AI News,
+  has two levels: a complete list below, so you miss nothing, and a short summary on top.
 - Our reading of two replies of his from early 2025: give the feed sections by community, as he does with lists of
   people on X, and groups of muted words that you can switch on and off, which he wished for. Example: mute one group
   during an election.
@@ -49,6 +50,7 @@ Hacker News.
   feed reader, NetNewsWire. The muted groups:
   [2025-02-16](https://x.com/karpathy/status/1891225101850345764); his lists of people from other communities:
   [2025-01-30](https://x.com/karpathy/status/1884787024001167533).
+- The digest with two levels: his [video of 2025-02-05](https://www.youtube.com/watch?v=7xTGNNLPyMI).
 - A feed that learns from what you save, without rules:
   [his paper site](2017-03-14-a-feed-that-learns-from-what-you-save.md).
 - Related: [HackerTube](2026-11-01-hackertube-weekend-app.md) shows the same urge to rebuild your
