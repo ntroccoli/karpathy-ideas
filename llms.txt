@@ -79,5 +79,5 @@ No warranty: the ideas, the checklist and its steps are provided as they are, an
 
 ## Optional
 
-- [All ideas in one file](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms-full.txt): for tools that cannot browse. About 346 KB (~88k tokens), so prefer the themes when you can follow links
+- [All ideas in one file](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms-full.txt): for tools that cannot browse. About 439 KB (~112k tokens), so prefer the themes when you can follow links
 - [Sweep log](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md): what was collected and when

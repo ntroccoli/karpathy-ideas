@@ -3,6 +3,91 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — three ways in, 26 new ideas, corrected claims (release 2026.12.1)
+
+- **What changed for you:** you can now ask for the ideas that fit one task, before you start it. In
+  Claude Code the collection installs as a plugin; the prompts you already pasted still work. Three
+  corrections change what a project should do first:
+  - **Shorter prompts hold only for the strongest models.** He limits it to Opus 5.5 or later. If you
+    cut instructions that a smaller model reads, look at them again.
+  - **For something you build, start with the strongest model** and make it cheaper once a check shows
+    no loss. "Fast model first" is his habit for his own chat questions.
+  - **The exceptions example was read backwards.** The long loader full of checks is his parody of
+    what agents write; the short one is the good one.
+
+  If one of the three touches your project, run the review again. Otherwise there is no need.
+- **Why:** we checked every idea file again against his posts, talks and pictures, and we looked at
+  how applied ideas fared. They lasted where they became part of a step that already happens, such as
+  a plan, a brief template or a hook, and seldom as one more line of rules.
+- **Changed, how you use it:**
+  - Three ways in, in the same words everywhere: a task at hand, a project review, browse or ask. The
+    README is shorter; details of the review are in [docs/review.md](docs/review.md), with what the
+    agent can see and how to limit it.
+  - The plugin has two skills, `ideas` and `review`. They replace the skill in
+    `.claude/skills/karpathy-ideas`; a copy you made of it still works.
+  - The review asks you three questions, reads a few whole sessions before it counts, and always
+    measures B2, B5 and B8. The other questions have an "Ask when" line; "ask all 17" measures all.
+  - A proposal says where the change lives and when to undo it. The agent drops a "do" it would not
+    defend before you read it, times a new check before it states the cost, and names the cheap check
+    that would show a fault nobody sees. New possibilities come apart, as "Worth a try".
+  - The record is written also when you apply nothing. A check that is wrong goes to you: the agent
+    neither obeys it nor changes it.
+  - A field report may say where a change lives (`lives_in`, optional). Old reports stay valid.
+- **Moved or gone** (if a file of yours links the old name):
+  - `2025-10-13-ai-contribution-disclosure-policy` is now
+    [2026-01-31-ai-contribution-disclosure-policy](ideas/2026-01-31-ai-contribution-disclosure-policy.md).
+  - `2026-01-12-skill-read-papers-from-tex-source` is now
+    [2026-01-29-skill-read-papers-from-tex-source](ideas/2026-01-29-skill-read-papers-from-tex-source.md).
+  - `2026-06-23-claude-tag-third-llm-ux` is retired: the post it rested on is no longer online.
+  - The page for "joined Anthropic" is now [Wikipedia](https://en.wikipedia.org/wiki/Andrej_Karpathy).
+- **Corrected claims:**
+  - [Models write over-defensive error handling](ideas/2025-10-08-models-over-defensive-about-exceptions.md): read backwards, see above.
+  - Fast model first: only for your own questions; in his demo, other vendors found the bug too.
+  - Shorter prompts: strongest models only.
+  - When the prior overwhelms the likelihood: his picture has two circles of very different size,
+    and the model said they are the same.
+  - Plan in text, then illustrate: a second model's check is a hint, not proof.
+  - Asking an AI is asking the average labeler; skilled ones answer only in some fields.
+  - Sleeper agents: the paper showed that a poisoned model stays poisoned. Poisoning through web text
+    was his worry, not a result.
+  - Leaderboards: he called the OpenRouter rankings promising, not ready.
+  - A shared house voice of LLMs: the cause we gave was our guess, and is gone.
+  - Work that needs almost no action from you (JIT): new title; the advice that is ours is marked.
+  - The march of nines: about 30 minutes, not 40. 1960s computing: the chip-factory comparison is
+    loose, not failed.
+  - Claws: "do not compete with each other" was about MCP and command-line tools, and is gone.
+  - Cheaper software: everything from June 2026 is gone, with its source.
+  - Token throughput: the twenty-minute runs over ten checkouts are Peter Steinberger's setup.
+  - Scoring with a rubric: he took his site down for a time; put the caveat on the chart itself.
+  - Land or water: a model that answers "water" over most of the globe still scores 81%.
+  - HackerTube: Claude filtered by links; it did not remove them.
+  - New limits: autoresearch gains do not always carry over to a larger model; do not write your own
+    cryptography; ask for rule violations in a separate step after the work.
+- **Checklist impact:** all questions gained an "Ask when" line, and the procedure is shorter. On a
+  revisit: re-ask A3 where a cheap model was chosen before a check, A1 where instructions of a smaller
+  model were cut, and look at "no cost seen" skips for a cheap check that would show a silent fault.
+  New ideas by question:
+  - A1: 2019-04-25-look-at-exactly-what-goes-into-the-model,
+    2024-02-20-measure-the-token-cost-of-your-formats.
+  - A3: 2023-05-23-get-the-best-result-first-then-cut-the-cost,
+    2025-07-18-check-the-model-id-in-agent-code.
+  - A4: 2023-05-23-brief-it-like-a-contractor-who-cannot-email-back.
+  - B1 and B3: 2026-03-04-repeat-noisy-measurements. B3: 2024-06-09-say-what-you-expect-before-you-run-it,
+    2026-01-31-log-failed-experiments.
+  - B4: 2025-12-31-review-every-intervention-until-zero.
+  - B6: 2022-10-29-count-the-full-cost-of-every-part, 2026-07-03-delete-features-code-is-nearly-free.
+  - Procedure: 2019-04-25-expect-silent-failure-and-build-up-in-steps,
+    2016-09-07-one-contribution-not-a-laundry-list, 2026-04-30-ask-what-was-impossible-before,
+    2026-02-06-count-your-frustration-as-an-eval-signal.
+  - No question; found by task or theme: 2014-09-02-measure-your-own-accuracy-on-the-task,
+    2016-12-19-learn-the-layer-under-your-tool, 2017-11-11-the-dataset-is-the-source-code,
+    2024-07-10-if-then-else-monster, 2024-09-08-build-tools-like-a-calculator,
+    2024-10-02-input-optional-product, 2025-02-05-models-need-tokens-to-think,
+    2025-02-27-transcribe-the-image-first, 2026-03-09-shared-results-board-for-agents,
+    2026-03-20-arrange-the-work-once-and-leave-the-loop, 2026-04-30-design-the-spec-with-the-agent.
+  - Renamed, no new idea: 2026-01-29-skill-read-papers-from-tex-source,
+    2026-01-31-ai-contribution-disclosure-policy.
+
 ## 2026-12-21 — where other agents keep their logs (no new ideas)
 
 - **What changed for you:** if you use Codex, the review now says where its session logs are. If

@@ -4,17 +4,18 @@
 
 Views on the field, timelines, society, jobs.
 
-52 ideas, newest first.
+53 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 18, newest first.
+Ways of working you can apply. 19, newest first.
 
 - 2026-10-02 · [Human work rises into oversight, helped by throwaway software](../ideas/2026-10-02-oversight-and-discardable-software.md) — As agents do more of the legwork, human work moves up to oversight and understanding, and large custom throwaway artifacts help with that.
 - 2026-09-21 · [Fast, no-thinking LLMs fill an under-served niche](../ideas/2026-09-21-low-latency-single-token-llm-niche.md) — A zero-shot classifier with frontier-level knowledge is a point on the LLM trade-off curve that the race for raw intelligence left empty.
 - 2026-08-02 · [Test frontier models with a large creative job](../ideas/2026-08-02-big-budget-creative-test-for-models.md) — Replace the pelican-on-a-bicycle test with a large open task, where models build custom worlds no person would make by hand. *(Anthropic period)*
+- 2026-04-30 · [Look past speedups, to what should vanish and what was impossible](../ideas/2026-04-30-ask-what-was-impossible-before.md) — A new paradigm first gets used to speed up old work; look also for code that no longer needs to exist and for things no program could do.
 - 2026-04-30 · [Find valuable domains that are verifiable and undertrained](../ideas/2026-04-30-find-valuable-verifiable-environments.md) — Founders can win by building an environment where models try actions and get reliable rewards in a valuable field the big labs have not targeted.
 - 2026-04-30 · [Test candidates on building and securing a project with agents](../ideas/2026-04-30-hire-for-agentic-engineering.md) — Replace coding puzzles with a work sample: build a big project with agents, deploy it, harden it, and let adversarial agents attack it.
 - 2026-04-04 · [AI can make governments more legible and accountable](../ideas/2026-04-04-ai-for-government-accountability.md) — Public data was never the limit on accountability; the ability to process it was, and AI may let many more people hold governments to account.
@@ -29,7 +30,7 @@ Ways of working you can apply. 18, newest first.
 - 2025-10-17 · [Build for the capability that exists; a real tutor is a high bar](../ideas/2025-10-17-calibrate-to-what-ai-can-do-tutor.md) — A good tutor finds your level and serves what fits; chat models do not yet, so build with AI in the loop and say when not to use AI.
 - 2025-07-10 · [Write new knowledge for AI readers, not as a PDF](../ideas/2025-07-10-write-research-for-llms-not-pdf.md) — As AI can infer what is already online, people's main contribution is original results; publish them as repos, CSVs and markdown that LLMs can read.
 - 2025-06-17 · [A demo is the first nine; each next nine costs the same work](../ideas/2025-06-17-demo-to-product-gap-march-of-nines.md) — A system that works 90% of the time is a demo; reaching 99.999% takes years, so be sceptical of demos and agent timelines.
-- 2025-04-30 · [Leaderboards get gamed; watch real usage](../ideas/2025-04-30-leaderboards-get-gamed-watch-real-usage.md) — A top rank on a public arena can mean the lab tuned for the arena. Trust your own use and real-usage signals such as OpenRouter rankings.
+- 2025-04-30 · [Leaderboards get gamed; watch real usage](../ideas/2025-04-30-leaderboards-get-gamed-watch-real-usage.md) — A top rank on a public arena can mean the lab tuned for the arena. Trust your own use first; rankings by real usage may become a good signal.
 
 ## Views
 
@@ -40,7 +41,7 @@ How he sees the field: context, not steps. 34, newest first.
 - 2026-04-10 · [Big labs' roadmaps are predictable, which leaves room for startups](../ideas/2026-04-10-lab-roadmaps-leave-room-for-startups.md) — AI labs focus on a clear set of products; promising ideas they drop are a gap that a careful startup can fill. *(view)*
 - 2026-04-10 · [LLM simulators are the tractable form of brain upload](../ideas/2026-04-10-llm-simulators-as-brain-upload.md) — A lossy "upload" of a person, built by finetuning an LLM on long interviews, is much nearer than scanning brains; he calls it possible, odd and dystopian. *(view)*
 - 2026-04-09 · [People judge AI differently because they use different AI](../ideas/2026-04-09-ai-capability-gap-two-groups.md) — Free-tier users and professionals on frontier models see different AI, and both are partly right; gains peak in verifiable, valuable domains. *(view)*
-- 2026-03-20 · [Cheaper software raises the demand for software](../ideas/2026-03-20-cheaper-software-more-demand.md) — As software gets cheap to ask for, people want much more of it (Jevons paradox): dashboards, single-use apps, explainers and bigger test suites. *(view)*
+- 2026-03-20 · [Cheaper software raises the demand for software](../ideas/2026-03-20-cheaper-software-more-demand.md) — As software gets cheap to ask for, people want much more of it, as with bank tellers and cash machines (Jevons paradox). *(view)*
 - 2026-03-20 · [Digital work changes first, then the sensors and actuators, then atoms](../ideas/2026-03-20-digital-first-then-sensors-and-actuators.md) — Bits move far faster than atoms; the next opportunity is the interface where agents buy data from the world and act on it. *(view)*
 - 2026-01-28 · [New research startups can still win; 10X breakthroughs remain likely](../ideas/2026-01-28-research-breakthroughs-still-likely-10x.md) — Scaling what works continues, but a large gap to a 20-watt brain means 10X research breakthroughs are still likely, so new labs are a good bet. *(view)*
 - 2026-01-26 · [Expertise may matter more with agents, not less](../ideas/2026-01-26-expertise-multiplier-generalists-and-10x.md) — Agents may widen the gap between best and average engineer; deep expertise multiplies leverage, and generalists may gain on specialists. *(view)*

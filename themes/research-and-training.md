@@ -4,11 +4,11 @@
 
 Training, RL, tokenizers, small models, research practice.
 
-42 ideas, newest first.
+50 ideas, newest first.
 
 ## Practices
 
-Ways of working you can apply. 22, newest first.
+Ways of working you can apply. 30, newest first.
 
 - 2026-08-20 · [Agents make old software abstractions optional](../ideas/2026-08-20-tear-down-abstractions-with-agents.md) — Many abstractions exist because people had limited attention; agents can do the checks, so a plain spec may compile down and frameworks become an IR.
 - 2026-03-20 · [Open agent swarms fit work that is costly to find and cheap to verify](../ideas/2026-03-20-untrusted-workers-cheap-to-verify.md) — Untrusted agents on the internet can search for better code; a trusted pool checks each candidate, as in folding at home.
@@ -16,8 +16,10 @@ Ways of working you can apply. 22, newest first.
 - 2026-03-08 · [Models turn cagy on open-ended research; try a chief scientist](../ideas/2026-03-08-cagy-models-and-chief-scientist.md) — Models avoid very open problems; a never-ending plan mode that feeds junior agents helped, and he calls the gap half capability, half skill.
 - 2026-03-07 · [Autoresearch: the agent edits the code, the human edits the prompt](../ideas/2026-03-07-autoresearch-loop.md) — An agent loops on a training script against a fixed 5-minute run and a loss number, while the human only tunes the prompt file.
 - 2026-03-05 · [Make memory and compaction tools that RL trains](../ideas/2026-03-05-memory-as-rl-tools.md) — Long-term memory may need less than new weights at first: treat memory and compaction as tools and train them with RL.
+- 2026-03-04 · [Repeat a noisy measurement before you believe it](../ideas/2026-03-04-repeat-noisy-measurements.md) — He ran the same training command seven times before he claimed a record, since single scores spread widely; small wins from one run may be luck.
 - 2026-02-27 · [You now program an organisation of agents](../ideas/2026-02-27-programming-an-agent-research-org.md) — An agent research org is its prompts, skills, tools and routines, kept as markdown you can version, compare and tune; its own research ideas are still weak.
 - 2026-01-31 · [The cost to train a GPT-2 level model falls about 2.5X per year](../ideas/2026-01-31-gpt2-training-cost-falling.md) — GPT-2 cost about 43,000 dollars in 2019; nanochat matches it in about 3 hours for about 73 dollars, helped by many small stacked gains.
+- 2026-01-31 · [Log failed experiments with numbers, and retry them later](../ideas/2026-01-31-log-failed-experiments.md) — He keeps a dated log in the repo in which failed ideas get as much space as wins, because a failure today can turn into a gain after other changes.
 - 2026-01-07 · [Train a family of models controlled by one compute dial](../ideas/2026-01-07-model-family-with-one-compute-dial.md) — Optimize for a series of models along one compute axis, fit scaling laws on small runs, then trust the extrapolation for the big run.
 - 2025-12-09 · [Do not split train and test with positive and negative seeds](../ideas/2025-12-09-do-not-split-train-and-test-with-seed-sign.md) — Python's random.seed(3) and random.seed(-3) give the same stream, and the docs promise only that equal seeds match, so never separate datasets by seed sign.
 - 2025-10-24 · [Teach a small model a skill with a synthetic task that spreads the reasoning](../ideas/2025-10-24-teach-a-small-model-a-skill-with-a-synthetic-task.md) — To add a skill such as counting letters, generate varied examples with step-by-step solutions, mind the tokenisation, and finetune or run RL on them.
@@ -30,8 +32,14 @@ Ways of working you can apply. 22, newest first.
 - 2025-05-10 · [System prompt learning, where the model writes its own lessons](../ideas/2025-05-10-system-prompt-learning.md) — A missing learning paradigm: after a task, the model reviews what happened and writes explicit lessons into its own system prompt, later distilled into weights.
 - 2025-02-01 · [Evaluate models by making them play each other](../ideas/2025-02-01-evaluate-models-by-making-them-play-games.md) — A game against another model adjusts its own difficulty, so one environment tests far more than a fixed question set does.
 - 2025-01-30 · [LLMs need the practice problems of a textbook](../ideas/2025-01-30-textbooks-exposition-worked-problems-practice.md) — LLMs got plenty of exposition and worked examples; practice problems with checkable answers are the new frontier, and they are RL.
-- 2025-01-28 · [RL gives thinking models strategies you cannot write by hand](../ideas/2025-01-28-cognitive-strategies-cannot-be-hand-programmed.md) — RL on reasoning models yields cognitive strategies, such as backtracking and analogies, so specify the goal, not the method.
+- 2025-01-28 · [RL gives thinking models strategies you cannot write by hand](../ideas/2025-01-28-cognitive-strategies-cannot-be-hand-programmed.md) — RL on reasoning models yields cognitive strategies, such as backtracking and analogies, that people cannot write into the model by hand.
 - 2024-08-07 · [An LLM judge gets gamed when you optimise against it](../ideas/2024-08-07-rlhf-is-just-barely-rl.md) — RLHF and LLM-graded RL optimise against a judge network, and the optimiser soon finds nonsense the judge scores highly; real RL needs rewards hard to game.
+- 2024-06-09 · [Say what number you expect before you run it](../ideas/2024-06-09-say-what-you-expect-before-you-run-it.md) — In his GPT-2 rebuild he predicts results before he runs them, changes one thing at a time and looks for the cause of a miss, so silent errors still show.
+- 2019-04-25 · [Expect silent failure, so start simple and add one thing at a time](../ideas/2019-04-25-expect-silent-failure-and-build-up-in-steps.md) — A broken neural net often raises no error, only gets a bit worse; start from a simple end-to-end version you trust and add one piece at a time.
+- 2017-11-11 · [In Software 2.0 the dataset is the source code](../ideas/2017-11-11-the-dataset-is-the-source-code.md) — With a trained model you state the goal through data and let a search write the program; you fix a failure by adding examples of it, not by writing code.
+- 2016-12-19 · [Learn the layer under your tool, because abstractions leak](../ideas/2016-12-19-learn-the-layer-under-your-tool.md) — Why write backprop by hand when a library does it? Because the hidden part leaks: it fails in ways you can only debug if you know how it works.
+- 2016-09-07 · [Report one main point and justify each step, not a list of what you did](../ideas/2016-09-07-one-contribution-not-a-laundry-list.md) — A paper should make one contribution and say why each step was taken; a diary of what you did teaches little, and a second minor point dilutes the first.
+- 2014-09-02 · [Do the task yourself, to know what a model's score means](../ideas/2014-09-02-measure-your-own-accuracy-on-the-task.md) — He labelled 1,500 test images by hand to compare himself with the best model; human accuracy is not 100%, and doing the task shows how both fail.
 
 ## Views
 

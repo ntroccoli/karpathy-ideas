@@ -4,18 +4,19 @@
 
 Software 3.0, LLM OS, CLIs and docs for agents, products.
 
-40 ideas, newest first.
+44 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 30, newest first.
+Ways of working you can apply. 35, newest first.
 
 - 2026-11-01 · [Build a bespoke app in a weekend by only talking to Claude](../ideas/2026-11-01-hackertube-weekend-app.md) — Hand a data task to cheap models in bulk and let a strong model build and deploy the app, so only keys, domain and server stay manual. *(Anthropic period)*
 - 2026-10-02 · [Human work rises into oversight, helped by throwaway software](../ideas/2026-10-02-oversight-and-discardable-software.md) — As agents do more of the legwork, human work moves up to oversight and understanding, and large custom throwaway artifacts help with that.
 - 2026-09-21 · [Fast, no-thinking LLMs fill an under-served niche](../ideas/2026-09-21-low-latency-single-token-llm-niche.md) — A zero-shot classifier with frontier-level knowledge is a point on the LLM trade-off curve that the race for raw intelligence left empty.
 - 2026-08-02 · [Test frontier models with a large creative job](../ideas/2026-08-02-big-budget-creative-test-for-models.md) — Replace the pelican-on-a-bicycle test with a large open task, where models build custom worlds no person would make by hand. *(Anthropic period)*
+- 2026-04-30 · [Look past speedups, to what should vanish and what was impossible](../ideas/2026-04-30-ask-what-was-impossible-before.md) — A new paradigm first gets used to speed up old work; look also for code that no longer needs to exist and for things no program could do.
 - 2026-04-30 · [Some apps should disappear into the model](../ideas/2026-04-30-some-apps-should-disappear.md) — A multimodal model can do in one step what MenuGen needed a full web stack for; much of an app is scaffolding around a transformation.
 - 2026-04-04 · [Personal AI memory should be plain files you own](../ideas/2026-04-04-explicit-personal-memory-as-files.md) — A wiki of plain files that an LLM builds about you beats hidden provider memory: you can inspect it, own it, use any tools and any model.
 - 2026-04-04 · [Share an idea file, not code](../ideas/2026-04-04-idea-file-instead-of-code.md) — Publish a short abstract description of a pattern, meant to be pasted into the reader's own agent, which builds a version that fits their needs.
@@ -27,7 +28,7 @@ Ways of working you can apply. 30, newest first.
 - 2026-02-20 · [Claws are a new layer on top of LLM agents](../ideas/2026-02-20-claws-new-layer-of-the-stack.md) — Claws add orchestration, scheduling and persistence above agents; prefer small auditable ones in containers over a large vibe-coded one.
 - 2026-02-20 · [Configure software with skills, and build the most forkable repo](../ideas/2026-02-20-config-via-skills-forkable-repo.md) — Instead of config files and if-else branches, ship skills that tell an agent how to modify a small core repo for each setup.
 - 2026-02-11 · [Point an agent at a library and rip out only the part you need](../ideas/2026-02-11-rip-out-functionality-with-agents.md) — With DeepWiki MCP and the GitHub CLI, an agent can extract one feature from a big library, so you can drop the dependency.
-- 2025-12-28 · [Connect your tools so the agent needs no manual steps](../ideas/2025-12-28-aggressively-jit-your-work.md) — Connect your databases, monitoring and deploy tools to the agent so tasks need almost no manual steps from you.
+- 2025-12-28 · [Arrange your work so that it needs almost no action from you](../ideas/2025-12-28-aggressively-jit-your-work.md) — Aggressively JIT your work: look past the task at hand and cut the waiting and the actions that it still needs from you.
 - 2025-12-28 · [Let an agent find your local devices and build a better control app](../ideas/2025-12-28-let-an-agent-reverse-engineer-your-home-devices.md) — Claude Code found a home-automation system on the network, read its manual, paired with it and listed every device, so he could replace a slow vendor app.
 - 2025-12-19 · [Run coding agents on the developer's own computer](../ideas/2025-12-19-agents-run-on-your-computer.md) — Local agents such as Claude Code beat cloud containers for now, because the booted machine with its data, config and low latency is what matters.
 - 2025-12-19 · [Code is now free, custom and disposable](../ideas/2025-12-19-code-is-free-and-ephemeral.md) — Models build programs from English, so software becomes custom and often single-use, and hunting for an app in a store becomes outdated.
@@ -42,13 +43,16 @@ Ways of working you can apply. 30, newest first.
 - 2025-03-31 · [Text chat is the terminal era; ask for visual output](../ideas/2025-03-31-text-chat-is-the-terminal-era.md) — Chat with a model is like typing at a 1980s console; people take in images, layouts and HTML faster, so ask models to answer visually.
 - 2025-03-12 · [Build docs and tools for agents, which curl instead of click](../ideas/2025-03-12-write-docs-for-llms.md) — The main user of your product or docs is becoming an LLM agent, so ship markdown docs, a CLI or API, and skills, not only pages to click.
 - 2025-02-27 · [Ask the model to write a small app just for you](../ideas/2025-02-27-one-off-apps-on-demand.md) — Instead of finding an app, have the model write a tiny local one, such as a flashcard quiz, and run it in the chat.
+- 2024-10-02 · [Make input optional, predict it and let people steer](../ideas/2024-10-02-input-optional-product.md) — An empty prompt box is a barrier; let the AI predict the input, run by default, and give people small ways to steer.
+- 2024-09-08 · [Build tools like a pocket calculator, with no other master](../ideas/2024-09-08-build-tools-like-a-calculator.md) — A calculator needs no account, network, update or subscription and works for its owner alone; he holds it up as an ideal for software.
+- 2023-05-23 · [Get the best result first, then make it cheaper](../ideas/2023-05-23-get-the-best-result-first-then-cut-the-cost.md) — When you build with LLMs, start with the strongest model and rich prompts until the task works; only then try smaller models, shorter prompts or distillation.
+- 2017-11-11 · [In Software 2.0 the dataset is the source code](../ideas/2017-11-11-the-dataset-is-the-source-code.md) — With a trained model you state the goal through data and let a search write the program; you fix a failure by adding examples of it, not by writing code.
 
 ## Views
 
-How he sees the field: context, not steps. 10, newest first.
+How he sees the field: context, not steps. 9, newest first.
 
 - 2026-11-27 · [A whole country as a digital twin](../ideas/2026-11-27-a-country-as-a-digital-twin.md) — Commenting on others' country maps, he says he is drawn to digital twins, live software models of real systems, at the scale of a country. *(view)*
-- 2026-06-23 · [The third LLM interface is a persistent teammate](../ideas/2026-06-23-claude-tag-third-llm-ux.md) — First the LLM was a website, then an app; the third form is a persistent, asynchronous teammate with org-wide tools and context. *(view, Anthropic period)*
 - 2026-04-10 · [Big labs' roadmaps are predictable, which leaves room for startups](../ideas/2026-04-10-lab-roadmaps-leave-room-for-startups.md) — AI labs focus on a clear set of products; promising ideas they drop are a gap that a careful startup can fill. *(view)*
 - 2025-11-12 · [One big neural net can replace a hand-written stack, if data and compute scale](../ideas/2025-11-12-one-neural-net-replaces-the-handwritten-stack.md) — In self-driving, sensor streams go into one network and controls come out; this scales with fleet data, not hand-built rules. *(view)*
 - 2025-10-17 · [Coding came first because it is text with diff tools](../ideas/2025-10-17-coding-first-text-and-diffs.md) — Code is plain text with editors and diffs already built, so agents fit it; slides and other visual work lack a way to show changes. *(view)*
@@ -56,4 +60,4 @@ How he sees the field: context, not steps. 10, newest first.
 - 2025-06-17 · [LLMs are like 1960s operating systems](../ideas/2025-06-17-llms-are-1960s-operating-systems.md) — The LLM is a new computer whose context is memory; it runs time-shared in the cloud, with text as its only interface for now. *(view)*
 - 2025-06-05 · [Either the automation adapts, or the world does](../ideas/2025-06-05-automation-meets-the-task-or-the-task-meets-it.md) — Automation adapts to the tasks or the tasks adapt to it, usually both; he expects software to adapt about 80% and hardware to adapt little. *(view)*
 - 2025-03-27 · [Building a web app is like assembling IKEA furniture; make it just work for AIs](../ideas/2025-03-27-web-app-stack-is-ikea-furniture.md) — A web app needs a dozen separate services; the hard part is configuration, not code, and whoever makes it work out of the box for people and AIs wins. *(view)*
-- 2023-09-28 · [The LLM OS, with the model as CPU and the agent as kernel](../ideas/2023-09-28-llm-as-operating-system-kernel.md) — Treat the LLM as the processor of a new operating system and the agent as its kernel, with context as RAM, files as disk and tools as peripherals. *(view)*
+- 2023-09-28 · [The LLM OS, with the model as CPU and the agent as kernel](../ideas/2023-09-28-llm-as-operating-system-kernel.md) — Treat the LLM as the processor of a new operating system and the agent as its kernel, with context as RAM, files as disk and classical tools beside it. *(view)*

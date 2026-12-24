@@ -4,12 +4,13 @@
 
 Supply chain, sandboxing, dependency hygiene.
 
-10 ideas, newest first.
+13 ideas, newest first.
 
 ## Practices
 
-Ways of working you can apply. 10, newest first.
+Ways of working you can apply. 13, newest first.
 
+- 2026-07-03 · [Delete features on purpose, because an LLM can add them back](../ideas/2026-07-03-delete-features-code-is-nearly-free.md) — In two days he cut the web UI, the report generator, demo tasks and heavy packages from nanochat; whoever wants a feature can ask an LLM for it.
 - 2026-03-24 · [Rethink dependencies after supply chain attacks](../ideas/2026-03-24-rethink-dependencies-supply-chain.md) — After the litellm and axios attacks, he prefers fewer dependencies, uses LLMs to write simple functions himself, and wants safer package manager defaults.
 - 2026-02-20 · [Claws are a new layer on top of LLM agents](../ideas/2026-02-20-claws-new-layer-of-the-stack.md) — Claws add orchestration, scheduling and persistence above agents; prefer small auditable ones in containers over a large vibe-coded one.
 - 2026-02-11 · [Point an agent at a library and rip out only the part you need](../ideas/2026-02-11-rip-out-functionality-with-agents.md) — With DeepWiki MCP and the GitHub CLI, an agent can extract one feature from a big library, so you can drop the dependency.
@@ -19,4 +20,6 @@ Ways of working you can apply. 10, newest first.
 - 2025-07-05 · [Write small, modular, copy-paste code like bacteria do](../ideas/2025-07-05-write-code-like-bacteria.md) — Code that is small, modular and self-contained spreads easily; write functions someone can copy without new imports, and keep a big monorepo only where needed.
 - 2025-06-16 · [Agent security is the wild west](../ideas/2025-06-16-agent-security-is-the-wild-west.md) — Prompt injection is like early computer viruses; risk peaks with local agents and with chat connectors, and agents need narrow actions, not free bash.
 - 2025-02-12 · [Invisible Unicode characters can smuggle data and prompts into an LLM](../ideas/2025-02-12-invisible-unicode-can-hide-prompts.md) — Variation selectors can hide arbitrary bytes behind one visible emoji; they cost many tokens and can carry a hidden prompt injection.
-- 2024-01-12 · [Third-party models can hide sleeper agents](../ideas/2024-01-12-sleeper-agent-llms-and-poisoned-models.md) — Poisoned training text or open weights can hide trigger phrases that safety finetuning may not remove, so treat models as part of your supply chain.
+- 2024-09-08 · [Build tools like a pocket calculator, with no other master](../ideas/2024-09-08-build-tools-like-a-calculator.md) — A calculator needs no account, network, update or subscription and works for its owner alone; he holds it up as an ideal for software.
+- 2024-01-12 · [Third-party models can hide sleeper agents](../ideas/2024-01-12-sleeper-agent-llms-and-poisoned-models.md) — A poisoned model can hide a trigger phrase that standard safety finetuning does not remove, so treat models as part of your supply chain.
+- 2022-10-29 · [Count the full cost of a part before you add it](../ideas/2022-10-29-count-the-full-cost-of-every-part.md) — An extra sensor looks like free information, but it brings upkeep, noise and lost focus; add a part only when its measured gain beats its full cost.

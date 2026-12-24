@@ -4,20 +4,23 @@
 
 Context engineering, prompting, stating scope, giving intent.
 
-23 ideas, newest first.
+30 ideas, newest first.
+
+*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 23, newest first.
+Ways of working you can apply. 30, newest first.
 
-- 2026-11-01 · [With strong models, write shorter prompts](../ideas/2026-11-01-shorter-prompts-fewer-bits.md) — Strong models get the point from fewer words, and too many requirements can hold the model below what it would do on its own.
+- 2026-11-01 · [With strong models, write shorter prompts](../ideas/2026-11-01-shorter-prompts-fewer-bits.md) — Strong models get the point from fewer words, and too many requirements can hold the model below what it would do on its own. *(Anthropic period)*
 - 2026-07-21 · [Give the LLM more context by rambling into voice mode](../ideas/2026-07-21-ramble-session-with-voice.md) — When you are too lazy to type enough context, ramble by voice for ten minutes; the model restates your tangle more cleanly than you said it.
+- 2026-04-30 · [Design a detailed spec with the agent, and own its top level](../ideas/2026-04-30-design-the-spec-with-the-agent.md) — Work out a detailed spec with your agent, perhaps as the docs; you own the main decisions and what must always hold, and agents fill in the rest.
 - 2026-04-04 · [Share an idea file, not code](../ideas/2026-04-04-idea-file-instead-of-code.md) — Publish a short abstract description of a pattern, meant to be pasted into the reader's own agent, which builds a version that fits their needs.
 - 2026-04-04 · [An LLM wiki has three layers and three operations](../ideas/2026-04-04-llm-wiki-layers-and-operations.md) — Split an LLM wiki into raw sources, wiki pages and a schema file, and run it with ingest, query and lint, plus an index.md and an append-only log.md.
 - 2026-03-25 · [LLM memory over-uses old facts about you](../ideas/2026-03-25-memory-personalization-overreach.md) — Memory features treat one old question as a lasting interest; models over-use given context, and naive retrieval cannot tell what is fleeting.
 - 2026-03-06 · [Write the agent's operating rules as a program.md skill](../ideas/2026-03-06-program-md-is-the-research-org.md) — The autoresearch program.md shows how to brief a long-running agent: fixed scope, read-only judge, ledger, simplicity rule, crash policy.
 - 2026-03-05 · [Make memory and compaction tools that RL trains](../ideas/2026-03-05-memory-as-rl-tools.md) — Long-term memory may need less than new weights at first: treat memory and compaction as tools and train them with RL.
-- 2026-01-12 · [Have the agent read a paper's TeX source and relate it to your repo](../ideas/2026-01-12-skill-read-papers-from-tex-source.md) — A Claude skill fetches an arXiv paper as TeX source, not PDF, then writes a summary in the repo that links the paper to the project's own code.
+- 2026-01-29 · [Have the agent read a paper's TeX source and relate it to your repo](../ideas/2026-01-29-skill-read-papers-from-tex-source.md) — A Claude skill fetches an arXiv paper as TeX source, not PDF, then writes a summary in the repo that links the paper to the project's own code.
 - 2025-12-07 · [Ask the LLM to simulate experts, not to give its opinion](../ideas/2025-12-07-llms-simulate-there-is-no-you.md) — There is no 'you' inside the model, so ask it to simulate a panel of suitable people instead of asking for its own opinion.
 - 2025-11-25 · [Ask an LLM whether a library function exists, and give it docs for new tools](../ideas/2025-11-25-ask-an-llm-if-a-function-exists.md) — Describe a hand-written transformation in words and ask if a built-in exists; for recent or niche libraries, package the docs as markdown into the context.
 - 2025-10-17 · [Weights are a hazy memory; the context window is working memory](../ideas/2025-10-17-weights-hazy-memory-context-working-memory.md) — A model recalls training data vaguely but reads its context directly, so paste the source text instead of asking it to remember.
@@ -28,8 +31,14 @@ Ways of working you can apply. 23, newest first.
 - 2025-05-10 · [System prompt learning, where the model writes its own lessons](../ideas/2025-05-10-system-prompt-learning.md) — A missing learning paradigm: after a task, the model reviews what happened and writes explicit lessons into its own system prompt, later distilled into weights.
 - 2025-04-24 · [Keep the AI on a tight leash for code you care about](../ideas/2025-04-24-ai-assisted-coding-rhythm.md) — Review is the bottleneck, so work in small, specific steps: give context, compare approaches, review, test and commit each change.
 - 2025-02-27 · [Check which tools the model has before you trust its answer](../ideas/2025-02-27-check-which-tools-the-model-has.md) — Search and a code interpreter fix recent facts and hard arithmetic; models without them guess, so ask for the tool.
-- 2025-02-27 · [Try a fast model first, switch to a thinking model for hard problems](../ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md) — Know which model and tier you use; start fast, move to a reasoning model for hard code and math, and compare several vendors.
+- 2025-02-27 · [Try a fast model first, switch to a thinking model for hard problems](../ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md) — For your own chat questions, know which model you use; start fast, move to a reasoning model for hard code and math, and compare several vendors.
 - 2025-02-27 · [Give examples in prompts, and save the prompts you reuse](../ideas/2025-02-27-few-shot-prompts-and-saved-instructions.md) — A description plus a few concrete examples raises accuracy; save repeated prompts as custom GPTs or custom instructions.
 - 2025-02-27 · [Start a new chat when the topic changes](../ideas/2025-02-27-fresh-chat-per-topic.md) — Old context distracts the model and costs more per token, so reset when the topic changes; the lasting fix is context managed by the agent.
+- 2025-02-27 · [Have the model transcribe an image before you ask about it](../ideas/2025-02-27-transcribe-the-image-first.md) — Ask for the text or table in a picture first, check it against the picture, then ask your question; the model may misread what it sees.
 - 2025-02-14 · [Pack your project into one prompt for a quick, scoped question](../ideas/2025-02-14-package-repo-into-one-prompt.md) — When coding agents over-explore, bundle a small repo into one prompt, start a new chat, ask one question at the end and pick the model yourself.
-- 2025-01-28 · [RL gives thinking models strategies you cannot write by hand](../ideas/2025-01-28-cognitive-strategies-cannot-be-hand-programmed.md) — RL on reasoning models yields cognitive strategies, such as backtracking and analogies, so specify the goal, not the method.
+- 2025-02-05 · [Let the model work before it answers, and use code for exact work](../ideas/2025-02-05-models-need-tokens-to-think.md) — Each token gets a small, fixed amount of computation, so an answer given first is a guess; ask for the steps first, and for code when it must count or spell.
+- 2025-01-28 · [RL gives thinking models strategies you cannot write by hand](../ideas/2025-01-28-cognitive-strategies-cannot-be-hand-programmed.md) — RL on reasoning models yields cognitive strategies, such as backtracking and analogies, that people cannot write into the model by hand.
+- 2024-02-20 · [Measure what your text costs in tokens, not in characters](../ideas/2024-02-20-measure-the-token-cost-of-your-formats.md) — The same content costs different numbers of tokens by format and language; check it in a tokenizer, and use the lighter format for data you send often.
+- 2023-05-23 · [Write the prompt for a contractor who cannot email you back](../ideas/2023-05-23-brief-it-like-a-contractor-who-cannot-email-back.md) — Put context, facts and instructions in the prompt as if the reader could never ask a question, then add what a person would do unasked and a model will not.
+- 2023-05-23 · [Get the best result first, then make it cheaper](../ideas/2023-05-23-get-the-best-result-first-then-cut-the-cost.md) — When you build with LLMs, start with the strongest model and rich prompts until the task works; only then try smaller models, shorter prompts or distillation.
+- 2019-04-25 · [Look at exactly what goes into the model](../ideas/2019-04-25-look-at-exactly-what-goes-into-the-model.md) — Inspect the data at the last point before the model call, decoded back to readable form; every earlier view can hide a preparation bug.

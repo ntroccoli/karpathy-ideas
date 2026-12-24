@@ -4,13 +4,13 @@
 
 Output formats, simplified English, HTML, diagrams, reading with LLMs.
 
-19 ideas, newest first.
+20 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 19, newest first.
+Ways of working you can apply. 20, newest first.
 
 - 2026-11-26 · [Let an agent turn public data into a game map you can browse](../ideas/2026-11-26-turn-public-data-into-a-game-map.md) — An agent can join dozens of public datasets on one grid and show them in a game's terms, which makes dry statistics fun to explore. *(Anthropic period)*
 - 2026-10-02 · [Make model output easier to understand, from STE to video](../ideas/2026-10-02-make-model-outputs-easy-to-understand.md) — To follow what LLMs produce, ask for controlled English, then diagrams, then HTML pages, then custom explainer videos, each easier to take in.
@@ -31,3 +31,4 @@ Ways of working you can apply. 19, newest first.
 - 2025-02-27 · [Ask the model for a conceptual diagram of what you read](../ideas/2025-02-27-ask-for-a-diagram-of-what-you-read.md) — Ask for a conceptual diagram of a chapter or code; the model writes Mermaid code that renders as a tree you can remember.
 - 2024-12-11 · [Read books together with an LLM, one chapter at a time](../ideas/2024-12-11-read-books-with-an-llm.md) — Paste one chapter at a time into an LLM, ask for a summary, then read it yourself and ask questions; EPUB parses cleanly, so prefer it to PDF.
 - 2024-10-06 · [Break the shared LLM house voice with a style guide](../ideas/2024-10-06-all-llms-sound-the-same.md) — Models overuse lists, 'multifaceted' and offers of help, all at the same length; an explicit style guide changes that.
+- 2016-09-07 · [Report one main point and justify each step, not a list of what you did](../ideas/2016-09-07-one-contribution-not-a-laundry-list.md) — A paper should make one contribution and say why each step was taken; a diary of what you did teaches little, and a second minor point dilutes the first.

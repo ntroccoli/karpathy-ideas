@@ -4,11 +4,11 @@
 
 Learning with LLMs, teaching, skill atrophy.
 
-22 ideas, newest first.
+23 ideas, newest first.
 
 ## Practices
 
-Ways of working you can apply. 18, newest first.
+Ways of working you can apply. 19, newest first.
 
 - 2026-10-02 · [Make model output easier to understand, from STE to video](../ideas/2026-10-02-make-model-outputs-easy-to-understand.md) — To follow what LLMs produce, ask for controlled English, then diagrams, then HTML pages, then custom explainer videos, each easier to take in.
 - 2026-03-31 · [You can outsource thinking, but not understanding](../ideas/2026-03-31-understanding-is-the-bottleneck.md) — Agents can do the work, but your own understanding sets the limit on directing them; use LLMs to build understanding, and keep reading.
@@ -28,6 +28,7 @@ Ways of working you can apply. 18, newest first.
 - 2024-12-11 · [Read books together with an LLM, one chapter at a time](../ideas/2024-12-11-read-books-with-an-llm.md) — Paste one chapter at a time into an LLM, ask for a summary, then read it yourself and ask questions; EPUB parses cleanly, so prefer it to PDF.
 - 2024-02-21 · [Build the thing, then build the ramp](../ideas/2024-02-21-build-the-thing-then-build-the-ramp.md) — Code plus a README is not enough; a from-scratch explainer can bring ten to a hundred times more people to a project.
 - 2024-02-10 · [Learning takes effort, unlike entertainment](../ideas/2024-02-10-learning-is-not-supposed-to-be-fun.md) — Much educational short video is entertainment; real learning feels like effort, so use real sources, time, notes and rephrasing.
+- 2016-12-19 · [Learn the layer under your tool, because abstractions leak](../ideas/2016-12-19-learn-the-layer-under-your-tool.md) — Why write backprop by hand when a library does it? Because the hidden part leaks: it fails in ways you can only debug if you know how it works.
 
 ## Views
 
