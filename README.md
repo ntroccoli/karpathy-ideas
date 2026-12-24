@@ -44,6 +44,10 @@ The agent asks you three questions, reads recent sessions, measures, and propose
 cost. You choose; nothing changes without your yes. It is an agent with your private files that
 follows our text: [see what it reads and how to limit it](docs/review.md#what-the-agent-can-see).
 
+What it costs: on our small sample project, with no session logs, Claude Sonnet took about 3 minutes,
+read about 400,000 tokens (each re-read of its context counted) and wrote about 11,000. More code,
+session logs to read and "ask all 17" make it grow, and applying the proposals comes on top.
+
 Claude Code: `/karpathy-ideas:review`. Any agent, best in a fresh session:
 
 <!-- prompt: review -->
