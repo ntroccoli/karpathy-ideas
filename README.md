@@ -31,8 +31,9 @@ and link to his; the steps are ours.
 - **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
   record, no plugin, no line that names this project.
 - **What it does not promise:** fewer tokens.
-- **What a run takes:** 8 to 10 minutes in our runs on real projects with a strong model, and 2 to 4
-  million tokens read, nearly all from the cache. A larger project takes more.
+- **What a run takes:** 6 to 16 minutes in our runs on three real projects with a strong model, and 2
+  to 4 million tokens read, nearly all from the cache. The report is long, 1,200 to 2,200 words: your
+  choices come before its last part, so you may stop there.
 
 ### Step 1: see what it finds
 
