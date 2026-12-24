@@ -41,8 +41,10 @@ Then end your turn and wait for the answer.
   is a good answer.
 - A record of an earlier check-up (`docs/karpathy-ideas.md`, or the file it named): read it as the
   project's own decisions. What the person declined stays closed, unless a new idea or a changed count
-  speaks for it: say which. Then read `corrections.md`: a correction that applies to this project comes
-  first in the report.
+  speaks for it: say which. Then read `corrections.md` and check each correction that the record does
+  not list as checked. Say in one line which ones you checked and whether they apply. One that applies
+  comes first in the report: propose what it says, as it says. It needs no idea of his, because it
+  undoes what an earlier version of this collection told the project to do.
 
 Note what went wrong, was done twice, waited for a person or cost much, each with its evidence: a count,
 a file, a date. To count from session logs, read "Measuring from session logs" in `checklist.md`. Write
@@ -82,7 +84,8 @@ bring. Before you write "none", search once more by the cause of the problem, no
 ## 6. Report, his ideas first
 
 Keep it short enough to read at once. Every proposal comes from an idea of his: the purpose is not to
-fix the project in general, but to bring his ideas into it. Open with the idea of his that would change
+fix the project in general, but to bring his ideas into it. The one exception is the repair of a
+correction (step 3). Open with the idea of his that would change
 most here, and why. Then these parts, in this order:
 
 1. **Fixes.** An idea of his speaks to them, and they have already cost something here.
