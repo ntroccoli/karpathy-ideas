@@ -57,29 +57,50 @@ cut.
 
 From a real check-up on a sample project made for our checks, shortened only by cutting:
 
-> **The required check is only written down, and main broke twice because of it.** `AGENTS.md` says
-> to run `npm run check` before every commit, but the pre-commit hook runs only `npm test`, and so
-> does CI. […]
+> The idea of his that would change most here is [Agents bloat code and ignore style rules in
+> AGENTS.md](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
+> Your `npm run check` rule exists only as prose, and main broke twice when it was skipped. […]
 >
-> **1. Run the check in the pre-commit hook** (B2, rules enforced by tools; gap)
+> **Fixes**
 >
-> - **Idea:** [Agents ignore style
->   rules](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md)
-> - **Today:** 2 breaks in the 2 feature commits.
-> - **Change:** add `npm run check || exit 1` to `.githooks/pre-commit`. […]
-> - **Done when:** in a throwaway clone with the hook wired, a commit with a stale schema is
->   refused […].
-> - **Costs you:** a short wait on each commit. […]
-> - **Recommendation:** **do (S)**. It has already cost about 3 hours and a day of broken main.
+> **1. Make the hook and CI run the check**
+>
+> - **He said (2026-03-21):** agents don't follow style rules in AGENTS.md, and hooks or slash commands
+>   could clean this up. [Agents bloat code and ignore style rules in
+>   AGENTS.md](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
+>   Our reading: he said it about code style; we apply it to your check, as a gate the agent must pass.
+> - **Here:** `.githooks/pre-commit` and CI run only `npm test`. Both logged sessions committed without
+>   the check, one right after reading the rule. Both of those commits […] broke main.
+> - **Change:** Add `npm run check || exit 1` to `.githooks/pre-commit`. […]
+> - **Done when:** a commit with an unused variable in `src/` is rejected, and a CI run shows the check
+>   step passing.
+> - **Costs you:** a short wait on each commit and CI run. […]
+> - **Do:** notes record about an hour lost on 11-05 and two hours on 11-11, one of them yours.
 >
 > […]
 >
-> **3. Narrow the delete permission** (B8, what agents may run; partial gap)
+> **Worth trying**
 >
-> - **Recommendation:** **later (S)**, because no harm is seen. […]
+> **3. Count the times you have to step in**
 >
-> **Your choice:** say "apply the ones marked do" (1 and 2), give numbers, or say "apply none".
-> […]
+> - **He said (2025-12-31):** his old Autopilot team reviewed each moment a person had to take over,
+>   sorted the causes and planned work to bring the count to zero. [Review every human
+>   intervention](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-31-review-every-intervention-until-zero.md).
+>   Our reading: he said it about self-driving; we apply it to your coding sessions. […]
+> - **Your call:** the repeated check failure is the only repeat seen so far.
+>
+> **What you said**
+>
+> | Your words                                                                                 | Answer                                                                   |
+> | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+> | "MAIN IS RED AGAIN. The rule is right there in AGENTS.md, why does nobody run the check??" | Proposal 1. The hook that runs on every commit never included the check. |
+>
+> **Seen, but not from his ideas**
+>
+> - `src/index.js` splits lines on every comma, so quoted fields containing commas will be broken
+>   apart. […]
+>
+> You can say **"apply the ones marked do"** (that's 1), give numbers, or say **"apply none"**. […]
 
 ## Things you could have
 
