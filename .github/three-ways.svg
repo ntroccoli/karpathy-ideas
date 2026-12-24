@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="t d">
+  <title id="t">Three ways to use Karpathy Ideas</title>
+  <desc id="d">A task at hand: the few ideas that fit go into your plan, brief or prompt, or the answer is "none fits". A project review: three questions, recent sessions read and measured, then proposals you choose from and a record. Browse or ask: by theme or newest first, answered with date and source. Nothing changes without your yes.</desc>
+  <!-- Our own drawing (MIT). It has its own background, so it reads the same on a light and a dark page. -->
+  <style>
+    text { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .way { font-size: 21px; font-weight: 600; }
+    .say { font-size: 15px; fill: #9da7b3; }
+    .do { font-size: 16px; }
+    .out { font-size: 16px; font-weight: 600; }
+    .foot { font-size: 15px; fill: #9da7b3; }
+    .card { fill: #161b22; stroke: #3d444d; }
+    .gate { fill: none; stroke: #3fb950; stroke-width: 2; }
+    .line { stroke: #7d8590; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#7d8590"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="428" rx="14" fill="#0d1117" stroke="#3d444d"/>
+
+  <rect class="card" x="24" y="24" width="250" height="100" rx="10"/>
+  <rect x="24" y="36" width="5" height="76" rx="2" fill="#3fb950"/>
+  <text class="way" x="46" y="68">A task at hand</text>
+  <text class="say" x="46" y="95">"I am about to do X."</text>
+  <path class="line" d="M280 74H318" marker-end="url(#a)"/>
+  <rect class="card" x="326" y="24" width="290" height="100" rx="10"/>
+  <text class="do" x="346" y="56">Read the pages that match.</text>
+  <text class="do" x="346" y="80">Keep only the ideas that change</text>
+  <text class="do" x="346" y="104">something here, or "none fits".</text>
+  <path class="line" d="M622 74H660" marker-end="url(#a)"/>
+  <rect class="gate" x="668" y="24" width="268" height="100" rx="10"/>
+  <text class="out" x="688" y="68">New lines in your plan,</text>
+  <text class="out" x="688" y="92">brief or prompt</text>
+
+  <rect class="card" x="24" y="142" width="250" height="100" rx="10"/>
+  <rect x="24" y="154" width="5" height="76" rx="2" fill="#58a6ff"/>
+  <text class="way" x="46" y="186">A project review</text>
+  <text class="say" x="46" y="213">"What should change here?"</text>
+  <path class="line" d="M280 192H318" marker-end="url(#a)"/>
+  <rect class="card" x="326" y="142" width="290" height="100" rx="10"/>
+  <text class="do" x="346" y="174">Ask you three questions.</text>
+  <text class="do" x="346" y="198">Read recent sessions, then</text>
+  <text class="do" x="346" y="222">measure what they point to.</text>
+  <path class="line" d="M622 192H660" marker-end="url(#a)"/>
+  <rect class="gate" x="668" y="142" width="268" height="100" rx="10"/>
+  <text class="out" x="688" y="186">Proposals you choose</text>
+  <text class="out" x="688" y="210">from, and a record</text>
+
+  <rect class="card" x="24" y="260" width="250" height="100" rx="10"/>
+  <rect x="24" y="272" width="5" height="76" rx="2" fill="#d29922"/>
+  <text class="way" x="46" y="304">Browse or ask</text>
+  <text class="say" x="46" y="331">"What did he say about X?"</text>
+  <path class="line" d="M280 310H318" marker-end="url(#a)"/>
+  <rect class="card" x="326" y="260" width="290" height="100" rx="10"/>
+  <text class="do" x="346" y="304">By theme, newest first,</text>
+  <text class="do" x="346" y="328">or your question.</text>
+  <path class="line" d="M622 310H660" marker-end="url(#a)"/>
+  <rect class="card" x="668" y="260" width="268" height="100" rx="10"/>
+  <text class="out" x="688" y="304">An answer with the date</text>
+  <text class="out" x="688" y="328">and source of each idea</text>
+
+  <rect class="gate" x="26" y="386" width="22" height="16" rx="4"/>
+  <text class="foot" x="58" y="400">Changes only after your yes.</text>
+  <text class="foot" x="934" y="400" text-anchor="end">Unofficial. The ideas are Andrej Karpathy's; the steps are ours.</text>
+</svg>

@@ -9,24 +9,26 @@ AI agents. Each idea is one markdown file in `ideas/`. Each file has a date, a l
 original source, a summary in our own words, at most one short quote, and practical "Apply"
 steps. Not affiliated with or endorsed by Andrej Karpathy.
 
-## Reading the collection (for agents that use it)
+## Using the collection (for agents)
 
-Reviewing a whole project? Use `checklist.md`, not the themes: measure each question first,
-then open only the linked ideas that point to a gap. For one task, use the steps below.
+Three ways, the same in `README.md`, `llms.txt`, `checklist.md` and the skills:
 
-1. Read only the 2-3 theme pages in `themes/` that match your task (one line per idea). Read
-   `index.md` (every idea, larger) only if you need the whole collection.
-2. Open only the idea files that match your task.
-   If you can delegate, let a smaller, cheaper model or subagent do steps 1-2 and return a
-   shortlist of idea links with one line each on why they fit; the main model reads only those.
-3. Each idea has a `kind`: `practice` (a way of working you can apply) or `view` (his opinion or
-   explanation; context, not steps). Theme pages list practices first. For a task, read practices.
-4. Prefer ideas with `status: current`. A `superseded` idea links to the newer view in
-   `superseded_by`; he changed his mind, usually because models improved.
-5. Ideas with `anthropic: true` are dated after he joined Anthropic (2026-05-19) and concern
-   Claude or Anthropic. Weigh them with that in mind.
-6. Do not reproduce more of his words than the quote in the file. Link to the source instead.
-7. `llms-full.txt` holds every idea in one file, for tools that cannot browse.
+1. **A task at hand:** the user is about to do something. Follow the steps in
+   `skills/ideas/SKILL.md`, "A task at hand".
+2. **A project review:** the user wants a whole project looked at. Read `checklist.md` in full; its
+   last part is the procedure.
+3. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`.
+
+What to know about an idea file:
+
+- `kind` is `practice` (a way of working you can apply) or `view` (his opinion or explanation;
+  context, not steps). Theme pages list practices first.
+- A `superseded` idea links to the newer view in `superseded_by`; he changed his mind, usually
+  because models improved. Prefer `status: current`.
+- Ideas with `anthropic: true` are dated after he joined Anthropic (2026-05-19) and concern
+  Claude or Anthropic. Weigh them with that in mind.
+- Do not reproduce more of his words than the quote in the file. Link to the source instead.
+- `llms-full.txt` holds every idea in one file, for tools that cannot browse.
 
 ## Idea file format
 
@@ -108,9 +110,10 @@ Field rules:
   Context), except parts marked "Our reading" or "our addition". Every item links its ideas.
 - `corrections.md` lists errors in what we told projects to do, with how to recognise and repair
   them; a revisit reads it first. Add an entry whenever a published instruction proves wrong.
-  A dated "run the review again" notice for a correction (README, `scripts/build.mjs` for
-  `llms.txt`, the top of `corrections.md`) stays for two monthly releases, then goes; the
-  entry itself stays, so a later revisit still finds it. The C1 notice goes with 2027.01.
+  A dated "run the review again" notice for a correction (one line in README, in
+  `scripts/build.mjs` for `llms.txt`, and at the top of `corrections.md`) stays for two monthly
+  releases, then goes; the entry itself stays, so a later revisit still finds it. The C1 notice
+  goes with 2027.01.
 - Apply steps are our translation of his idea into practice (README, llms.txt and llms-full.txt
   say so). A step marked "Our reading" or "our addition" goes further than the idea itself.
   When every Apply step does, drop the per-step labels and put one line right under
@@ -119,7 +122,7 @@ Field rules:
   Each step must follow from that idea; a practice of ours that does not follow from it goes in
   a procedure section, not in an idea file.
 - Our own practices (how to run the checklist, record files, report formats) go only in clearly
-  labelled procedure sections, such as "How to run this checklist" and the README steps. Never
+  labelled procedure sections, such as "How to run this checklist", and in the skills. Never
   present them as his ideas.
 
 ## Writing style
@@ -140,7 +143,12 @@ Field rules:
 4. Add an entry to `log.md` for each sweep: date, period covered, ideas added and changed. Start
    it with one "**What changed for you:**" line in plain words, for a reader who only applies the
    ideas: what is new, and whether to run the review again.
-5. Commit with Conventional Commits (below). One logical change per commit.
+5. The steps of the three ways live in `skills/`; `build.mjs` copies them into `llms.txt`. Change them
+   there. The prompts are in `README.md` and `docs/review.md`, each under a `<!-- prompt: ... -->`
+   line that the maintainer's checks read.
+6. For a release, set `version` in `.claude-plugin/plugin.json` to the release tag with three parts
+   (`2026.12.1`, `2027.1.0`): people with the plugin get an update only when it changes.
+7. Commit with Conventional Commits (below). One logical change per commit.
 
 ## Commit messages
 
