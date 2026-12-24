@@ -30,14 +30,20 @@ of 3Blue1Brown, with narration from a speech API. He says this is starting to wo
 - If the model does not know the standard, give it the rules on the sheet he attached: at most 20 words in an
   instruction and 25 in a description; at most six sentences and one topic per paragraph; one instruction per sentence;
   at most three nouns in a row; one fixed word for each thing; active voice; simple tenses.
-- When a text answer is dense, ask for a diagram or a one-page infographic instead.
+- When a text answer is dense, ask for a diagram or a one-page infographic instead. The sheet he attached is a
+  pattern for any subject, with six parts: the structure as a tree, an example with labels, a table of what is
+  allowed and what is not, sample entries, the limits as bars on a scale, and the history as a line.
 - Ask for "HTML" for anything with several parts, such as a comparison or a walkthrough.
-- For a topic you must learn, ask for a short explainer video script with scenes and narration, and
-  have the agent use a speech API or a local text-to-speech tool.
+- For a topic you must learn, ask for the finished video, not only for a script: the style (he names 3Blue1Brown),
+  the subject, and a voice from a speech service. He adds that the agent can look for a free voice that runs on
+  your own computer. Our reading: ask for the script first, correct the facts in it, and then let it make the film.
+- For an animation, give the agent all the documentation of a free animation library. He once made one with
+  Manim in this way, without reading the documentation himself.
 
 ## Context
 
 - The post drew a large audience. Some experienced users answered that they had used these
   tricks for a year. He replied that most people now paying attention started in the last year.
+- The Manim story is from his [talk of 2025-06-17](https://www.youtube.com/watch?v=LCEmiRjPEtQ).
 - Builds on [Text chat is the terminal era](2025-03-31-text-chat-is-the-terminal-era.md). The
   second half of the same post is [Oversight, and software made to be thrown away](2026-10-02-oversight-and-discardable-software.md).

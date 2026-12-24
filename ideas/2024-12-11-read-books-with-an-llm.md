@@ -38,6 +38,15 @@ for easy copying. He prefers EPUB to PDF because code can parse it into clean te
 - Read the real chapter alongside. Ask short questions where you stall, or ask for context and
   objections.
 - Use one chat per chapter so the window stays small and the discussion stays on topic.
+- Have your own reader: ask the agent for one local page with three columns, like the one he made in February 2025
+  (his later reader3 has no question box). Left the
+  chapters, in the middle the text in paragraphs, right one question box with the answer under it. A click
+  chooses a paragraph. The question goes to the model with the name of the book, the whole chapter and the
+  paragraph. Our reading: the page can call the command line of the agent you already have, or only copy all
+  this for you to paste into a chat.
+- Our reading, for that page: a button for the summary, since it comes before the reading; earlier questions of the same
+  chapter go along with a new one; the model tells nothing from later chapters unless you ask; it gets the text and no
+  tools; and the title pages and the licence of the file are cut off.
 - For a paper, upload the PDF and ask for a summary first. Figures may be lost in conversion.
 
 ## Context
@@ -50,5 +59,6 @@ for easy copying. He prefers EPUB to PDF because code can parse it into clean te
   [Convert books and PDFs with an agent](2026-04-02-convert-documents-with-an-agent.md),
   [Ask for a diagram of what you read](2025-02-27-ask-for-a-diagram-of-what-you-read.md) and
   [Treat small apps as disposable](2025-11-18-disposable-vibe-coded-apps.md).
-- In February 2025 he vibe coded a reader for The Wealth of Nations in about an hour. It has three columns: chapters, text, and one question box with the answer under it. Click a paragraph, ask a question, and the app sends the chapter, the paragraph and the question to an LLM.
+- The three-column reader is from [2025-02-02](https://x.com/karpathy/status/1886200943471157418), for The Wealth of Nations,
+  after about an hour of vibe coding.
 - In September 2025 he said a book works better as a set of prompts that start your own questions, explanations and examples, like synthetic data generation for a model, than as text to absorb, like pretraining data.

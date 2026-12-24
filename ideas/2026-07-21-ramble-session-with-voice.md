@@ -30,6 +30,8 @@ picture of the task, so you correct less from then on.
 - Type product and library names, or fix them before you send. They are often transcribed wrong.
 - Start with a line such as "This is speech recognition, so ignore typos."
 - Ask the model to restate your goal and list open questions before it starts to work.
+- Our reading: save it as a command. It takes the raw speech, writes a one-page brief (goal, what matters, limits, what
+  done looks like), lists what you left open or said twice in two ways, and asks at most five questions.
 - Fix the restated goal once, then continue. This costs less than many small corrections later.
 
 ## Context

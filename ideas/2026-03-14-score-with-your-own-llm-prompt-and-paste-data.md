@@ -26,8 +26,14 @@ paste it into a chat and discuss it with no code.
 
 ## Apply
 
+- Take any list that is too long to read: jobs, flats, schools, suppliers, papers. His was a public table of
+  occupations. Write one question that a number from 0 to 10 can answer, and have the agent score each item with it.
 - Score items with a rubric that has calibration anchors per band, and store the rationale
   next to each score.
+- Try the first ten items and read the reasons before you run the whole list. Save after each item, so a stopped run
+  goes on where it was, and list the items that failed.
+- Ask for the picture as one local page: a rectangle for each item, its area from one number, its colour from
+  the score, the reason when you point at it. Our reading: put a sorted table beside it.
 - Keep raw pages, clean markdown and results in separate folders, so you can re-run the scoring
   step cheaply.
 - Generate one `prompt.md` with the data, the method and the caveats, for chat use.

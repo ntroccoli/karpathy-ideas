@@ -55,12 +55,17 @@ territories. He does not know where the project goes next, but finds it fun to b
 
 Our reading: all steps below go further than the idea itself.
 
+- Start smaller than he did: your town, region or country, five sources and one map. A reader says that a version
+  for France took 30 minutes, from open national data.
 - Pick a familiar game or interface as the language for dry data, and ask the agent to map each
   column to one of its terms.
 - Ask for one shared grid or key that every source is joined on, so the views stay linked.
 - Ask the agent to choose special items by a stated, published rule, and to show that rule.
 - After the run, list what the agent left out (Claude chose to skip some states) before you
   publish.
+- Ask also for the part that is useful without the game: choose any column and see it as a table, as a plot
+  and on the map. This works for a spreadsheet of your own too; the
+  map needs rows that are places.
 - Put the source link on the page, as his "?" button does.
 
 ## Context
@@ -68,7 +73,7 @@ Our reading: all steps below go further than the idea itself.
 - He built it in the Claude Code desktop app with Opus 5.5 at medium effort and ultracode
   turned on. In the post he says he has only about half of his weekly Claude quota left. In a
   reply he says it ran on his regular subscription.
-- Other people soon built versions for France and India. Asked whether anyone was
+- Other people soon built versions for [France](https://x.com/karpathy/status/2126028982059761936) and India. Asked whether anyone was
   building a China version, he answered at least 50 people, judging by his quote posts.
 - His broader interest here is a digital twin of a whole country:
   [A whole country as a digital twin](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-27-a-country-as-a-digital-twin.md).
@@ -114,6 +119,13 @@ about one million Opus tokens. He also published the data so others can rebuild.
 
 ## Apply
 
+- Start with a short request, as he did for TristanTube, his second viewer: give the agent a link to a list by somebody you trust, and ask for a viewer in
+  the style of YouTube for those videos, with a dark mode and a TV mode. Our reading: a local page is enough, with
+  no server and no domain.
+- Ask for what the normal site does not offer. His has a frame from the middle of each video in place of the
+  uploader's picture, filters by length, type and date, a shelf of videos over an hour, loved videos with
+  under 100,000 views, and a button that sends a page of videos to YouTube as a playlist, for the TV. Likes, history and
+  recommendations stay in your browser.
 - Split work by cost: scripts and filters first, a cheap model for bulk labeling, a strong model
   for design and deployment.
 - Publish the derived dataset and tell readers to point their own agent at it.
@@ -128,6 +140,8 @@ about one million Opus tokens. He also published the data so others can rebuild.
   [fewer bits](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-shorter-prompts-fewer-bits.md).
 - He first posted it on his blog on 2026-10-31 ([HackerTube](https://karpathy.bearblog.dev/hacker-tube/)).
   The site has recommendations without accounts, keyboard shortcuts and a data export.
+- The filters, the long videos and the playlist button came the same evening, from wishes of readers
+  ([his list of changes](https://news.ycombinator.com/item?id=50320460), 2026-10-31).
 - On 2026-11-07 he built a second viewer, TristanTube, from Tristan's published list of top
   YouTube channels (about 47,000 videos, with a TV mode). He says Claude Code one-shotted it in
   three minutes; asked for the prompt, he could only recall it roughly, as a short request.
@@ -213,15 +227,21 @@ of 3Blue1Brown, with narration from a speech API. He says this is starting to wo
 - If the model does not know the standard, give it the rules on the sheet he attached: at most 20 words in an
   instruction and 25 in a description; at most six sentences and one topic per paragraph; one instruction per sentence;
   at most three nouns in a row; one fixed word for each thing; active voice; simple tenses.
-- When a text answer is dense, ask for a diagram or a one-page infographic instead.
+- When a text answer is dense, ask for a diagram or a one-page infographic instead. The sheet he attached is a
+  pattern for any subject, with six parts: the structure as a tree, an example with labels, a table of what is
+  allowed and what is not, sample entries, the limits as bars on a scale, and the history as a line.
 - Ask for "HTML" for anything with several parts, such as a comparison or a walkthrough.
-- For a topic you must learn, ask for a short explainer video script with scenes and narration, and
-  have the agent use a speech API or a local text-to-speech tool.
+- For a topic you must learn, ask for the finished video, not only for a script: the style (he names 3Blue1Brown),
+  the subject, and a voice from a speech service. He adds that the agent can look for a free voice that runs on
+  your own computer. Our reading: ask for the script first, correct the facts in it, and then let it make the film.
+- For an animation, give the agent all the documentation of a free animation library. He once made one with
+  Manim in this way, without reading the documentation himself.
 
 ## Context
 
 - The post drew a large audience. Some experienced users answered that they had used these
   tricks for a year. He replied that most people now paying attention started in the last year.
+- The Manim story is from his [talk of 2025-06-17](https://www.youtube.com/watch?v=LCEmiRjPEtQ).
 - Builds on [Text chat is the terminal era](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-03-31-text-chat-is-the-terminal-era.md). The
   second half of the same post is [Oversight, and software made to be thrown away](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-10-02-oversight-and-discardable-software.md).
 
@@ -288,8 +308,16 @@ their call sites, and collaborators would zoom around and cast diffs.
 
 ## Apply
 
-- Ask an agent to generate an HTML map of your repo: modules as boxes, public APIs on the edges.
-- Colour the map by recent change, test failures or owner to find where to look.
+- Ask an agent for a map of your repo as one local HTML file: files as boxes, grouped in space by module,
+  the public functions on the edge of each module, and lines to the places that call them.
+- Ask for the hover he wished for: point at a variable or a function, and its links to other files light up. Our
+  reading: for a first version, a file is enough.
+- Ask for lenses, one colouring at a time: the age of the code from git, or test coverage (his examples). Our
+  reading: also recent change and size.
+- Our reading: let a script read the imports, the calls and the git history, and write the data for the map.
+  A map that the model draws from memory can look right and still be wrong. Check three links by hand.
+- Our reading: under each box, put one sentence in plain words on what this part does, for a reader who does
+  not read code. Keep the script, so the map can be made again tomorrow.
 - Use such a map when you review a large agent-made change.
 
 ## Context
@@ -434,6 +462,8 @@ picture of the task, so you correct less from then on.
 - Type product and library names, or fix them before you send. They are often transcribed wrong.
 - Start with a line such as "This is speech recognition, so ignore typos."
 - Ask the model to restate your goal and list open questions before it starts to work.
+- Our reading: save it as a command. It takes the raw speech, writes a one-page brief (goal, what matters, limits, what
+  done looks like), lists what you left open or said twice in two ways, and asks at most five questions.
 - Fix the restated goal once, then continue. This costs less than many small corrections later.
 
 ## Context
@@ -669,6 +699,41 @@ now does the work that all the code in between did.
 
 ---
 
+Date: 2026-04-30 · Kind: practice · Source: https://karpathy.bearblog.dev/sequoia-ascent-2026/ · Themes: output-and-reading, knowledge-management · Status: current
+
+# Turn a talk or recording into pages you can read
+
+The machine transcript of a talk is hard to read. For his talk at Sequoia in 2026 Karpathy tried this. First
+the model read everything he had written lately on his blog and on X. Then it read the transcript and wrote
+two texts: a summary, and a clean transcript without filler words and with the wrong words put
+right. He read both, found no large mistakes, and published them with a note that an AI wrote them. The
+pages serve people who would rather read, and models that should know what he said. Two years
+earlier he had described a larger form for videos: write down the speech, cut the video into pieces of
+picture and text, have a model rewrite each piece, and join them as one page with links into the video.
+
+## Apply
+
+- Give the agent the recording, or its transcript. A free speech model on your own computer can write the
+  transcript. Our reading: then the sound stays with you, but the agent still reads the text.
+- First give it text that knows the subject: what the speaker wrote, the slides, the names of the people
+  and products. Our reading: this is what repairs the names.
+- Ask for two files: a summary with the main points first, and the full text, cleaned, with a time
+  mark for each part.
+- For a video with slides, ask for the larger form: one page with a picture, the text beside it, and a link to that
+  minute.
+- Read it before you share it, and say that an AI wrote it, as he did. Our reading: ask for a list of the places where
+  the model was not sure, and listen to those.
+- Our reading: ask the people in a recording before you give it to a service.
+
+## Context
+
+- Blog post of 2026-04-30, which he calls an experiment; X post of 2024-02-22 with the plan for videos, which he
+  found possible but not easy.
+- The page can go into your notes: [Let an LLM compile and maintain your knowledge base](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-llm-knowledge-bases.md).
+- Related: [Build the thing, then build the ramp](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-02-21-build-the-thing-then-build-the-ramp.md).
+
+---
+
 Date: 2026-04-10 · Kind: view · Source: https://x.com/karpathy/status/2042615713219908059 · Themes: ai-progress, agent-native-software · Status: current
 
 # Big labs' roadmaps are predictable, which leaves room for startups
@@ -857,12 +922,19 @@ the agent reads one source, discusses it with you, writes a summary page and upd
 pages. On query, it reads the index, opens the relevant pages and answers with citations; good
 answers become new pages. On lint, it looks for contradictions, stale claims, orphan pages and
 gaps. Two files support this: `index.md`, a catalog with one line per page, and `log.md`, an
-append-only timeline.
+append-only timeline. While the agent edits, he has the pages open beside it. He follows links and
+looks at a map of the wiki, a graph of all pages and links. For him nothing shows the shape of the wiki
+better: what is connected, which pages are hubs, and which stand alone.
 
 ## Apply
 
 - Write the schema first, short: folder layout, page template, naming rules, and what to do on
-  ingest, query and lint. Mark raw sources read-only.
+  ingest, query and lint. Mark raw sources read-only: a rule for the agent, in the schema.
+- Our reading, for a folder that is already full: take the first source together with the agent, agree on the
+  emphasis and the kinds of page, then let it do the rest and report.
+- Our reading, three rules for the schema. A subject gets its own page when two sources speak about it. Each claim
+  names its source and the place in it. Contradictions and gaps go on one page of open questions, and the
+  agent settles none of them without you.
 - Make the agent read `index.md` before it opens any page. He says this works at about 100 sources
   without a vector search.
 - Start log entries with a fixed prefix, such as `## [2026-04-02] ingest | Title`, so
@@ -870,12 +942,20 @@ append-only timeline.
 - End a useful chat with "File this answer as a page in the wiki".
 - For sources with pictures, save the images locally. Have the agent read the text first and then open the images it
   needs. He says models cannot read a page and its inline images in one pass.
+- Have a map of the wiki: each page a dot, each link a line, larger dots for pages with many links, and the
+  pages without links easy to see. He uses the graph view of Obsidian. Our reading: your agent can make a
+  viewer instead, one local page that reads the folder, draws the map and opens a page when you click its dot. Leave the index and the log off the map, because
+  they link to everything.
+- Give each page a short header (tags, date, number of sources). Then a tool can build a table of all pages from
+  the headers: the Dataview plugin in Obsidian, or your own viewer.
 - Our reading: after each session, ask the agent which rule it needed that the schema did not have. Add it.
 
 ## Context
 
 - From the gist of 2026-04-04. He suggests a local search tool (qmd) when the wiki outgrows the
-  index file.
+  index file. For the map he names the graph view of Obsidian, In his
+  [post on personal wikis](https://x.com/karpathy/status/2040572272944324650) of the same day he says that
+  you can view the files in Obsidian or in something of your own that an AI wrote.
 - The idea and its reasons: [Let an LLM compile and maintain your knowledge base](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-llm-knowledge-bases.md).
 - The same split (read-only inputs, one writable target, rules in a markdown file) appears in
   [program.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-06-program-md-is-the-research-org.md).
@@ -934,17 +1014,20 @@ picks sources and asks questions; the LLM does the bookkeeping that makes people
 
 ## Apply
 
+- Start with one subject that you will follow for weeks. His examples: a research question, a book (pages for
+  the characters, the themes and the plot, chapter by chapter), a trip, a course, a hobby, or your own goals and health.
 - Keep `raw/` (curated sources the agent never edits) and `wiki/` (pages only the agent writes) as
   two folders, and keep the wiki in git. Clip web pages to markdown and save their images there too, so the agent
   can read them from disk.
 - Ask the agent to merge each new source into existing pages, not only to summarise it. One source
   may touch 10 to 15 pages.
 - Add sources one at a time at first and read each update. Later, say "file this doc to the wiki".
-- Run a periodic lint prompt: find contradictions, missing links and open questions.
+- Run a periodic lint prompt: find contradictions, missing links and open questions. Let it also fill gaps from
+  the web and propose new pages.
 - Read what you file, and the agent's opinion on how it fits the wiki and what is new or surprising in it. The wiki
   saves writing, not reading and thinking.
 - Ask for answers as files: a markdown page, slides or a chart. When the index gets too small for the job, have the
-  agent write a simple search tool that both of you can call.
+  agent write a simple search tool that both of you can call. His has a web page for him and a command for the agent.
 
 ## Context
 
@@ -1019,6 +1102,9 @@ own opinion, if you ask from several directions and stay alert to sycophancy.
 - After the LLM helps you strengthen an argument, send: "Now argue the strongest opposite
   case. Do not hold back."
 - Our reading: ask for both cases in fresh sessions, so the first chat does not bias the second.
+- Our reading: save it as a command, so it is there when you need it. It takes your text or decision, writes
+  the strongest opposite case, and ends with the one point that would change your mind if it were true and how to
+  check it.
 - Decide yourself. Treat the two outputs as inputs, not a verdict.
 
 ## Context
@@ -1148,6 +1234,9 @@ including those his LLMs run for him.
 
 ## Apply
 
+- When an attack is in the news, ask the agent to search your whole computer for that package: every project and every
+  installed tool, the version, what brought it in, and whether it is pinned. He scanned his own system for axios and
+  found it, not pinned, in a tool he had tried days before.
 - Pin exact versions and commit lock files. Check unpinned transitive dependencies in tools you
   try.
 - Use a minimum release age (a delay before new versions install) where your package manager
@@ -1495,8 +1584,14 @@ paste it into a chat and discuss it with no code.
 
 ## Apply
 
+- Take any list that is too long to read: jobs, flats, schools, suppliers, papers. His was a public table of
+  occupations. Write one question that a number from 0 to 10 can answer, and have the agent score each item with it.
 - Score items with a rubric that has calibration anchors per band, and store the rationale
   next to each score.
+- Try the first ten items and read the reasons before you run the whole list. Save after each item, so a stopped run
+  goes on where it was, and list the items that failed.
+- Ask for the picture as one local page: a rectangle for each item, its area from one number, its colour from
+  the score, the reason when you point at it. Our reading: put a sorted table beside it.
 - Keep raw pages, clean markdown and results in separate folders, so you can re-run the scoring
   step cheaply.
 - Generate one `prompt.md` with the data, the method and the caveats, for chat use.
@@ -1750,6 +1845,10 @@ written by AI, and that he tunes this "meta-setup" as much as the training code.
 
 ## Apply
 
+- The loop is not only for model training: he says that any measure that is cheap enough to compute will do
+  ([2026-03-09](https://x.com/karpathy/status/2031135152349524125)). Our reading, examples for an ordinary computer: the load time of a page, the run time of a
+  script, the size of a file, the score of a prompt on twenty test cases. Start with three files: the one that the
+  agent may change, the one that measures and that it may not touch, and a page of rules.
 - Pick a task with one objective number that is cheap to compute (loss, latency, test pass
   rate). Write the rule for accepting a change, as his `program.md` does: keep it when the number
   improves; treat memory use as a soft limit; weigh each gain against the code it adds (equal
@@ -1759,6 +1858,10 @@ written by AI, and that he tunes this "meta-setup" as much as the training code.
 - Keep the agent on a branch. Commit each kept change, so the history is the lab notebook.
 - Draw one chart of the run: a grey dot for each discarded try, a labelled dot for each kept change, a line for the
   best so far. It shows what was kept and when the gains dry up.
+- Ask for a report in the morning, as his agent wrote: from which number to which, the largest gains with their
+  size, what did not work, what an earlier run had found and this one could not repeat, and the table of all tries,
+  made by a script from the log.
+- Our reading: run it in a copy of the project or in a container, with a limit on tries, so that nothing else can break.
 - Use it only where a result can be measured. If you cannot evaluate it, you cannot loop on it (his caveat on the No Priors podcast).
 
 ## Context
@@ -2052,6 +2155,41 @@ While reading about NanoClaw, Karpathy found a new way to handle configuration. 
 ## Context
 
 - Related: [Point an agent at a library and rip out only the part you need](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-11-rip-out-functionality-with-agents.md) and [Claws are a new layer on top of LLM agents](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-20-claws-new-layer-of-the-stack.md).
+
+---
+
+Date: 2026-02-19 · Kind: practice · Source: https://x.com/karpathy/status/2024583544157458452 · Themes: agent-native-software · Status: current
+
+# Have a one-page tracker made for one goal
+
+Karpathy wanted to lower his resting heart rate from 50 to 45 in eight weeks. He says that he should not have to look for an
+app for this. In about an hour Claude made a page for this one experiment. On top stand a few numbers: minutes done, the target, weeks
+done. Under them is a row for each week with a field per day, a bar, a target range and a short note
+on what this week still needs. The present week is bright, and later weeks are dim. The data came from his
+treadmill, whose cloud service Claude had to work out. He had to find errors himself, for example mixed
+units and days on the wrong dates. He had made simpler ones before. A calorie page from 2024 has a number that
+runs down by itself all day and two buttons, one for food and one for exercise.
+
+## Apply
+
+- Tell the agent the goal in one sentence with a number and an end date, and what you will do each week.
+  Ask for one local page with no account.
+- Ask for his layout: the totals on top, a row per week with a field per day, the target of the week, and one
+  line with what is still missing. The page ends when the goal does.
+- Data: use an export or an API when there is one. Our reading: without it, a button for each
+  entry is enough. Do this first, and connect the device later.
+- For a budget that runs all day (his was calories; our reading: also money or screen time), ask for his small form: one large number, a
+  plus and a minus button, and a list of the last entries, because you forget what you entered.
+- Check the units and the dates by hand for the first days. Both were wrong in his.
+
+## Context
+
+- X post of 2026-02-19 with a screenshot of the page; the calorie page on GitHub (2024) and its phone version
+  (posts of 2025-03-23).
+- He says that one hour is still too long and that it should take a minute, when the agent already knows you
+  and keeps all your small apps.
+- The larger idea: [Code is now free, custom and disposable](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-12-19-code-is-free-and-ephemeral.md). The
+  phone app step by step: [Build a small app in a language you do not know](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-03-23-build-an-app-in-a-language-you-do-not-know.md).
 
 ---
 
@@ -2632,6 +2770,9 @@ Our reading: all steps below go further than the idea itself.
 - Pick one real end-to-end job as the target, and count each time a person must step in.
 - Save what happened at each of those moments: the input, the agent's action and the correction.
 - Review them in a batch. Sort them by cause, then plan one fix for each large group, not one for each case.
+- For your own coding agent the record exists already: its session logs hold each message in which you corrected or
+  stopped it. Ask the agent for a page of the last month: your words, what it had done, the cause, and how
+  often each cause came back. Fix the largest group with a rule, a hook or a check, and look again after a month.
 - When your own trials show no more failures, sample real usage to find the rare ones.
 
 ## Context
@@ -2706,6 +2847,10 @@ Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code
 - Pick one device whose vendor app is poor, and ask an agent to find it on your local network and read the vendor docs.
 - Do the physical approval steps yourself (button, code). Our reading: keep the secrets it fetches out of git.
 - Ask for a first test that is harmless, such as toggling a light, before you build anything on top.
+- Then ask for one local page with every device, its state and its switch, and for names for groups of actions. For
+  his later assistant "sleepy time" means that all lights go out.
+- A camera can tell you what happened: a cheap check for a change in the picture first, then a vision model on
+  your own computer, then a message with the picture and one sentence. His told him that a parcel van had come.
 - Our reading: treat local devices that need no pairing step as a security risk to check.
 - Our reading: make the agent read the device state after each command. In the oven photo that
   inspired him, the API accepted the command and the oven stayed off; the agent noticed and tried
@@ -2713,7 +2858,9 @@ Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code
 
 ## Context
 
-- Post of 2025-12-28 and replies the same day.
+- Post of 2025-12-28 and replies the same day. The routines and the camera are from the No Priors podcast of
+  2026-03-20: see [Apps should be APIs](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-apps-become-apis-agents-are-glue.md). That the vision model runs on
+  a machine of his own is from his [post of 2026-02-25](https://x.com/karpathy/status/2026731645169185220).
 - Related: [Arrange your work so that it needs almost no action from you](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-12-28-aggressively-jit-your-work.md) and [Some apps should disappear](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-30-some-apps-should-disappear.md).
 
 ---
@@ -2800,7 +2947,8 @@ one purpose and deleted after one run.
 ## Context
 
 - From his 2025 review, a year after he coined "vibe coding". The fitness dashboard posts are from
-  2026-02-19.
+  2026-02-19. What was on that page, and how to ask for one like it:
+  [Have a one-page tracker made for one goal](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-19-a-one-page-tracker-for-one-goal.md).
 - To a reply that a grandmother will not build an app, he answered that her agent should know about apps,
   she should not. Another reader said that a food machine does not make everyone a chef. He called such
   objections a "scarcity mindset", and expects a mixed, gradual change.
@@ -2923,7 +3071,11 @@ alone or together.
   with an example, and the reason for it (a program will parse it).
 - Ask also for a score from 0 to 10 for how interesting each item is in hindsight, so a reader knows
   where to start.
-- Point the same method at your own old notes, tickets or forecasts.
+- His result is one page per day: on the left the list with a coloured score, on the right the chosen discussion
+  with a coloured grade for each person.
+- Our reading: point the same method at your own old notes, plans or decisions. For each one: what you expected,
+  what happened, with the source, and a grade for the reasoning, not for the luck. End with the mistakes that
+  come back. This works in a folder of text files, without a pipeline.
 
 ## Context
 
@@ -3109,6 +3261,10 @@ were probably written by his coding agent, not by him.
 - From the repo's CLAUDE.md (probably agent-written): ask reviewers for a numbered ranking in a
   fixed format with a fallback parser, and treat one failed model call as a missing vote, not a
   failed request.
+- With one model only: he thinks that one model with different prompts should also work well, possibly even better, when
+  the prompts are chosen with care (2025-12-24). Our reading: start one fresh helper per role (for example the person who must
+  pay for it, the one who must live with it, and a sceptic), give each the same question, hide which role wrote
+  which answer, let each rank all of them, and have a last one write the verdict and what they disagreed on.
 - Keep raw answers visible next to the summary, so you can audit the chairman.
 - Our reading: before you trust the ranking, rank a few answers yourself and compare. Agreement
   between models is not proof.
@@ -3121,7 +3277,7 @@ were probably written by his coding agent, not by him.
 - He already asked several vendors the same question in early 2025 and called them his "LLM council" ([video](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md)).
 - First raised on [2025-02-03](https://x.com/karpathy/status/1886220274821128668): he wished for a council where all models answer, then debate, and the top-ranked model writes the final answer. The repo came in November.
 - On 2025-09-05 he described a quick eval: pool the answers of several models and ask each model to rank all of them. In his small tests the models showed little bias toward their own text. He explains this by the gap between producing good work and recognising it.
-- In a reply he said every model ranks every answer, with names hidden, so the result is not simple flattery. On 2025-12-24 he guessed that one model with several different prompts might work as well, if the prompts are chosen with care.
+- In a reply he said every model ranks every answer, with names hidden, so the result is not simple flattery.
 - In his launch post he gave the limit. On book chapters, the models kept ranking GPT 5.1 first and
   Claude last. He was not fully convinced: he found GPT 5.1 too wordy, Gemini 3 more condensed and Claude
   too terse. So models can agree with each other and still not match your judgement.
@@ -3205,6 +3361,10 @@ Index and its published benchmark reviews.
 
 - Our reading: collect 10 to 20 real prompts from your work, with notes on what a good answer looks like.
 - Run them on each new model release and compare with the last run.
+- To choose between two models, hide the names. Ask the agent for one local page: your question on top, two answers
+  side by side marked only A and B, in random order, and a button for the better one. It shows the names and the
+  count at the end. He did this once in public, with five questions, and most voters chose the older
+  model in four of them.
 - Our reading: add a case whenever a model fails you in real work, and test the edges of your task, not only
   its centre.
 - Test with material made after the model was trained, such as a photo you took today. Famous examples are
@@ -3216,6 +3376,8 @@ Index and its published benchmark reviews.
 
 - X post of 2025-11-18 (in February 2025 he described a personal set of gotcha prompts in a post on
   Grok 3); his 2025 review of 2025-12-19; a Hacker News reply of 2026-11-01.
+- The blind test: posts of [2025-02-27](https://x.com/karpathy/status/1895213020982472863), GPT-4.5 against GPT-4o;
+  the [result](https://x.com/karpathy/status/1895337579589079434) a day later. He himself preferred the newer one in all five.
 - He also suggested using a different LLM every day to stay current, which he calls riding the LLM
   cycle.
 - Related: [Jagged intelligence follows verifiability](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-jagged-intelligence-follows-verifiability.md),
@@ -3586,6 +3748,8 @@ surrounding tools, not only the model.
 ## Context
 
 - Dwarkesh Patel interview, 2025-10-17. Related: [Build partial-autonomy products](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-17-partial-autonomy-and-autonomy-slider.md).
+- A view of your own slides before and after a change:
+  [Edit slides by saying the change](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-06-slides-you-edit-by-telling-an-agent.md).
 
 ---
 
@@ -4561,6 +4725,41 @@ He asked what the highest-grade pretraining stream would look like if quality we
 
 ---
 
+Date: 2025-06-17 · Kind: practice · Source: https://www.youtube.com/watch?v=LCEmiRjPEtQ · Themes: learning-and-education · Status: current
+
+# Approve the course first, then let the AI teach it
+
+Karpathy does not believe in telling a chat to teach you physics: the model loses its way. He splits the job in
+two. One app helps a teacher to make the course. Another takes the student through it. Between
+them stands the course itself, with a syllabus and a row of projects. A person can read it, check it and
+correct it, and it keeps the AI on its path. In 2024 he gave the division of work: models are not good
+enough to make a good course, but they are good enough to be its front. They explain the material, answer
+questions and do it in any language. He called that possible with the models of the day.
+
+## Apply
+
+- Start from good material that people made: a textbook, a course, a manual. Our reading: let the
+  agent draft a `course.md` from it: the goal, what you know already, the lessons in order, and for each lesson the pages,
+  one exercise and what you can do after it. He leaves the making of the course to a teacher, so the draft needs your
+  correction.
+- Read this file and correct it before the first lesson. If you do not know the field, ask somebody who does, or
+  compare it with the contents page of a good book.
+- Then start each lesson with: "Teach me the next lesson in `course.md`. Stay with its pages." Say your
+  language, and what you know from another field, so it can compare.
+- Our reading: let it ask you to try the exercise before it shows a solution, and write in a `progress.md`
+  what you got wrong. The next lesson starts from there.
+
+## Context
+
+- Talk at Y Combinator of 2025-06-17; the No Priors podcast of 2024-09-05. He was building such a course
+  (LLM101n) and showed no finished product.
+- His limit: a good human tutor finds your level in minutes, and in October 2025 he said that no model does
+  this. See [a real tutor is a high bar](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-17-calibrate-to-what-ai-can-do-tutor.md).
+- Related: [Teach by building ramps to knowledge](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-17-ramps-to-knowledge.md) and
+  [LLMs need the practice problems of a textbook](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-01-30-textbooks-exposition-worked-problems-practice.md).
+
+---
+
 Date: 2025-06-17 · Kind: practice · Source: https://www.youtube.com/watch?v=LCEmiRjPEtQ · Themes: ai-progress, verification · Status: current
 
 # A demo is the first nine; each next nine costs the same work
@@ -4795,6 +4994,45 @@ like a famous case and one detail is different.
 - June 2025. Related: [LLMs are people spirits with deficits](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-17-llms-are-people-spirits-with-deficits.md).
 - Related:
   [Have the model transcribe an image before you ask about it](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-transcribe-the-image-first.md).
+
+---
+
+Date: 2025-06-06 · Kind: practice · Source: https://x.com/karpathy/status/1931042840966222046 · Themes: agent-native-software, output-and-reading · Status: current
+
+# Edit slides by saying the change, and see what changed
+
+In June 2025 Karpathy complained that he still made slides by hand, although a tool like the code editor
+Cursor should exist for them. Our reading: he means an editor where you say what you want and accept or
+refuse the result. In October he explained what is missing. When an agent changes code, every editor shows the old and
+the new lines. For a slide nothing shows the difference, because a slide is a picture with things placed on
+it. Somebody must build that view. In April 2026 he had the agent of his wiki write
+slide shows as plain markdown text, which a program turns into slides. Our reading: this is a way around the
+problem, because a change in text can be shown.
+
+## In his words
+
+> "There's nothing that shows diffs for slides. Someone has to build it."
+> — Andrej Karpathy, 2025-10-17
+
+## Apply
+
+Our reading: all steps below go further than the idea itself.
+
+- Ask the agent to keep the presentation as text: one markdown or HTML file with a clear break
+  between slides, which opens in the browser and prints to PDF.
+- Say each change in a sentence: "slide 4: two columns, the numbers left". One change at a time.
+- Ask for a review page. After each change it shows the slides that changed, before and
+  after, side by side, and the number of those that stayed the same. You answer keep or undo for each.
+- Keep the file in git, so undo is always possible, and let the agent render every slide and
+  look for text that runs out of its box.
+- For a presentation in another format, let the agent convert it once, and check that every slide is there.
+
+## Context
+
+- X post of 2025-06-06, one sentence; interview with Dwarkesh Patel of 2025-10-17; the gist on the LLM wiki of
+  2026-04-04 names Marp, a format for slides in markdown.
+- He wished for the editor; he did not build it.
+- Why code came first: [Coding came first because it is text with diff tools](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-17-coding-first-text-and-diffs.md).
 
 ---
 
@@ -5076,6 +5314,9 @@ Hacker News.
 - Install a feed reader and subscribe to blogs you trust, starting from a curated list.
 - Write the ranking rules for your feed in plain words and have an LLM score each item.
 - Ask an agent to build a small reader or a daily digest if you want custom behaviour.
+- Our reading of two replies of his from early 2025: give the feed sections by community, as he does with lists of
+  people on X, and groups of muted words that you can switch on and off, which he wished for. Example: mute one group
+  during an election.
 - Treat unread items as disposable: drop them after a few days, as a feed does.
 
 ## Context
@@ -5083,6 +5324,12 @@ Hacker News.
 - Hacker News reply of 2025-04-26; X posts of 2026-02-01, weeks after his
   [slopacolypse](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-slopacolypse-2026.md) prediction. In replies he said social feeds make
   him feel "dumber" and that Substack is slipping toward short video and dark patterns.
+- In [June 2025](https://x.com/karpathy/status/1933582359347278246) he already followed Simon Willison's blog in a
+  feed reader, NetNewsWire. The muted groups:
+  [2025-02-16](https://x.com/karpathy/status/1891225101850345764); his lists of people from other communities:
+  [2025-01-30](https://x.com/karpathy/status/1884787024001167533).
+- A feed that learns from what you save, without rules:
+  [his paper site](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2017-03-14-a-feed-that-learns-from-what-you-save.md).
 - Related: [HackerTube](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-hackertube-weekend-app.md) shows the same urge to rebuild your
   own feed.
 - In December 2026 he said why X no longer works for him: engagement farming, pile-ons, extreme
@@ -5302,6 +5549,45 @@ Node, and creating many accounts.
 
 ---
 
+Date: 2025-03-24 · Kind: practice · Source: https://karpathy.bearblog.dev/finding-the-best-sleep-tracker/ · Themes: verification · Status: current
+
+# Test on yourself which gadget to trust
+
+Karpathy wanted to sleep better, and asked first how to measure it. Four devices offered a score, so he used
+all four for about two months. Each morning he put their numbers in one sheet: one row per day,
+one group of columns per device, an average, and notes on what was special that day, such as a hotel or an
+illness. Then he looked in three ways. How are the scores of each device spread? Two gave top
+marks far too easily, and a third a little. Which devices agree with each other? The best pair had a correlation of 0.65,
+the worst 0.14. And which one matches how he felt? Two devices passed, and the one he had worn for
+months before was close to a random number. The same sheet showed that his resting heart
+rate fell while he exercised. His sleep had hardly improved, and he says so.
+
+## Apply
+
+- Use it when two or more products claim to measure the same thing: trackers, scales, apps, air monitors.
+  Our reading: also for two services that you pay for.
+- Ask the agent for one local sheet or page: a row per day, a group of columns per device, an average, and a
+  field for notes. Fill it in each morning. If a device can export its data, let the agent load it.
+- Ask for his two pictures: the spread of each device's values, and each pair against each other with the
+  correlation.
+- Our reading: add a field for how you feel, written before you look at the scores, and a third picture, each
+  device against that field. He compared the scores with his feeling without a picture.
+- Our reading: let the page say when there are too few days to conclude. A wrong value is marked with a
+  note, not deleted.
+- Our reading: to test a habit with the same sheet, log some normal weeks first. This compares numbers; it is not medical
+  advice.
+
+## Context
+
+- Blog post of 2025-03-24. He kept the numbers in a spreadsheet, and the raw data is public. One of the four
+  devices joined only after the first month. His
+  verdict is about the devices of early 2025.
+- Related: [Repeat a noisy measurement](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-04-repeat-noisy-measurements.md),
+  [Do the task yourself, to know what a score means](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2014-09-02-measure-your-own-accuracy-on-the-task.md) and
+  [Have a one-page tracker made for one goal](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-19-a-one-page-tracker-for-one-goal.md).
+
+---
+
 Date: 2025-03-23 · Kind: practice · Source: https://x.com/karpathy/status/1903671737780498883 · Themes: agentic-coding, learning-and-education · Status: current
 
 # Build a small app in a language you do not know, one chat step at a time
@@ -5332,6 +5618,9 @@ slowly.
 ## Context
 
 - Sequel to [Vibe coding is fine for throwaway projects](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-02-vibe-coding-for-throwaway-projects.md); later he found shipping is harder than building: [Vibe coding a real app is easy locally and hard to ship](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-04-27-vibe-coding-real-app-lessons.md).
+- What the app shows: one large number, the calories eaten minus the calories burned since the last reset, which goes
+  down by itself all day; a button for food, a button for exercise, and the last entries. He added the list of entries
+  later, because he forgot whether he had logged something. See [Have a one-page tracker made for one goal](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-19-a-one-page-tracker-for-one-goal.md).
 - The code was for personal use; this is not a claim about production apps.
 
 ---
@@ -5360,6 +5649,8 @@ working memory and move on.
   `read:`.
 - Schedule a short review: scroll down, copy what still matters to the top, merge items that
   repeat the same thought.
+- Our reading: let the agent prepare the review once a week. It reads the note, proposes what to lift to the top and
+  what to merge, and changes nothing before you say yes. It never removes a line without your yes.
 - Use the same note for scratch work: shell commands you forget, experiment commands and
   results, a morning to-do list.
 
@@ -5370,6 +5661,47 @@ working memory and move on.
 - Our reading: the "review by gravity" rule is a cheap form of spaced attention, and it works
   with plain text that an LLM can also read.
 - He still uses Obsidian for concrete projects, but not for daily notes.
+
+---
+
+Date: 2025-03-17 · Kind: practice · Source: https://karpathy.bearblog.dev/digital-hygiene/ · Themes: security-and-dependencies · Status: current
+
+# Go through your own digital safety, from basic to rare
+
+Karpathy wrote down how he protects his accounts, his computer and his privacy. The order goes
+from the basic to the rare. First come a different password for every site, kept in a password manager, and
+hardware keys for the most important accounts, because a phone number can be stolen. Then disk encryption,
+encrypted messages that disappear, and one payment card per shop with a limit. He never follows a link in an
+e-mail: he opens the site himself. He avoids "smart" devices. He also runs a monitor that shows which
+programs talk to the internet, how much and when. A program that sends more than he expects
+may have to go. He is open about what he does not do: he still uses Gmail, because it is convenient.
+
+## In his words
+
+> "I just want to live a secure digital life"
+> — Andrej Karpathy, 2025-03-17
+
+## Apply
+
+- Ask the agent to take you through his list one point at a time: read the post, ask what you have, and
+  write a page with three columns: done, to do, not for me. Your "not for me" is a valid answer; he has some
+  too.
+- Let it check on the computer only what can be read without a change: is the disk encrypted, which
+  browser extensions are installed, which programs start by themselves.
+- Our reading: never type a password, a recovery code or a card number in the chat. The page says where
+  something is kept, not what it is.
+- Security questions are passwords too: give a random answer and store it in the password manager.
+- Our reading, a small form of his monitor: for one day, let a script write down every few minutes which
+  programs have open connections and to where. Then ask for a table, with the ones that you did
+  not expect on top.
+- Our reading: do the first two points this week, for your e-mail and your money first. Check each product name against today's news, because the list is from 2025.
+
+## Context
+
+- Blog post of 2025-03-17, shared on X the next day. He recommends products by name. Our reading: the kinds of
+  tool matter more than the names.
+- For the safety of agents, see [Agent security is the wild west](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-16-agent-security-is-the-wild-west.md)
+  and [Rethink dependencies](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-24-rethink-dependencies-supply-chain.md).
 
 ---
 
@@ -5684,6 +6016,39 @@ the app for one person. He adds that he is not a daily user of this and uses it 
   written on demand, with agents as the user. See
   [Apps become APIs and agents are the glue](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-apps-become-apis-agents-are-glue.md).
 - In May 2025 he said many habits break when an app takes a second to make: software stops being scarce, and you no longer have to pick from what exists. He also found it easier to build his own tool than to find one.
+
+---
+
+Date: 2025-02-27 · Kind: practice · Source: https://www.youtube.com/watch?v=EWvNQjAaOHw · Themes: learning-and-education, context-and-prompting · Status: current
+
+# Make small helpers for a language you are learning
+
+Karpathy learns Korean and made three helpers. Each is only a saved prompt. The first takes a sentence
+and returns its words in dictionary form with the English beside them, one pair on each line, in a form that
+his flashcard program can import. The second translates a sentence and then shows which piece of it means what,
+with the small particles that other translators leave out. He likes it better than any
+translator he knows, also because he can ask further questions in the same place. The third is for
+television. Some shows have subtitles that are part of the picture. He takes a screenshot of the line,
+pastes it, and gets the text, the translation and an explanation of each word. Then he watches on.
+
+## Apply
+
+- Ask the agent for three commands, or for one local page with three tabs. State your level and your language
+  in each prompt. He writes that he is a beginner.
+- Word list: a sentence in, one word per line out, dictionary form, then a semicolon, then the
+  translation. Check that your flashcard program imports a sample.
+- Piece by piece: first the whole translation, then a line for each piece of the sentence with its meaning
+  and its job in the sentence. Put two complete examples in the prompt.
+- Subtitle: say that the picture is a line from a show. Ask for three steps in this order: read the
+  text, translate the whole, explain each word.
+- Our reading: have a person who speaks the language check ten answers before you learn from them.
+
+## Context
+
+- From *How I use LLMs* (2025-02-27). He made them as custom GPTs; a skill, a command or a small page does
+  the same.
+- How he writes such prompts: [Give examples in prompts](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-few-shot-prompts-and-saved-instructions.md).
+  Why the text comes first: [Have the model transcribe an image](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-transcribe-the-image-first.md).
 
 ---
 
@@ -6214,6 +6579,15 @@ for easy copying. He prefers EPUB to PDF because code can parse it into clean te
 - Read the real chapter alongside. Ask short questions where you stall, or ask for context and
   objections.
 - Use one chat per chapter so the window stays small and the discussion stays on topic.
+- Have your own reader: ask the agent for one local page with three columns, like the one he made in February 2025
+  (his later reader3 has no question box). Left the
+  chapters, in the middle the text in paragraphs, right one question box with the answer under it. A click
+  chooses a paragraph. The question goes to the model with the name of the book, the whole chapter and the
+  paragraph. Our reading: the page can call the command line of the agent you already have, or only copy all
+  this for you to paste into a chat.
+- Our reading, for that page: a button for the summary, since it comes before the reading; earlier questions of the same
+  chapter go along with a new one; the model tells nothing from later chapters unless you ask; it gets the text and no
+  tools; and the title pages and the licence of the file are cut off.
 - For a paper, upload the PDF and ask for a summary first. Figures may be lost in conversion.
 
 ## Context
@@ -6226,7 +6600,8 @@ for easy copying. He prefers EPUB to PDF because code can parse it into clean te
   [Convert books and PDFs with an agent](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-convert-documents-with-an-agent.md),
   [Ask for a diagram of what you read](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-ask-for-a-diagram-of-what-you-read.md) and
   [Treat small apps as disposable](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-18-disposable-vibe-coded-apps.md).
-- In February 2025 he vibe coded a reader for The Wealth of Nations in about an hour. It has three columns: chapters, text, and one question box with the answer under it. Click a paragraph, ask a question, and the app sends the chapter, the paragraph and the question to an LLM.
+- The three-column reader is from [2025-02-02](https://x.com/karpathy/status/1886200943471157418), for The Wealth of Nations,
+  after about an hour of vibe coding.
 - In September 2025 he said a book works better as a set of prompts that start your own questions, explanations and examples, like synthetic data generation for a model, than as text to absorb, like pretraining data.
 
 ---
@@ -6540,6 +6915,8 @@ Karpathy says his micrograd project stagnated until he made a from-scratch video
 ## Context
 
 - Posted 2024-02-21. This post was about teaching. Our reading: AI makes the ramp cheap to produce.
+- What he did later with a recording of his own talk:
+  [Turn a talk or recording into pages you can read](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-30-turn-a-recording-into-pages-you-can-read.md).
 
 ---
 
@@ -6938,6 +7315,43 @@ between a 90% model you understand and a 99% one you do not, and such models can
 
 ---
 
+Date: 2017-03-14 · Kind: practice · Source: https://karpathy.medium.com/iclr-2017-vs-arxiv-sanity-d1488ac5c131 · Themes: knowledge-management, agent-native-software · Status: current
+
+# Have a feed that learns from what you save
+
+Too many research papers appear for one person to follow, so Karpathy made a site that sorts them. You save the
+papers that matter to you. The site compares the words of every new paper with the words of your saved
+ones, and the closest come up first in a "recommended" list. No language model is needed: it counts
+words and trains a very small classifier for each person. He used it for his own fields. He points out a useful
+side effect. A like costs nothing, but each saved paper changes what you see next, so people
+save only what they mean. The lighter version of 2021 works with tags: each tag gets its own
+recommendations, and a daily e-mail can bring them.
+
+## Apply
+
+- Choose one stream that is too large for you: new papers, job adverts, flats, tenders, blog posts. Our
+  reading: the method does not care which.
+- Ask the agent for three parts: a script that fetches the new items once a day into a local file, a
+  page that lists them with a save button and your own tags, and a ranking from the text of what you saved.
+- Start with his method, word counts and a small classifier for each tag. It needs no AI service: his
+  ran for 30,000 papers on the smallest server of his hosting company.
+- Our reading: save about ten items first, so that the ranking has something to learn from. Keep search and the plain
+  list by date beside it.
+- Our reading: show under each item which of your saved ones it is like, so you see why it is there, and
+  put a few random items in the list, or you will only ever see more of the same.
+
+## Context
+
+- The site was arxiv-sanity. The post of 2017 describes the library and the ranking; the README of
+  arxiv-sanity-lite (2021) has the tags, the daily job and the e-mail. In November 2026 he said that he took
+  the old site down because it was too much work to maintain, and that this would be much easier today. For papers he now
+  likes and uses alphaxiv.org.
+- A feed ranked by rules that you write in words:
+  [Go back to RSS, with a feed you control](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-04-26-rss-reader-with-llm-feed.md).
+- The same wish for videos: [HackerTube](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-hackertube-weekend-app.md).
+
+---
+
 Date: 2016-12-19 · Kind: practice · Source: https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b · Themes: learning-and-education, research-and-training · Status: current
 
 # Learn the layer under your tool, because abstractions leak
@@ -7042,3 +7456,85 @@ objects, he missed dog breeds.
 - "Monitor a human baseline" and "label twice" are also steps in his 2019 training recipe.
 - Related: [Read a few cases in depth](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-07-14-study-a-few-cases-not-dashboards.md) and
   [Public benchmarks are gameable, so keep your own evals](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-18-go-talk-to-the-model-private-evals.md).
+
+---
+
+Date: 2014-08-03 · Kind: practice · Source: https://karpathy.github.io/2014/08/03/quantifying-productivity/ · Themes: agent-native-software · Status: current
+
+# See where your computer time really goes, in a log that stays with you
+
+As a PhD student Karpathy wanted to know from data, not from memory, how he spent his days. The existing
+trackers did not please him, so he made ulogme. A script writes down the title of the active window every
+two seconds and how often keys are pressed. A small local web page draws the result. The data never leaves
+the computer, because he found it too personal for a cloud. After almost three months he had surprises.
+Days from morning to late night sometimes held only five to six hours of coding. He looked for a bug, but it
+was true. The locked screen and the browser took the most time. One paper cost him 35 hours in the editor.
+
+## In his words
+
+> "I prefer my answers based on data, not confirmation-bias-susceptible personal anecdotes"
+> — Andrej Karpathy, 2014-08-03
+
+## Apply
+
+- Ask the agent for two small parts. One runs in the background and adds a line to a plain text file: the
+  time and the title of the active window. The other reads these files and draws a local web page.
+- The day page, as he has it: hours per program, and the day as coloured strips, one row for work and one
+  for the rest, with the exact title when you point at a strip. Add a free line for what you did that day.
+- The overview page: hours per program for each day. A click on a program takes it out of the picture, so
+  you can see your work alone.
+- You decide which titles count as work, in a small list that you can edit.
+- His second measure is how often keys are pressed. Our reading: leave it out at first, or count keys and
+  never store which ones.
+- Our reading: also count idle time and the locked screen, and let the page say when the recorder was
+  off. Then record two normal weeks before you change anything.
+
+## Context
+
+- Blog post of 2014-08-03; the code is on GitHub. It ran on Ubuntu and macOS, not on Windows, and did not
+  join the data of two computers.
+- He left open what makes him productive (sleep, coffee, breaks). Three months of data showed how he
+  worked, not why.
+- Related: [Build tools like a pocket calculator](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-09-08-build-tools-like-a-calculator.md) and
+  [Test on yourself which gadget to trust](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-03-24-test-on-yourself-which-gadget-to-trust.md).
+
+---
+
+Date: 2013-11-23 · Kind: practice · Source: https://karpathy.github.io/2013/11/23/chrome-extension-programming/ · Themes: agent-native-software · Status: current
+
+# Change a website you use with a small extension of your own
+
+In 2013 Karpathy did not wait for Twitter to fix its site. He wrote a small Chrome extension, about 100
+lines, that ran his own code on the page. It removed useless labels and advertisements and loaded new
+posts by itself. It also did something the site would never offer, because it earns nothing with it. He
+had counted that 30 of the 384 accounts he followed wrote half of what he saw. So the extension counted
+the posts of each account and marked the people who write rarely in yellow, and his favourites in green.
+In 2026 he says that you can just tell Claude Code what the extension must do, and that it works. His example shows
+YouTube videos with a picture from the middle of the video, and not the one that the uploader chose, with
+a switch between the two.
+
+## In his words
+
+> "This gives you complete freedom in modifying any webpage to your tastes"
+> — Andrej Karpathy, 2013-11-23
+
+## Apply
+
+- Name one site and one thing: what to hide, what to add, or what to mark. Ask for a browser extension that
+  does only this, with a switch that shows the original page again.
+- First versions that he describes: hide the promoted posts; mark the people who write rarely; show each
+  video by a frame from its middle.
+- Ask for the plain form: one folder with a manifest and a script. Load that folder yourself on the
+  browser's extensions page, in developer mode.
+- Our reading: let it run on that one site only, and let it send nothing anywhere. Read the list of
+  permissions in the manifest before you load it.
+- Our reading: save the page as a file and give it to the agent, so it finds the right parts without your
+  login. When the site changes and the extension stops, ask for a repair in the same way.
+
+## Context
+
+- Blog post of 2013 with the code for each step; reply on X of 2026-11-03 to a person who had published
+  such an extension for honest video pictures.
+- The larger form of the same wish is a site of your own:
+  [HackerTube](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-hackertube-weekend-app.md).
+- Related: [Build tools like a pocket calculator](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-09-08-build-tools-like-a-calculator.md).

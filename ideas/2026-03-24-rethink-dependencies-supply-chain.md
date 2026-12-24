@@ -33,6 +33,9 @@ including those his LLMs run for him.
 
 ## Apply
 
+- When an attack is in the news, ask the agent to search your whole computer for that package: every project and every
+  installed tool, the version, what brought it in, and whether it is pinned. He scanned his own system for axios and
+  found it, not pinned, in a tool he had tried days before.
 - Pin exact versions and commit lock files. Check unpinned transitive dependencies in tools you
   try.
 - Use a minimum release age (a delay before new versions install) where your package manager

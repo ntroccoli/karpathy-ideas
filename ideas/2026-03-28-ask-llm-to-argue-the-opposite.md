@@ -32,6 +32,9 @@ own opinion, if you ask from several directions and stay alert to sycophancy.
 - After the LLM helps you strengthen an argument, send: "Now argue the strongest opposite
   case. Do not hold back."
 - Our reading: ask for both cases in fresh sessions, so the first chat does not bias the second.
+- Our reading: save it as a command, so it is there when you need it. It takes your text or decision, writes
+  the strongest opposite case, and ends with the one point that would change your mind if it were true and how to
+  check it.
 - Decide yourself. Treat the two outputs as inputs, not a verdict.
 
 ## Context

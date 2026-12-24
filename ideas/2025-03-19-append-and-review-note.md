@@ -36,6 +36,8 @@ working memory and move on.
   `read:`.
 - Schedule a short review: scroll down, copy what still matters to the top, merge items that
   repeat the same thought.
+- Our reading: let the agent prepare the review once a week. It reads the note, proposes what to lift to the top and
+  what to merge, and changes nothing before you say yes. It never removes a line without your yes.
 - Use the same note for scratch work: shell commands you forget, experiment commands and
   results, a morning to-do list.
 

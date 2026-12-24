@@ -33,17 +33,20 @@ picks sources and asks questions; the LLM does the bookkeeping that makes people
 
 ## Apply
 
+- Start with one subject that you will follow for weeks. His examples: a research question, a book (pages for
+  the characters, the themes and the plot, chapter by chapter), a trip, a course, a hobby, or your own goals and health.
 - Keep `raw/` (curated sources the agent never edits) and `wiki/` (pages only the agent writes) as
   two folders, and keep the wiki in git. Clip web pages to markdown and save their images there too, so the agent
   can read them from disk.
 - Ask the agent to merge each new source into existing pages, not only to summarise it. One source
   may touch 10 to 15 pages.
 - Add sources one at a time at first and read each update. Later, say "file this doc to the wiki".
-- Run a periodic lint prompt: find contradictions, missing links and open questions.
+- Run a periodic lint prompt: find contradictions, missing links and open questions. Let it also fill gaps from
+  the web and propose new pages.
 - Read what you file, and the agent's opinion on how it fits the wiki and what is new or surprising in it. The wiki
   saves writing, not reading and thinking.
 - Ask for answers as files: a markdown page, slides or a chart. When the index gets too small for the job, have the
-  agent write a simple search tool that both of you can call.
+  agent write a simple search tool that both of you can call. His has a web page for him and a command for the agent.
 
 ## Context
 

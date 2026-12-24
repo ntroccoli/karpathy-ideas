@@ -32,6 +32,10 @@ were probably written by his coding agent, not by him.
 - From the repo's CLAUDE.md (probably agent-written): ask reviewers for a numbered ranking in a
   fixed format with a fallback parser, and treat one failed model call as a missing vote, not a
   failed request.
+- With one model only: he thinks that one model with different prompts should also work well, possibly even better, when
+  the prompts are chosen with care (2025-12-24). Our reading: start one fresh helper per role (for example the person who must
+  pay for it, the one who must live with it, and a sceptic), give each the same question, hide which role wrote
+  which answer, let each rank all of them, and have a last one write the verdict and what they disagreed on.
 - Keep raw answers visible next to the summary, so you can audit the chairman.
 - Our reading: before you trust the ranking, rank a few answers yourself and compare. Agreement
   between models is not proof.
@@ -44,7 +48,7 @@ were probably written by his coding agent, not by him.
 - He already asked several vendors the same question in early 2025 and called them his "LLM council" ([video](2025-02-27-fast-model-first-thinking-model-for-hard.md)).
 - First raised on [2025-02-03](https://x.com/karpathy/status/1886220274821128668): he wished for a council where all models answer, then debate, and the top-ranked model writes the final answer. The repo came in November.
 - On 2025-09-05 he described a quick eval: pool the answers of several models and ask each model to rank all of them. In his small tests the models showed little bias toward their own text. He explains this by the gap between producing good work and recognising it.
-- In a reply he said every model ranks every answer, with names hidden, so the result is not simple flattery. On 2025-12-24 he guessed that one model with several different prompts might work as well, if the prompts are chosen with care.
+- In a reply he said every model ranks every answer, with names hidden, so the result is not simple flattery.
 - In his launch post he gave the limit. On book chapters, the models kept ranking GPT 5.1 first and
   Claude last. He was not fully convinced: he found GPT 5.1 too wordy, Gemini 3 more condensed and Claude
   too terse. So models can agree with each other and still not match your judgement.

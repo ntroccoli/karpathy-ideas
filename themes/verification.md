@@ -4,13 +4,13 @@
 
 Success criteria, tests, verifiability, eval loops, autoresearch.
 
-43 ideas, newest first.
+44 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 40, newest first.
+Ways of working you can apply. 41, newest first.
 
 - 2026-10-02 · [Test a model by asking if coordinates are land or water](../ideas/2026-10-02-land-or-water-eval.md) — Ask a model many times whether a latitude and longitude is land or water and plot the answers, and it draws the world from text alone. *(Anthropic period)*
 - 2026-08-02 · [Models cannot yet check their own work in video and games](../ideas/2026-08-02-models-cannot-audit-video-and-games.md) — Worlds and games expose a gap: models cannot watch video or play a game natively, so they audit their output slowly through screenshots. *(Anthropic period)*
@@ -42,6 +42,7 @@ Ways of working you can apply. 40, newest first.
 - 2025-06-17 · [A demo is the first nine; each next nine costs the same work](../ideas/2025-06-17-demo-to-product-gap-march-of-nines.md) — A system that works 90% of the time is a demo; reaching 99.999% takes years, so be sceptical of demos and agent timelines.
 - 2025-06-04 · [Verification, not generation, is the bottleneck](../ideas/2025-06-04-verification-not-generation-is-the-bottleneck.md) — Creating has a generate step and a discriminate step; LLMs made the first instant, so coding speed now depends on cutting the cost of checking.
 - 2025-04-30 · [Leaderboards get gamed; watch real usage](../ideas/2025-04-30-leaderboards-get-gamed-watch-real-usage.md) — A top rank on a public arena can mean the lab tuned for the arena. Trust your own use first; rankings by real usage may become a good signal.
+- 2025-03-24 · [Test on yourself which gadget to trust](../ideas/2025-03-24-test-on-yourself-which-gadget-to-trust.md) — He wore four sleep trackers for two months, logged every morning, and compared the numbers; two agreed, and one was close to random.
 - 2025-02-27 · [Treat LLM output as a first draft and check the sources](../ideas/2025-02-27-llm-output-is-a-first-draft.md) — Even with search or deep research, answers can be wrong; use citations, primary sources and a read of the generated code.
 - 2025-02-27 · [Have the model transcribe an image before you ask about it](../ideas/2025-02-27-transcribe-the-image-first.md) — Ask for the text or table in a picture first, check it against the picture, then ask your question; the model may misread what it sees.
 - 2025-02-01 · [Evaluate models by making them play each other](../ideas/2025-02-01-evaluate-models-by-making-them-play-games.md) — A game against another model adjusts its own difficulty, so one environment tests far more than a fixed question set does.

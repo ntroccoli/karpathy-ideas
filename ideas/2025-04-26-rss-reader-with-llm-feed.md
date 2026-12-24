@@ -35,6 +35,9 @@ Hacker News.
 - Install a feed reader and subscribe to blogs you trust, starting from a curated list.
 - Write the ranking rules for your feed in plain words and have an LLM score each item.
 - Ask an agent to build a small reader or a daily digest if you want custom behaviour.
+- Our reading of two replies of his from early 2025: give the feed sections by community, as he does with lists of
+  people on X, and groups of muted words that you can switch on and off, which he wished for. Example: mute one group
+  during an election.
 - Treat unread items as disposable: drop them after a few days, as a feed does.
 
 ## Context
@@ -42,6 +45,12 @@ Hacker News.
 - Hacker News reply of 2025-04-26; X posts of 2026-02-01, weeks after his
   [slopacolypse](2026-01-26-slopacolypse-2026.md) prediction. In replies he said social feeds make
   him feel "dumber" and that Substack is slipping toward short video and dark patterns.
+- In [June 2025](https://x.com/karpathy/status/1933582359347278246) he already followed Simon Willison's blog in a
+  feed reader, NetNewsWire. The muted groups:
+  [2025-02-16](https://x.com/karpathy/status/1891225101850345764); his lists of people from other communities:
+  [2025-01-30](https://x.com/karpathy/status/1884787024001167533).
+- A feed that learns from what you save, without rules:
+  [his paper site](2017-03-14-a-feed-that-learns-from-what-you-save.md).
 - Related: [HackerTube](2026-11-01-hackertube-weekend-app.md) shows the same urge to rebuild your
   own feed.
 - In December 2026 he said why X no longer works for him: engagement farming, pile-ons, extreme

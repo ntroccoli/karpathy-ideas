@@ -4,17 +4,18 @@
 
 Output formats, simplified English, HTML, diagrams, reading with LLMs.
 
-20 ideas, newest first.
+22 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 20, newest first.
+Ways of working you can apply. 22, newest first.
 
 - 2026-11-26 · [Let an agent turn public data into a game map you can browse](../ideas/2026-11-26-turn-public-data-into-a-game-map.md) — An agent can join dozens of public datasets on one grid and show them in a game's terms, which makes dry statistics fun to explore. *(Anthropic period)*
 - 2026-10-02 · [Make model output easier to understand, from STE to video](../ideas/2026-10-02-make-model-outputs-easy-to-understand.md) — To follow what LLMs produce, ask for controlled English, then diagrams, then HTML pages, then custom explainer videos, each easier to take in.
 - 2026-09-12 · [Show big codebases as spatial maps, not file lists](../ideas/2026-09-12-codebases-as-spatial-maps.md) — Large software is an invisible structure; code explorers could cluster modules in space and show public interfaces, private parts and live diffs.
+- 2026-04-30 · [Turn a talk or recording into pages you can read](../ideas/2026-04-30-turn-a-recording-into-pages-you-can-read.md) — He gave a model his recent writing first, then the raw transcript of his talk, and got a summary and a clean transcript that he read before he published them.
 - 2026-04-02 · [Convert books and PDFs with an agent, in chunks](../ideas/2026-04-02-convert-documents-with-an-agent.md) — For good results with long documents, use EPUB over PDF, convert with an agent, and summarise chapter by chapter with book context.
 - 2026-04-02 · [Let an LLM compile and maintain your knowledge base](../ideas/2026-04-02-llm-knowledge-bases.md) — Instead of RAG over loose files, let an LLM compile sources into a linked markdown wiki that grows with every source and every question.
 - 2026-03-14 · [Score data with an LLM rubric and ship it as one prompt](../ideas/2026-03-14-score-with-your-own-llm-prompt-and-paste-data.md) — His jobs repo scores 342 occupations for AI exposure with an LLM rubric, lets you swap in your own prompt, and packs all data into one file for chat.
@@ -26,6 +27,7 @@ Ways of working you can apply. 20, newest first.
 - 2025-08-20 · [Flatten a repository into one page for humans and LLMs](../ideas/2025-08-20-render-repo-for-humans-and-llms.md) — rendergit turns a git repo into one static HTML page with a human view and an LLM view of the same code as plain text to paste into a model.
 - 2025-07-10 · [Write new knowledge for AI readers, not as a PDF](../ideas/2025-07-10-write-research-for-llms-not-pdf.md) — As AI can infer what is already online, people's main contribution is original results; publish them as repos, CSVs and markdown that LLMs can read.
 - 2025-06-25 · [Put the answer first and spend effort when you write](../ideas/2025-06-25-answer-first-compute-at-creation-time.md) — Write the specific ask or result first and the context after it, and spend more effort when you write so that readers spend less.
+- 2025-06-06 · [Edit slides by saying the change, and see what changed](../ideas/2025-06-06-slides-you-edit-by-telling-an-agent.md) — He wished for a Cursor for slides, and said in 2025 that nothing shows what an agent changed on a slide.
 - 2025-03-31 · [Text chat is the terminal era; ask for visual output](../ideas/2025-03-31-text-chat-is-the-terminal-era.md) — Chat with a model is like typing at a 1980s console; people take in images, layouts and HTML faster, so ask models to answer visually.
 - 2025-03-12 · [Build docs and tools for agents, which curl instead of click](../ideas/2025-03-12-write-docs-for-llms.md) — The main user of your product or docs is becoming an LLM agent, so ship markdown docs, a CLI or API, and skills, not only pages to click.
 - 2025-02-27 · [Ask the model for a conceptual diagram of what you read](../ideas/2025-02-27-ask-for-a-diagram-of-what-you-read.md) — Ask for a conceptual diagram of a chapter or code; the model writes Mermaid code that renders as a tree you can remember.

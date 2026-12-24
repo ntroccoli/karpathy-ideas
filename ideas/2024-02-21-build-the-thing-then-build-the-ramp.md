@@ -35,3 +35,5 @@ Karpathy says his micrograd project stagnated until he made a from-scratch video
 ## Context
 
 - Posted 2024-02-21. This post was about teaching. Our reading: AI makes the ramp cheap to produce.
+- What he did later with a recording of his own talk:
+  [Turn a talk or recording into pages you can read](2026-04-30-turn-a-recording-into-pages-you-can-read.md).

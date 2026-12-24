@@ -25,6 +25,9 @@ Our reading: all steps below go further than the idea itself.
 - Pick one real end-to-end job as the target, and count each time a person must step in.
 - Save what happened at each of those moments: the input, the agent's action and the correction.
 - Review them in a batch. Sort them by cause, then plan one fix for each large group, not one for each case.
+- For your own coding agent the record exists already: its session logs hold each message in which you corrected or
+  stopped it. Ask the agent for a page of the last month: your words, what it had done, the cause, and how
+  often each cause came back. Fix the largest group with a rule, a hook or a check, and look again after a month.
 - When your own trials show no more failures, sample real usage to find the rare ones.
 
 ## Context

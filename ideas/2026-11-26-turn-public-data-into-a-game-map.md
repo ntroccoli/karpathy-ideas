@@ -36,12 +36,17 @@ territories. He does not know where the project goes next, but finds it fun to b
 
 Our reading: all steps below go further than the idea itself.
 
+- Start smaller than he did: your town, region or country, five sources and one map. A reader says that a version
+  for France took 30 minutes, from open national data.
 - Pick a familiar game or interface as the language for dry data, and ask the agent to map each
   column to one of its terms.
 - Ask for one shared grid or key that every source is joined on, so the views stay linked.
 - Ask the agent to choose special items by a stated, published rule, and to show that rule.
 - After the run, list what the agent left out (Claude chose to skip some states) before you
   publish.
+- Ask also for the part that is useful without the game: choose any column and see it as a table, as a plot
+  and on the map. This works for a spreadsheet of your own too; the
+  map needs rows that are places.
 - Put the source link on the page, as his "?" button does.
 
 ## Context
@@ -49,7 +54,7 @@ Our reading: all steps below go further than the idea itself.
 - He built it in the Claude Code desktop app with Opus 5.5 at medium effort and ultracode
   turned on. In the post he says he has only about half of his weekly Claude quota left. In a
   reply he says it ran on his regular subscription.
-- Other people soon built versions for France and India. Asked whether anyone was
+- Other people soon built versions for [France](https://x.com/karpathy/status/2126028982059761936) and India. Asked whether anyone was
   building a China version, he answered at least 50 people, judging by his quote posts.
 - His broader interest here is a digital twin of a whole country:
   [A whole country as a digital twin](2026-11-27-a-country-as-a-digital-twin.md).

@@ -27,6 +27,13 @@ about one million Opus tokens. He also published the data so others can rebuild.
 
 ## Apply
 
+- Start with a short request, as he did for TristanTube, his second viewer: give the agent a link to a list by somebody you trust, and ask for a viewer in
+  the style of YouTube for those videos, with a dark mode and a TV mode. Our reading: a local page is enough, with
+  no server and no domain.
+- Ask for what the normal site does not offer. His has a frame from the middle of each video in place of the
+  uploader's picture, filters by length, type and date, a shelf of videos over an hour, loved videos with
+  under 100,000 views, and a button that sends a page of videos to YouTube as a playlist, for the TV. Likes, history and
+  recommendations stay in your browser.
 - Split work by cost: scripts and filters first, a cheap model for bulk labeling, a strong model
   for design and deployment.
 - Publish the derived dataset and tell readers to point their own agent at it.
@@ -41,6 +48,8 @@ about one million Opus tokens. He also published the data so others can rebuild.
   [fewer bits](2026-11-01-shorter-prompts-fewer-bits.md).
 - He first posted it on his blog on 2026-10-31 ([HackerTube](https://karpathy.bearblog.dev/hacker-tube/)).
   The site has recommendations without accounts, keyboard shortcuts and a data export.
+- The filters, the long videos and the playlist button came the same evening, from wishes of readers
+  ([his list of changes](https://news.ycombinator.com/item?id=50320460), 2026-10-31).
 - On 2026-11-07 he built a second viewer, TristanTube, from Tristan's published list of top
   YouTube channels (about 47,000 videos, with a TV mode). He says Claude Code one-shotted it in
   three minutes; asked for the prompt, he could only recall it roughly, as a short request.

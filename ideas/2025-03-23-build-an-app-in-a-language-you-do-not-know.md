@@ -42,4 +42,7 @@ slowly.
 ## Context
 
 - Sequel to [Vibe coding is fine for throwaway projects](2025-02-02-vibe-coding-for-throwaway-projects.md); later he found shipping is harder than building: [Vibe coding a real app is easy locally and hard to ship](2025-04-27-vibe-coding-real-app-lessons.md).
+- What the app shows: one large number, the calories eaten minus the calories burned since the last reset, which goes
+  down by itself all day; a button for food, a button for exercise, and the last entries. He added the list of entries
+  later, because he forgot whether he had logged something. See [Have a one-page tracker made for one goal](2026-02-19-a-one-page-tracker-for-one-goal.md).
 - The code was for personal use; this is not a claim about production apps.

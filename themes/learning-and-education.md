@@ -4,11 +4,11 @@
 
 Learning with LLMs, teaching, skill atrophy.
 
-23 ideas, newest first.
+25 ideas, newest first.
 
 ## Practices
 
-Ways of working you can apply. 19, newest first.
+Ways of working you can apply. 21, newest first.
 
 - 2026-10-02 · [Make model output easier to understand, from STE to video](../ideas/2026-10-02-make-model-outputs-easy-to-understand.md) — To follow what LLMs produce, ask for controlled English, then diagrams, then HTML pages, then custom explainer videos, each easier to take in.
 - 2026-03-31 · [You can outsource thinking, but not understanding](../ideas/2026-03-31-understanding-is-the-bottleneck.md) — Agents can do the work, but your own understanding sets the limit on directing them; use LLMs to build understanding, and keep reading.
@@ -21,8 +21,10 @@ Ways of working you can apply. 19, newest first.
 - 2025-10-17 · [Learn on demand through projects, then explain it to others](../ideas/2025-10-17-learn-on-demand-then-explain.md) — Alternate project-driven learning with broad study, and re-explain what you learn; you find the gaps when you cannot explain.
 - 2025-10-17 · [Teach by building ramps to knowledge](../ideas/2025-10-17-ramps-to-knowledge.md) — Find the first-order core, show it in the smallest working code, and order material so each step needs only the one before; show the pain before the fix.
 - 2025-10-17 · [Share your beginner questions to an LLM with the author](../ideas/2025-10-17-share-dumb-llm-questions-with-experts.md) — Put the paper in an LLM's context, ask your naive questions, and share the thread; it shows authors where beginners get lost.
+- 2025-06-17 · [Approve the course first, then let the AI teach it](../ideas/2025-06-17-approve-the-course-before-the-ai-teaches-it.md) — Asking a chat to teach you a subject gets lost; make the course as a file that a person can check, then let the AI take you through it in your language.
 - 2025-03-23 · [Build a small app in a language you do not know, one chat step at a time](../ideas/2025-03-23-build-an-app-in-a-language-you-do-not-know.md) — He shipped a working iPhone app in about an hour with no Swift experience, by following a chat with small steps; past 400 lines the chat started to struggle.
 - 2025-02-27 · [Ask the model for a conceptual diagram of what you read](../ideas/2025-02-27-ask-for-a-diagram-of-what-you-read.md) — Ask for a conceptual diagram of a chapter or code; the model writes Mermaid code that renders as a tree you can remember.
+- 2025-02-27 · [Make small helpers for a language you are learning](../ideas/2025-02-27-small-helpers-for-a-foreign-language.md) — He keeps three saved prompts for Korean: a word list ready for flashcards, a translation piece by piece, and help with a subtitle from a screenshot.
 - 2025-02-07 · [Make a long from-scratch intro to your own field](../ideas/2025-02-07-make-a-from-scratch-intro-in-your-own-field.md) — A multi-hour, from-scratch walkthrough by an expert is a format he wants in every field, and the tools to make one are simple.
 - 2025-01-30 · [LLMs need the practice problems of a textbook](../ideas/2025-01-30-textbooks-exposition-worked-problems-practice.md) — LLMs got plenty of exposition and worked examples; practice problems with checkable answers are the new frontier, and they are RL.
 - 2024-12-11 · [Read books together with an LLM, one chapter at a time](../ideas/2024-12-11-read-books-with-an-llm.md) — Paste one chapter at a time into an LLM, ask for a summary, then read it yourself and ask questions; EPUB parses cleanly, so prefer it to PDF.

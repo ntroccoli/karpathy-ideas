@@ -4,13 +4,13 @@
 
 Software 3.0, LLM OS, CLIs and docs for agents, products.
 
-44 ideas, newest first.
+49 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 35, newest first.
+Ways of working you can apply. 40, newest first.
 
 - 2026-11-01 · [Build a bespoke app in a weekend by only talking to Claude](../ideas/2026-11-01-hackertube-weekend-app.md) — Hand a data task to cheap models in bulk and let a strong model build and deploy the app, so only keys, domain and server stay manual. *(Anthropic period)*
 - 2026-10-02 · [Human work rises into oversight, helped by throwaway software](../ideas/2026-10-02-oversight-and-discardable-software.md) — As agents do more of the legwork, human work moves up to oversight and understanding, and large custom throwaway artifacts help with that.
@@ -27,6 +27,7 @@ Ways of working you can apply. 35, newest first.
 - 2026-03-11 · [The IDE is not dead; the unit of work is now an agent](../ideas/2026-03-11-bigger-ide-agent-command-center.md) — Developers need a bigger IDE built around many supervised agents, not one file; headless loops lose the supervision that makes agent work trustworthy.
 - 2026-02-20 · [Claws are a new layer on top of LLM agents](../ideas/2026-02-20-claws-new-layer-of-the-stack.md) — Claws add orchestration, scheduling and persistence above agents; prefer small auditable ones in containers over a large vibe-coded one.
 - 2026-02-20 · [Configure software with skills, and build the most forkable repo](../ideas/2026-02-20-config-via-skills-forkable-repo.md) — Instead of config files and if-else branches, ship skills that tell an agent how to modify a small core repo for each setup.
+- 2026-02-19 · [Have a one-page tracker made for one goal](../ideas/2026-02-19-a-one-page-tracker-for-one-goal.md) — For an 8-week fitness goal he had a dashboard made in an hour that shows each week, its target and what is still missing; no app store has that one.
 - 2026-02-11 · [Point an agent at a library and rip out only the part you need](../ideas/2026-02-11-rip-out-functionality-with-agents.md) — With DeepWiki MCP and the GitHub CLI, an agent can extract one feature from a big library, so you can drop the dependency.
 - 2025-12-28 · [Arrange your work so that it needs almost no action from you](../ideas/2025-12-28-aggressively-jit-your-work.md) — Aggressively JIT your work: look past the task at hand and cut the waiting and the actions that it still needs from you.
 - 2025-12-28 · [Let an agent find your local devices and build a better control app](../ideas/2025-12-28-let-an-agent-reverse-engineer-your-home-devices.md) — Claude Code found a home-automation system on the network, read its manual, paired with it and listed every device, so he could replace a slow vendor app.
@@ -38,6 +39,7 @@ Ways of working you can apply. 35, newest first.
 - 2025-08-20 · [Flatten a repository into one page for humans and LLMs](../ideas/2025-08-20-render-repo-for-humans-and-llms.md) — rendergit turns a git repo into one static HTML page with a human view and an LLM view of the same code as plain text to paste into a model.
 - 2025-06-17 · [Build partial-autonomy apps with an autonomy slider](../ideas/2025-06-17-partial-autonomy-and-autonomy-slider.md) — Good LLM apps manage context, chain model calls, give a GUI for fast checking and let the user set how much the AI does.
 - 2025-06-17 · [Software 3.0 means programming computers in English](../ideas/2025-06-17-software-3-0-english-as-programs.md) — Code is Software 1.0, trained weights are 2.0, and an LLM's context window is 3.0; learn all three and pick the right one per task.
+- 2025-06-06 · [Edit slides by saying the change, and see what changed](../ideas/2025-06-06-slides-you-edit-by-telling-an-agent.md) — He wished for a Cursor for slides, and said in 2025 that nothing shows what an agent changed on a slide.
 - 2025-06-04 · [Opaque, binary-format tools do not fit human and AI work](../ideas/2025-06-04-opaque-binary-uis-are-ngmi.md) — Tools with rich UIs, no scripting and binary formats are at risk, because an AI must be able to read and script the tools it works with.
 - 2025-04-26 · [Go back to RSS, with a feed you control](../ideas/2025-04-26-rss-reader-with-llm-feed.md) — RSS is open and hackable and escapes engagement slop; a good reader would add social features and an LLM-built feed that you customise.
 - 2025-03-31 · [Text chat is the terminal era; ask for visual output](../ideas/2025-03-31-text-chat-is-the-terminal-era.md) — Chat with a model is like typing at a 1980s console; people take in images, layouts and HTML faster, so ask models to answer visually.
@@ -47,6 +49,9 @@ Ways of working you can apply. 35, newest first.
 - 2024-09-08 · [Build tools like a pocket calculator, with no other master](../ideas/2024-09-08-build-tools-like-a-calculator.md) — A calculator needs no account, network, update or subscription and works for its owner alone; he holds it up as an ideal for software.
 - 2023-05-23 · [Get the best result first, then make it cheaper](../ideas/2023-05-23-get-the-best-result-first-then-cut-the-cost.md) — When you build with LLMs, start with the strongest model and rich prompts until the task works; only then try smaller models, shorter prompts or distillation.
 - 2017-11-11 · [In Software 2.0 the dataset is the source code](../ideas/2017-11-11-the-dataset-is-the-source-code.md) — With a trained model you state the goal through data and let a search write the program; you fix a failure by adding examples of it, not by writing code.
+- 2017-03-14 · [Have a feed that learns from what you save](../ideas/2017-03-14-a-feed-that-learns-from-what-you-save.md) — His paper site ranked each new paper by its likeness to the ones you had saved; a small model on word counts was enough.
+- 2014-08-03 · [See where your computer time really goes, in a log that stays with you](../ideas/2014-08-03-see-where-your-computer-time-goes.md) — He made a small local tracker of windows and typing; long days in the lab held only 5 to 6 hours of coding, which he first took for a bug in his tool.
+- 2013-11-23 · [Change a website you use with a small extension of your own](../ideas/2013-11-23-change-a-website-with-your-own-extension.md) — A small browser extension can hide, add or reorder things on any site; he wrote his by hand in 2013 and says in 2026 that one request to an agent does it.
 
 ## Views
 

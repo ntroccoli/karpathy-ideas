@@ -40,7 +40,11 @@ alone or together.
   with an example, and the reason for it (a program will parse it).
 - Ask also for a score from 0 to 10 for how interesting each item is in hindsight, so a reader knows
   where to start.
-- Point the same method at your own old notes, tickets or forecasts.
+- His result is one page per day: on the left the list with a coloured score, on the right the chosen discussion
+  with a coloured grade for each person.
+- Our reading: point the same method at your own old notes, plans or decisions. For each one: what you expected,
+  what happened, with the source, and a grade for the reasoning, not for the luck. End with the mistakes that
+  come back. This works in a folder of text files, without a pipeline.
 
 ## Context
 

@@ -35,6 +35,10 @@ Index and its published benchmark reviews.
 
 - Our reading: collect 10 to 20 real prompts from your work, with notes on what a good answer looks like.
 - Run them on each new model release and compare with the last run.
+- To choose between two models, hide the names. Ask the agent for one local page: your question on top, two answers
+  side by side marked only A and B, in random order, and a button for the better one. It shows the names and the
+  count at the end. He did this once in public, with five questions, and most voters chose the older
+  model in four of them.
 - Our reading: add a case whenever a model fails you in real work, and test the edges of your task, not only
   its centre.
 - Test with material made after the model was trained, such as a photo you took today. Famous examples are
@@ -46,6 +50,8 @@ Index and its published benchmark reviews.
 
 - X post of 2025-11-18 (in February 2025 he described a personal set of gotcha prompts in a post on
   Grok 3); his 2025 review of 2025-12-19; a Hacker News reply of 2026-11-01.
+- The blind test: posts of [2025-02-27](https://x.com/karpathy/status/1895213020982472863), GPT-4.5 against GPT-4o;
+  the [result](https://x.com/karpathy/status/1895337579589079434) a day later. He himself preferred the newer one in all five.
 - He also suggested using a different LLM every day to stay current, which he calls riding the LLM
   cycle.
 - Related: [Jagged intelligence follows verifiability](2026-03-20-jagged-intelligence-follows-verifiability.md),

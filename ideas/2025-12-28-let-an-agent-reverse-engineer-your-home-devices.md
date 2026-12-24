@@ -23,6 +23,10 @@ Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code
 - Pick one device whose vendor app is poor, and ask an agent to find it on your local network and read the vendor docs.
 - Do the physical approval steps yourself (button, code). Our reading: keep the secrets it fetches out of git.
 - Ask for a first test that is harmless, such as toggling a light, before you build anything on top.
+- Then ask for one local page with every device, its state and its switch, and for names for groups of actions. For
+  his later assistant "sleepy time" means that all lights go out.
+- A camera can tell you what happened: a cheap check for a change in the picture first, then a vision model on
+  your own computer, then a message with the picture and one sentence. His told him that a parcel van had come.
 - Our reading: treat local devices that need no pairing step as a security risk to check.
 - Our reading: make the agent read the device state after each command. In the oven photo that
   inspired him, the API accepted the command and the oven stayed off; the agent noticed and tried
@@ -30,5 +34,7 @@ Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code
 
 ## Context
 
-- Post of 2025-12-28 and replies the same day.
+- Post of 2025-12-28 and replies the same day. The routines and the camera are from the No Priors podcast of
+  2026-03-20: see [Apps should be APIs](2026-03-20-apps-become-apis-agents-are-glue.md). That the vision model runs on
+  a machine of his own is from his [post of 2026-02-25](https://x.com/karpathy/status/2026731645169185220).
 - Related: [Arrange your work so that it needs almost no action from you](2025-12-28-aggressively-jit-your-work.md) and [Some apps should disappear](2026-04-30-some-apps-should-disappear.md).

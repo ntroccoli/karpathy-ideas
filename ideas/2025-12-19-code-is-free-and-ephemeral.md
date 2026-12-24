@@ -44,7 +44,8 @@ one purpose and deleted after one run.
 ## Context
 
 - From his 2025 review, a year after he coined "vibe coding". The fitness dashboard posts are from
-  2026-02-19.
+  2026-02-19. What was on that page, and how to ask for one like it:
+  [Have a one-page tracker made for one goal](2026-02-19-a-one-page-tracker-for-one-goal.md).
 - To a reply that a grandmother will not build an app, he answered that her agent should know about apps,
   she should not. Another reader said that a food machine does not make everyone a chef. He called such
   objections a "scarcity mindset", and expects a mixed, gradual change.

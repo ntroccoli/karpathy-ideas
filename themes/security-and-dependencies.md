@@ -4,11 +4,11 @@
 
 Supply chain, sandboxing, dependency hygiene.
 
-13 ideas, newest first.
+14 ideas, newest first.
 
 ## Practices
 
-Ways of working you can apply. 13, newest first.
+Ways of working you can apply. 14, newest first.
 
 - 2026-07-03 · [Delete features on purpose, because an LLM can add them back](../ideas/2026-07-03-delete-features-code-is-nearly-free.md) — In two days he cut the web UI, the report generator, demo tasks and heavy packages from nanochat; whoever wants a feature can ask an LLM for it.
 - 2026-03-24 · [Rethink dependencies after supply chain attacks](../ideas/2026-03-24-rethink-dependencies-supply-chain.md) — After the litellm and axios attacks, he prefers fewer dependencies, uses LLMs to write simple functions himself, and wants safer package manager defaults.
@@ -19,6 +19,7 @@ Ways of working you can apply. 13, newest first.
 - 2025-08-31 · [A quoted tilde is not expanded, so check an agent's delete commands](../ideas/2025-08-31-quote-paths-and-check-agent-rm-commands.md) — In shell quotes, "~" stays a literal folder name; an unquoted rm -rf ~ meant for that folder deletes your home folder instead.
 - 2025-07-05 · [Write small, modular, copy-paste code like bacteria do](../ideas/2025-07-05-write-code-like-bacteria.md) — Code that is small, modular and self-contained spreads easily; write functions someone can copy without new imports, and keep a big monorepo only where needed.
 - 2025-06-16 · [Agent security is the wild west](../ideas/2025-06-16-agent-security-is-the-wild-west.md) — Prompt injection is like early computer viruses; risk peaks with local agents and with chat connectors, and agents need narrow actions, not free bash.
+- 2025-03-17 · [Go through your own digital safety, from basic to rare](../ideas/2025-03-17-a-safety-check-of-your-digital-life.md) — His list for daily security and privacy runs from a password manager and hardware keys to a monitor of which programs send data out; he says what he skips.
 - 2025-02-12 · [Invisible Unicode characters can smuggle data and prompts into an LLM](../ideas/2025-02-12-invisible-unicode-can-hide-prompts.md) — Variation selectors can hide arbitrary bytes behind one visible emoji; they cost many tokens and can carry a hidden prompt injection.
 - 2024-09-08 · [Build tools like a pocket calculator, with no other master](../ideas/2024-09-08-build-tools-like-a-calculator.md) — A calculator needs no account, network, update or subscription and works for its owner alone; he holds it up as an ideal for software.
 - 2024-01-12 · [Third-party models can hide sleeper agents](../ideas/2024-01-12-sleeper-agent-llms-and-poisoned-models.md) — A poisoned model can hide a trigger phrase that standard safety finetuning does not remove, so treat models as part of your supply chain.

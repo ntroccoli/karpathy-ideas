@@ -31,6 +31,10 @@ written by AI, and that he tunes this "meta-setup" as much as the training code.
 
 ## Apply
 
+- The loop is not only for model training: he says that any measure that is cheap enough to compute will do
+  ([2026-03-09](https://x.com/karpathy/status/2031135152349524125)). Our reading, examples for an ordinary computer: the load time of a page, the run time of a
+  script, the size of a file, the score of a prompt on twenty test cases. Start with three files: the one that the
+  agent may change, the one that measures and that it may not touch, and a page of rules.
 - Pick a task with one objective number that is cheap to compute (loss, latency, test pass
   rate). Write the rule for accepting a change, as his `program.md` does: keep it when the number
   improves; treat memory use as a soft limit; weigh each gain against the code it adds (equal
@@ -40,6 +44,10 @@ written by AI, and that he tunes this "meta-setup" as much as the training code.
 - Keep the agent on a branch. Commit each kept change, so the history is the lab notebook.
 - Draw one chart of the run: a grey dot for each discarded try, a labelled dot for each kept change, a line for the
   best so far. It shows what was kept and when the gains dry up.
+- Ask for a report in the morning, as his agent wrote: from which number to which, the largest gains with their
+  size, what did not work, what an earlier run had found and this one could not repeat, and the table of all tries,
+  made by a script from the log.
+- Our reading: run it in a copy of the project or in a container, with a limit on tries, so that nothing else can break.
 - Use it only where a result can be measured. If you cannot evaluate it, you cannot loop on it (his caveat on the No Priors podcast).
 
 ## Context

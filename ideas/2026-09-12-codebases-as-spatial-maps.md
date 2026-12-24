@@ -24,8 +24,16 @@ their call sites, and collaborators would zoom around and cast diffs.
 
 ## Apply
 
-- Ask an agent to generate an HTML map of your repo: modules as boxes, public APIs on the edges.
-- Colour the map by recent change, test failures or owner to find where to look.
+- Ask an agent for a map of your repo as one local HTML file: files as boxes, grouped in space by module,
+  the public functions on the edge of each module, and lines to the places that call them.
+- Ask for the hover he wished for: point at a variable or a function, and its links to other files light up. Our
+  reading: for a first version, a file is enough.
+- Ask for lenses, one colouring at a time: the age of the code from git, or test coverage (his examples). Our
+  reading: also recent change and size.
+- Our reading: let a script read the imports, the calls and the git history, and write the data for the map.
+  A map that the model draws from memory can look right and still be wrong. Check three links by hand.
+- Our reading: under each box, put one sentence in plain words on what this part does, for a reader who does
+  not read code. Keep the script, so the map can be made again tomorrow.
 - Use such a map when you review a large agent-made change.
 
 ## Context

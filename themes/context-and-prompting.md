@@ -4,13 +4,13 @@
 
 Context engineering, prompting, stating scope, giving intent.
 
-30 ideas, newest first.
+31 ideas, newest first.
 
 *(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 
-Ways of working you can apply. 30, newest first.
+Ways of working you can apply. 31, newest first.
 
 - 2026-11-01 · [With strong models, write shorter prompts](../ideas/2026-11-01-shorter-prompts-fewer-bits.md) — Strong models get the point from fewer words, and too many requirements can hold the model below what it would do on its own. *(Anthropic period)*
 - 2026-07-21 · [Give the LLM more context by rambling into voice mode](../ideas/2026-07-21-ramble-session-with-voice.md) — When you are too lazy to type enough context, ramble by voice for ten minutes; the model restates your tangle more cleanly than you said it.
@@ -34,6 +34,7 @@ Ways of working you can apply. 30, newest first.
 - 2025-02-27 · [Try a fast model first, switch to a thinking model for hard problems](../ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md) — For your own chat questions, know which model you use; start fast, move to a reasoning model for hard code and math, and compare several vendors.
 - 2025-02-27 · [Give examples in prompts, and save the prompts you reuse](../ideas/2025-02-27-few-shot-prompts-and-saved-instructions.md) — A description plus a few concrete examples raises accuracy; save repeated prompts as custom GPTs or custom instructions.
 - 2025-02-27 · [Start a new chat when the topic changes](../ideas/2025-02-27-fresh-chat-per-topic.md) — Old context distracts the model and costs more per token, so reset when the topic changes; the lasting fix is context managed by the agent.
+- 2025-02-27 · [Make small helpers for a language you are learning](../ideas/2025-02-27-small-helpers-for-a-foreign-language.md) — He keeps three saved prompts for Korean: a word list ready for flashcards, a translation piece by piece, and help with a subtitle from a screenshot.
 - 2025-02-27 · [Have the model transcribe an image before you ask about it](../ideas/2025-02-27-transcribe-the-image-first.md) — Ask for the text or table in a picture first, check it against the picture, then ask your question; the model may misread what it sees.
 - 2025-02-14 · [Pack your project into one prompt for a quick, scoped question](../ideas/2025-02-14-package-repo-into-one-prompt.md) — When coding agents over-explore, bundle a small repo into one prompt, start a new chat, ask one question at the end and pick the model yourself.
 - 2025-02-05 · [Let the model work before it answers, and use code for exact work](../ideas/2025-02-05-models-need-tokens-to-think.md) — Each token gets a small, fixed amount of computation, so an answer given first is a guess; ask for the steps first, and for code when it must count or spell.

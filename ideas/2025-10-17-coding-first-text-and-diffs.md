@@ -33,3 +33,5 @@ surrounding tools, not only the model.
 ## Context
 
 - Dwarkesh Patel interview, 2025-10-17. Related: [Build partial-autonomy products](2025-06-17-partial-autonomy-and-autonomy-slider.md).
+- A view of your own slides before and after a change:
+  [Edit slides by saying the change](2025-06-06-slides-you-edit-by-telling-an-agent.md).
