@@ -7,6 +7,9 @@ not his. The ideas are his, in our words; each idea file has his quote and the s
 The person decides. Every proposal is an option, nothing changes without their yes, and nothing of ours
 stays in their project.
 
+Run it in a fresh session. A session that built or runs the project fills gaps from memory and reviews
+its own work: when you are that session, say so before you start and offer the fresh one.
+
 ## 1. Get the ideas
 
 Have the collection's files on disk, in a temporary folder outside the project, the way the request
@@ -28,6 +31,9 @@ Then end your turn and wait for the answer.
   ([vibe coding](ideas/2025-02-02-vibe-coding-for-throwaway-projects.md)).
 - When nobody can answer (an unattended run, or "go on"), go on: take the code as cared for, find the
   rest in the project's history, and say so in the report.
+- When you take the answers from somewhere else than the person's reply (the request, an earlier talk,
+  the history), show at the top of the report, in one line, what you took as the two answers and from
+  where.
 
 ## 3. Read the project
 
@@ -129,7 +135,8 @@ why. Then these parts, in this order:
    proposal.
 5. One line on what is fine as it is.
 6. **Reach.** For each part you went through, by title: the ideas you opened, and of those the ones
-   proposed, already followed here, and read and not fitting. Then one line: the tool and the model that
+   proposed, already followed here, and read and not fitting, each of the last with its reason in a few
+   words. Then one line: the tool and the model that
    ran this check-up, as far as you know them. Then the parts you did not look at, and, when you took a
    first look only, the parts worth going deep in.
 
@@ -138,7 +145,7 @@ Each entry has every line:
 ```text
 N. <short title>
    - He said (<date>): <what the summary part of the idea file says he said, in one or two sentences of your own>. [<idea title>](<the address in the idea file, copied>). <"It fits directly." or "Our reading: he said it about <what>; <what we add to it>.">
-   - Here: <what this project does today, with the place: a file and a line, a command and its output, a count>
+   - Here: <what this project does today, with the place: a file and a line, a command and its output, a count; and "known since <when>, from <whom>" when the project or this session had already been told of it>
    - Change: <the change, and where it lives>. Done when: <the check that proves it>
    - Costs you: <prompts, clicks, waiting, tokens>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
