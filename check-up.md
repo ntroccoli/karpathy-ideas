@@ -1,0 +1,115 @@
+# The check-up
+
+How to hold a project against Karpathy's ideas, once. This is way 1 of the three ways to use the
+collection: [a one-time check-up, browse or ask, or a task at hand](README.md). The procedure is ours,
+not his. The ideas are his, in our words; each idea file has his quote and the source.
+
+The person decides. Every proposal is an option, nothing changes without their yes, and nothing of ours
+stays in their project.
+
+## 1. Get the ideas
+
+Have the whole collection on disk, in a temporary folder outside the project:
+`git clone --depth 1 https://github.com/ntroccoli/karpathy-ideas` (with the plugin it is already there).
+Read `index.md` whole: one line for each idea. Lines marked *(view)* are his opinions; the others are
+ways of working. Now you know what he says. Do not judge the project from what you remember of him.
+
+## 2. Ask, then end your turn
+
+One message, two questions. Leave out what the request already answers.
+
+- What is this project for: throwaway, or something you care about?
+- What has gone wrong, annoyed you or come back lately?
+
+Then end your turn and wait for the answer.
+
+- For throwaway code the check-up can end here
+  ([vibe coding](ideas/2025-02-02-vibe-coding-for-throwaway-projects.md)).
+- When nobody can answer (an unattended run, or "go on"), go on: take the code as cared for, find the
+  rest in the project's history, and say so in the report.
+
+## 3. Read the project
+
+- The instruction files, skills and settings, in the project and at user level. The written decisions,
+  handoffs and lessons.
+- Two or three recent sessions whole, or the last changes where there are no session logs
+  ([a few cases, not dashboards](ideas/2025-07-14-study-a-few-cases-not-dashboards.md)). Start where the
+  person was annoyed or had to say something twice
+  ([an eval signal](ideas/2026-02-06-count-your-frustration-as-an-eval-signal.md)).
+- Three things to look at whatever the answers were: which written rules a tool enforces and which are
+  only prose; who besides its author reads a change; what agents may run and read. "Nothing found here"
+  is a good answer.
+- A record of an earlier check-up (`docs/karpathy-ideas.md`, or the file it named): read it as the
+  project's own decisions. What the person declined stays closed, unless a new idea or a changed count
+  speaks for it: say which. Then read `corrections.md`: a correction that applies to this project comes
+  first in the report.
+
+Note what went wrong, was done twice, waited for a person or cost much, each with its evidence: a count,
+a file, a date. To count from session logs, read "Measuring from session logs" in `checklist.md`. Write
+"not shown" where no number can be had.
+
+## 4. Match, both ways
+
+- **From the project:** for each problem you noted, which idea of his speaks to it? Search `index.md` and
+  `ideas/`.
+- **From the ideas:** which of his ways of working would change something here that nobody complained
+  about?
+
+Keep at most twelve ideas, the ones that would change most here; fewer when fewer fit. **Open each of
+those idea files and read it in full before you write a word about it.** Follow `superseded_by` to his
+newer view. Drop an idea that, once read, does not fit: do not stretch one. A problem that none of his
+ideas speaks to stays in the report as yours.
+
+## 5. Weigh
+
+- "Do" needs a cost that the problem has already caused here (harm, rework, tokens, the person's time)
+  and a reason you would defend if they pushed back. Everything else is "your call".
+- Put the change where it will hold. A check, a hook or a template that the project already has comes
+  before a line of prose; a line in a file that every session loads comes last.
+- Set no size or count limits. Say so when a proposal goes against a written decision or a habit of the
+  person.
+- Run a new check once and time it, without changing the project, before you state its cost.
+
+## 6. Report, short enough to read at once
+
+Open with the one thing that matters most, and why. Then two parts. **Fixes:** it has already cost
+something here. **Worth trying:** he does it, this project does not, and this is what it would look like
+here; never marked "do". Each entry has every line:
+
+```text
+N. <short title>
+   - He said (<date>): <his idea in one or two sentences, in your own words>. [<idea title>](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>). <"It fits directly." or "Our reading: he said it about <what>.">
+   - Here: <what this project does today, with the evidence>
+   - Change: <the change, and where it lives>. Done when: <the check that proves it>
+   - Costs you: <prompts, clicks, waiting, tokens>
+   - Do, or your call: <the cost already seen here, or "no cost seen yet">
+```
+
+Name no idea that you did not open. Quote no more than the quote in its file, and say "Anthropic period"
+where the idea is marked so.
+
+Then "Found, but not from his ideas": one line each, with the evidence. Then one line on what is fine as
+it is. End with what the person can say: "apply the ones marked do", numbers, or "apply none".
+
+## 7. Apply what they chose
+
+Change nothing before that. Then work on a new branch or after a backup, one proposal at a time: make
+the change, run its check, report the result.
+
+- Stop at the first check that fails and leave the later proposals unapplied. When the check itself is
+  wrong, say why and let the person decide: do not bend the project to satisfy it, and do not change the
+  check yourself.
+- Before you change a file outside the project (user-level instructions, skills, settings), show the
+  exact text and wait for a yes.
+- Before you cut or move text that every session loads, list each sentence that leaves, where it goes,
+  and the behaviour that shows it still holds.
+- Do not name Karpathy or this collection in a file, a branch name or a commit message, unless the
+  person wants that.
+
+## 8. Finish, and leave nothing of ours behind
+
+- Report each check's result, and where the branch or the backup is.
+- Delete what you downloaded and any notes you saved.
+- A project that has a record: [update it](checklist.md#the-record) after any answer, "apply none"
+  included. A project without one gets none, unless the person asks. End with: "If you will run this
+  again, I can keep a record in `docs/karpathy-ideas.md`."

@@ -21,13 +21,10 @@ What the user said with the command: $ARGUMENTS
 
 ## A one-time check-up
 
-1. Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow
-   it.
-2. It first looks for the project's record: `docs/karpathy-ideas.md`, or the file the last review
-   named. No record means a first review. A record means a revisit, which reads `corrections.md` and
-   the newer entries of `log.md` first; when a correction applies, it proposes the repair and gives
-   other gaps one line each. Say in one line which path you took and why.
-3. It asks the user three short questions, then reads, measures and proposes. Change no file until
-   the user chooses, the record included.
-4. Steps 7 and 8 apply the choice and leave nothing of ours behind: a record only when the user asks
-   or the project has one.
+1. Read `check-up.md` in full. It is the procedure: follow it step by step.
+2. It has you read `index.md` whole, one line for each of his ideas, before you look at the project.
+3. It asks the user two short questions and then ends the turn. After the answer you read the project,
+   match its problems with his ideas and his ideas with the project, and open every idea file that you
+   will name before you write about it.
+4. Change no file until the user chooses. Its last two steps apply the choice and leave nothing of ours
+   behind: a record only when the user asks or the project has one.

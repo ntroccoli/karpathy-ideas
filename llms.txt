@@ -6,30 +6,27 @@
 
 ## Three ways to use it
 
-1. **A one-time check-up.** How you work with coding agents, in one project and your user-level agent files. The agent asks you three questions, reads recent sessions, measures, and proposes changes with their cost. You choose; nothing changes without your yes, and nothing of ours stays behind.
+1. **A one-time check-up.** How you work with coding agents, held against his ideas, in one project and your user-level agent files. The agent reads his ideas, asks you two questions, reads recent sessions, and proposes changes, each with the idea it comes from and its cost. You choose; nothing changes without your yes, and nothing of ours stays behind.
 2. **Browse or ask.** Read the ideas by theme or newest first, or ask what he said about something.
 3. **A task at hand.** "I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".
 
 The request decides the way. "Review this project", "study this project" or a request to apply the ideas to a project means way 1.
 
-Read the files from disk, not through a web-fetch tool, which may hand you a smaller model's summary instead of the text. Best is one shallow clone into a temporary folder outside the project: `git clone --depth 1 https://github.com/ntroccoli/karpathy-ideas`. It is one command, and you can search it. Without git, download each file you need with `curl` (for example `curl -sLO https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md`). Delete the folder when the work is done. Paths like `themes/` and `ideas/` below, and relative links inside the files, are under https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/.
+Read the files from disk, not through a web-fetch tool, which may hand you a smaller model's summary instead of the text. Best is one shallow clone into a temporary folder outside the project: `git clone --depth 1 https://github.com/ntroccoli/karpathy-ideas`. It is one command, and you can search it. Without git, download each file you need with `curl` (for example `curl -sLO https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/check-up.md`). Delete the folder when the work is done. Paths like `themes/` and `ideas/` below, and relative links inside the files, are under https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/.
 
 ## 1. A one-time check-up: applying the ideas to a project
 
-1. Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow
-   it.
-2. It first looks for the project's record: `docs/karpathy-ideas.md`, or the file the last review
-   named. No record means a first review. A record means a revisit, which reads `corrections.md` and
-   the newer entries of `log.md` first; when a correction applies, it proposes the repair and gives
-   other gaps one line each. Say in one line which path you took and why.
-3. It asks the user three short questions, then reads, measures and proposes. Change no file until
-   the user chooses, the record included.
-4. Steps 7 and 8 apply the choice and leave nothing of ours behind: a record only when the user asks
-   or the project has one.
+1. Read `check-up.md` in full. It is the procedure: follow it step by step.
+2. It has you read `index.md` whole, one line for each of his ideas, before you look at the project.
+3. It asks the user two short questions and then ends the turn. After the answer you read the project,
+   match its problems with his ideas and his ideas with the project, and open every idea file that you
+   will name before you write about it.
+4. Change no file until the user chooses. Its last two steps apply the choice and leave nothing of ours
+   behind: a record only when the user asks or the project has one.
 
-A prompt that somebody saved before 2026-12-24 may list other steps. Measure every question when it asks for that; what to propose is as above. When it asks you to update a record and the project has none, create none before the user has chosen.
+A prompt that somebody saved earlier may name `checklist.md` and its 17 questions. Follow `check-up.md`; measure every question of `checklist.md` as well when the prompt or the user ("ask all 17") asks for that. When it asks you to update a record and the project has none, create none before the user has chosen.
 
-The files: [checklist.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md), [corrections.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md), [log.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md). A review from 2026-11-09 to 2026-11-15 is worth running again: it repairs what old size limits of ours cut ([C1](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).
+The files: [check-up.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/check-up.md), [index.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/index.md), [checklist.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md), [corrections.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md), [log.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md). A review from 2026-11-09 to 2026-11-15 is worth running again: it repairs what old size limits of ours cut ([C1](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).
 
 No warranty: the ideas, the checklist and its steps are provided as they are, and the maintainer is not liable for what applying them changes.
 
