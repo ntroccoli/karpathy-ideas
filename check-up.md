@@ -60,18 +60,41 @@ Two things before you match anything:
   happens, and look for others of the same kind. A problem that is half understood gets an idea hung on
   its first fact, and the real fault stays.
 
-## 4. Match, both ways
+## 4. Go through the project, part by part
 
-- **From the project:** for each problem you noted, which idea of his speaks to it? Search `index.md` and
-  `ideas/`.
-- **From the ideas:** which of his ways of working would change something here that nobody complained
-  about?
+His ideas speak to every part of a project, not only to the way of working. The parts:
 
-Keep at most twelve ideas, the ones that would change most here; fewer when fewer fit. **Open each of
-those idea files and read it in full before you write a word about it.** Follow `superseded_by` to his
-newer view. Drop an idea that, once read, does not fit: do not stretch one. A problem that none of his
-ideas speaks to gets one line in the report and no proposal: this check-up proposes only what his ideas
-bring. Before you write "none", search once more by the cause of the problem, not by its symptom.
+- what it gives its users, and how they see and steer it;
+- its code and its structure;
+- failures and data: what it does when something is wrong, and what it does with its data;
+- dependencies and security: what it pulls in, and what may run and read;
+- tests and proof;
+- docs and knowledge;
+- AI inside the product: its prompts, model calls and evals;
+- the way of working with agents (what you read in step 3).
+
+Skip a part that the project does not have. When the person named parts, go deep in those and say so.
+Otherwise take a first look at each part, and end the report with the parts worth going deep in, for the
+person to pick.
+
+For each part:
+
+1. Go through `index.md` again with only this part in mind, and open every idea that may speak to it:
+   rather one too many than one too few. **Read each of those idea files in full.** Follow
+   `superseded_by` to his newer view.
+2. Then read the part itself with those ideas in hand: the files, not a summary of them. Run what can be
+   run without changing anything.
+3. For each idea you opened, look for the place where it shows here: a file and a line, a command and
+   its output, a count. An idea is proposed when, read in full, it really speaks to that detail.
+4. Keep a list for the report: the ideas opened, proposed, already followed here, and read and not
+   fitting.
+
+And the other way round: for each problem you noted in step 3, which idea of his speaks to it? Search
+`index.md` and `ideas/`.
+
+Do not stretch an idea to a detail it does not speak to. A problem that none of his ideas speaks to gets
+one line in the report and no proposal: this check-up proposes only what his ideas bring. Before you
+write "none", search once more by the cause of the problem, not by its symptom.
 
 ## 5. Weigh
 
@@ -90,8 +113,8 @@ fix the project in general, but to bring his ideas into it. The one exception is
 correction (step 3). Open with the idea of his that would change most here, named by its title, and
 why. Then these parts, in this order:
 
-1. **Fixes.** An idea of his speaks to a fault that you can show here. A cost already paid makes it a
-   "do"; without one it is "your call".
+1. **Fixes.** An idea of his speaks to a fault that you can show here, in any part of the project. A
+   cost already paid makes it a "do"; without one it is "your call". Name the part in each title.
 2. **Worth trying.** What he brings: a way of working that this person would not have thought of, tied
    to something they do every week, and what it would look like here; never marked "do". Leave out a
    general precaution with nothing seen here. An empty part is a good answer.
@@ -100,21 +123,25 @@ why. Then these parts, in this order:
 4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. The costliest
    problem you followed stands here too, if none of his ideas speaks to it.
 5. One line on what is fine as it is.
+6. **Reach.** For each part you went through, by title: the ideas you opened, and of those the ones
+   proposed, already followed here, and read and not fitting. Then one line: the tool and the model that
+   ran this check-up, as far as you know them. And, when you took a first look only, the parts worth
+   going deep in.
 
 Each entry has every line:
 
 ```text
 N. <short title>
    - He said (<date>): <what the summary part of the idea file says he said, in one or two sentences of your own>. [<idea title>](<the address in the idea file, copied>). <"It fits directly." or "Our reading: he said it about <what>; <what we add to it>.">
-   - Here: <what this project does today, with the evidence>
+   - Here: <what this project does today, with the place: a file and a line, a command and its output, a count>
    - Change: <the change, and where it lives>. Done when: <the check that proves it>
    - Costs you: <prompts, clicks, waiting, tokens>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
 ```
 
-- **An idea is named only when the proposal would be different without it.** Do not hang an idea on a
-  fix to get it into the report: a fix that any careful reviewer would propose is not a proposal here,
-  and gets its line in part 4.
+- **An idea is proposed when, read in full, it really speaks to the detail you show.** Do not hang an
+  idea on a fix to get it into the report: a fault that none of his ideas speaks to gets its line in
+  part 4.
 - "He said" holds only what the summary part of the file, the text under its title, says he said. The
   Apply steps of a file are ours: what comes from them goes after "Our reading:".
 - **Copy the address of an idea from its file**, the line under its title; never type it. Name no idea
