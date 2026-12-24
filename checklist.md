@@ -295,7 +295,8 @@ end: read that part first.
      approval is not a person reading the command: measure both.
    - Trade-off / when not: he wants to adopt agents early, but the risk holds him back. His remedy
      is a few specific action types instead of any bash script, for example no shell for an agent
-     that reads web pages. In his test, the hidden prompt worked only with explicit decoding hints.
+     that reads web pages. Our reading: an agent that builds keeps the commands its work needs, such
+     as the one that runs the tests. In his test, the hidden prompt worked only with explicit decoding hints.
      Our reading, as in B2: a deny that names the alternative costs the owner less than an ask on
      routine work. His
      [connect your tools](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-12-28-aggressively-jit-your-work.md)
@@ -409,7 +410,8 @@ one you do and why.
    proposal at a time: make the change, run its check, report the result.
    - Stop at the first check that fails and leave the later proposals unapplied. When the check
      itself is wrong, say why and let the owner decide: do not bend the project to satisfy it, and
-     do not change the check yourself.
+     do not change the check yourself. A check that cannot run here is "not shown": say so, and
+     what has to happen first.
    - Before you change a file outside the project (user-level instructions, skills, settings), show
      the exact text and wait for a yes. A diff counts.
    - Before you cut or move text that every session loads, list each sentence that leaves, where it

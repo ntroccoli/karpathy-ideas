@@ -114,6 +114,8 @@ out['llms.txt'] = [
   '',
   skillSection('review', 'A project review'),
   '',
+  'A prompt that somebody saved before 2026-12-24 may list other steps. Measure every question when it asks for that; what to propose is as above. When it asks you to update a record and the project has none, create none before the user has chosen.',
+  '',
   `The files: [checklist.md](${RAW_BASE}/checklist.md), [corrections.md](${RAW_BASE}/corrections.md), [log.md](${RAW_BASE}/log.md). A review from 2026-11-09 to 2026-11-15 is worth running again: it repairs what old size limits of ours cut ([C1](${RAW_BASE}/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).`,
   '',
   'No warranty: the ideas, the checklist and its steps are provided as they are, and the maintainer is not liable for what applying them changes.',
