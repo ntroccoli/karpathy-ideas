@@ -118,6 +118,8 @@ out['llms.txt'] = [
   '',
   skillSection('ideas', 'Browse or ask'),
   '',
+  `For a question like "what could I build or have?", start from [try.md](${RAW_BASE}/try.md): things he made, uses or wished for, by need, each with its idea file.`,
+  '',
   '## 3. A task at hand',
   '',
   skillSection('ideas', 'A task at hand'),

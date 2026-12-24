@@ -45,6 +45,8 @@ No warranty: the ideas, the checklist and its steps are provided as they are, an
    period" marks ideas about Claude or Anthropic from after he joined the company: say so when you
    use one.
 
+For a question like "what could I build or have?", start from [try.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/try.md): things he made, uses or wished for, by need, each with its idea file.
+
 ## 3. A task at hand
 
 1. Read the plan, brief, prompt or review the user has for the task. Without one, the plan is what
@@ -86,5 +88,5 @@ No warranty: the ideas, the checklist and its steps are provided as they are, an
 
 ## Optional
 
-- [All ideas in one file](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms-full.txt): for tools that cannot browse. About 440 KB (~113k tokens), so prefer the themes when you can follow links
+- [All ideas in one file](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms-full.txt): for tools that cannot browse. About 475 KB (~122k tokens), so prefer the themes when you can follow links
 - [Sweep log](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md): what was collected and when

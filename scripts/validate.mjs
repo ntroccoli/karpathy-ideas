@@ -102,6 +102,20 @@ for (const { file, meta, body, error } of ideas) {
   }
 }
 
+// try.md: every entry leads to a current idea with Apply steps, and no idea stands there twice.
+{
+  const { readFileSync } = await import('node:fs');
+  const seen = new Set();
+  for (const [, name, file] of readFileSync(join(IDEAS_DIR, '..', 'try.md'), 'utf8').matchAll(/^-\s+\*\*\[([^\]]+)\]\(([^)]+)\)/gm)) {
+    const idea = ideas.find(i => `ideas/${i.file}` === file);
+    if (!idea) err('try.md', `"${name}" links to ${file}, which is not an idea file`);
+    else if (idea.meta.status !== 'current' || !/^## Apply\s*$/m.test(idea.body)) err('try.md', `"${name}": ${file} must be current and have Apply steps`);
+    if (seen.has(file)) err('try.md', `links to ${file} twice`);
+    seen.add(file);
+  }
+  if (!seen.size) err('try.md', 'has no entries, such as "- **[name](ideas/file.md)**"');
+}
+
 // The README says that the plugin adds nothing to other sessions: that holds while only the user can call the skills.
 {
   const { readFileSync } = await import('node:fs');
