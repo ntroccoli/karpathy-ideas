@@ -1,11 +1,12 @@
 ---
 name: ideas
-description: Find Andrej Karpathy's ideas that fit a task and write them into its plan, brief or prompt, or look up what he said. Use when the user asks which ideas fit what they are about to do, or what Karpathy says about working with LLMs and agents.
-argument-hint: I am about to <what you will do>
+description: Look up what Karpathy said about something, or find his ideas that fit a task you are about to start.
+argument-hint: what does he say about …? | I am about to …
+disable-model-invocation: true
 allowed-tools: Read(${CLAUDE_PLUGIN_ROOT}/**), Read(/${CLAUDE_PLUGIN_ROOT}/**)
 ---
 
-# Karpathy's ideas for a task
+# Look up Karpathy's ideas
 
 Unofficial notes on Andrej Karpathy's public ideas, one file per idea. He did not write or approve
 them.
@@ -18,8 +19,8 @@ temporary folder outside the project and follow it.
 
 The request: $ARGUMENTS
 
-For something the user is about to do, follow "A task at hand". For a question, follow "Browse or
-ask". For a review of a whole project, tell the user to run `/karpathy-ideas:review`.
+For a question, follow "Browse or ask". For something the user is about to do, follow "A task at
+hand". For a check-up of a whole project, tell the user to run `/karpathy-ideas:review`.
 
 ## A task at hand
 

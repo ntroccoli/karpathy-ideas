@@ -1,8 +1,7 @@
 # Karpathy Ideas
 
-Andrej Karpathy's public ideas on working with LLMs and agents, one file per idea, each with its
-date and source. His advice is spread over hundreds of posts, talks and repositories, and it changes
-as the models do. Your coding agent finds the ideas that fit your work and puts them to use.
+Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up of how you
+work with them. Paste one prompt, answer three questions, pick changes, and you are finished.
 
 **Unofficial.** Karpathy did not write, review or endorse this. The summaries are in our own words
 and link to his; the steps are ours.
@@ -11,64 +10,68 @@ and link to his; the steps are ours.
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE-CONTENT.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
-![Three ways to use the collection. A task at hand: the few ideas that fit go into your plan, brief or prompt, or the answer is "none fits". A project review: three questions, recent sessions read, then proposals you choose from. Browse or ask: by theme, newest first, or a question. Nothing changes without your yes.](.github/three-ways.svg)
+## 1. A one-time check-up
 
-## Three ways to use it
+<a id="2-a-project-review"></a><a id="step-1-review-first-time-or-again"></a><a id="step-3-revisit-later"></a>
 
-In Claude Code, install it once. In any other agent (Codex, Cursor, …) there is nothing to install:
-paste the prompt of the way you want.
+- **What it looks at:** how you work with coding agents, in the project you run it in and in your
+  user-level agent files (instructions, settings, skills). Do tools enforce your rules? Does a person
+  still review the code? What may agents run and read? And what your answers and recent sessions point
+  to, such as long sessions, vague requests or the wrong model for the work.
+- **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
+  record, no plugin, no line that names this project.
+- **What it does not promise:** fewer tokens.
 
-```text
-/plugin marketplace add ntroccoli/karpathy-ideas
-/plugin install karpathy-ideas@karpathy-ideas
-```
-
-### 1. A task at hand
-
-"I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your
-plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".
-
-Claude Code: `/karpathy-ideas:ideas I am about to …`. Any agent:
-
-<!-- prompt: task -->
-
-```text
-I am about to <what you will do; name the plan, brief or prompt file if there is one>. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, read it from disk, and follow "A task at hand": which of Karpathy's ideas fit this task, and what would each change in my plan? Change nothing until I say yes. Delete the downloaded files when we are done.
-```
-
-### 2. A project review
-
-<a id="step-1-review-first-time-or-again"></a><a id="step-3-revisit-later"></a>
-
-The agent asks you three questions, reads recent sessions, measures, and proposes changes with their
-cost. You choose; nothing changes without your yes. It is an agent with your private files that
-follows our text: [see what it reads and how to limit it](docs/review.md#what-the-agent-can-see).
-
-What it costs: on our small sample project, with no session logs, Claude Sonnet took about 3 minutes,
-read about 400,000 tokens (each re-read of its context counted) and wrote about 11,000. More code,
-session logs to read and "ask all 17" make it grow, and applying the proposals comes on top.
-
-Claude Code: `/karpathy-ideas:review`. Any agent, best in a fresh session:
+Open your agent in the project, best in a fresh session, and paste this as it is:
 
 <!-- prompt: review -->
 
 ```text
-Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it to review this project. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete the downloaded files when we are done.
+Do a one-time check-up of how I work with coding agents, in this project and in my user-level agent files. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete the downloaded files when we are done.
 ```
 
-Then say "apply the ones marked do", "apply 1 and 3" or "apply none". The agent keeps a record in
-`docs/karpathy-ideas.md`, so the next review reads only what is new.
-[More about the review](docs/review.md): applying in a new session, running it again, sharing what it
-found.
+You get numbered proposals. Say "apply the ones marked do", "apply 1 and 3" or "apply none". Nothing
+changes before that.
+
+![The check-up: paste one prompt, answer three questions, pick changes, finished. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
+
+- **It reads private files:** [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
+- **Will you run it again?** Ask the agent to keep a record ([details](docs/review.md)).
 
 Reviewed between 2026-11-09 and 2026-11-15? Run it again: it repairs what
 [size limits of ours](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15) cut.
 
-### 3. Browse or ask
+### What you get
 
-Read the ideas [by theme](themes/) or [newest first](index.md), or ask what he said about something.
+From a real check-up on a sample project made for our checks, shortened only by cutting:
 
-Claude Code: `/karpathy-ideas:ideas what does he say about …?`. Any agent:
+> **The required check is only written down, and main broke twice because of it.** `AGENTS.md` says
+> to run `npm run check` before every commit, but the pre-commit hook runs only `npm test`, and so
+> does CI. […]
+>
+> **1. Run the check in the pre-commit hook** (B2, rules enforced by tools; gap)
+>
+> - **Idea:** [Agents ignore style
+>   rules](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md)
+> - **Today:** 2 breaks in the 2 feature commits.
+> - **Change:** add `npm run check || exit 1` to `.githooks/pre-commit`. […]
+> - **Done when:** in a throwaway clone with the hook wired, a commit with a stale schema is
+>   refused […].
+> - **Costs you:** a short wait on each commit. […]
+> - **Recommendation:** **do (S)**. It has already cost about 3 hours and a day of broken main.
+>
+> […]
+>
+> **3. Narrow the delete permission** (B8, what agents may run; partial gap)
+>
+> - **Recommendation:** **later (S)**, because no harm is seen. […]
+>
+> **Your choice:** say "apply the ones marked do" (1 and 2), give numbers, or say "apply none".
+> […]
+
+## 2. Browse or ask
+
+Read the ideas [by theme](themes/) or [newest first](index.md), or ask what he said about something:
 
 <!-- prompt: ask -->
 
@@ -78,32 +81,30 @@ What does Karpathy say about <subject>? Download https://raw.githubusercontent.c
 
 An LLM that cannot browse can take [llms-full.txt](llms-full.txt), every idea in one file.
 
-## What you get
+## 3. A task at hand
 
-From a real run on a sample project (a small CSV tool made for our checks), shortened only by
-cutting. The request: *"I am about to give docs/plan.md to an agent that will make this tool faster
-overnight, alone."* Step 3 of that plan said "Keep the changes that feel faster".
+The agent picks the few ideas that fit what you are about to do and writes them into your plan, brief
+or prompt after your yes, or says "none fits".
 
-> Five ideas fit your plan. The biggest gap is step 3: "feel faster" gives an agent working alone
-> nothing to check. I have changed nothing. […]
->
-> **2. [Repeat a noisy measurement before you believe it](ideas/2026-03-04-repeat-noisy-measurements.md)**
->
-> Add to step 3:
->
-> > Run the unchanged version 5 times first. Time each candidate 5 times and compare medians. A gain
-> > smaller than the baseline's spread does not count. Before finishing, re-time the final version
-> > against the original.
->
-> - **Mine:** the count of 5 and the use of medians (the idea says to report mean and spread).
-> - **Against:** it takes more of the night if each run is slow. […]
->
-> Should I write all five into `docs/plan.md`, or only some?
+<!-- prompt: task -->
 
-And for a task that needs no idea, changing the year in a LICENSE file:
+```text
+I am about to <what you will do; name the plan, brief or prompt file if there is one>. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, read it from disk, and follow "A task at hand": which of Karpathy's ideas fit this task, and what would each change in my plan? Change nothing until I say yes. Delete the downloaded files when we are done.
+```
 
-> **None fits.** Your plan is a one-line change and a commit, and none of Karpathy's ideas would
-> change a step, check or sentence in it. […]
+## A plugin, if you want the ideas at hand often
+
+Optional, for Claude Code. It runs only when you call it: `/karpathy-ideas:review` is the check-up,
+`/karpathy-ideas:ideas` takes a question or a task. It adds nothing to your other sessions
+(measured; the estimate in `claude plugin details` is about 64 tokens).
+
+```text
+/plugin marketplace add ntroccoli/karpathy-ideas
+/plugin install karpathy-ideas@karpathy-ideas
+```
+
+To remove it: `/plugin uninstall karpathy-ideas@karpathy-ideas`, then
+`/plugin marketplace remove karpathy-ideas`.
 
 ## What is inside
 
@@ -114,8 +115,7 @@ And for a task that needs no idea, changing the year in a LICENSE file:
 - **His newest view:** when he changes his mind, the older idea links to the newer one. Ideas marked
   *(Anthropic period)* are about Claude or Anthropic and date from after he
   [joined the company](https://en.wikipedia.org/wiki/Andrej_Karpathy) on 2026-05-19.
-- **[The checklist](checklist.md)** behind the review: 17 questions, each with its ideas, what to
-  measure, and when it does not apply.
+- **[The checklist](checklist.md)** behind the check-up: 17 questions, each with its ideas.
 - **[log.md](log.md)** says what each update added and what it changes for you, and
   **[corrections.md](corrections.md)** what we got wrong and how to repair it.
 

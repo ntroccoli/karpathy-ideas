@@ -1,12 +1,12 @@
 ---
 name: review
-description: Review this project against Karpathy's ideas and propose changes; nothing changes without the user's yes.
+description: One-time check-up of how you work with coding agents, against Karpathy's ideas. Nothing changes without your yes.
 argument-hint: what has gone wrong lately, or nothing
 disable-model-invocation: true
 allowed-tools: Read(${CLAUDE_PLUGIN_ROOT}/**), Read(/${CLAUDE_PLUGIN_ROOT}/**)
 ---
 
-# Review a project with Karpathy's ideas
+# A check-up with Karpathy's ideas
 
 Unofficial. The ideas are Andrej Karpathy's, in our words; the procedure is ours. He did not write
 or approve it.
@@ -19,7 +19,7 @@ temporary folder outside the project and follow it.
 
 What the user said with the command: $ARGUMENTS
 
-## A project review
+## A one-time check-up
 
 1. Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow
    it.
@@ -29,3 +29,5 @@ What the user said with the command: $ARGUMENTS
    other gaps one line each. Say in one line which path you took and why.
 3. It asks the user three short questions, then reads, measures and proposes. Change no file until
    the user chooses, the record included.
+4. Steps 7 and 8 apply the choice and leave nothing of ours behind: a record only when the user asks
+   or the project has one.

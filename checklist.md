@@ -1,7 +1,7 @@
 # Project checklist
 
-Questions to ask about any project, each built on Karpathy's ideas. This is way 2 of the three ways
-to use the collection: [a task at hand, a project review, or browse or ask](README.md). The
+Questions to ask about any project, each built on Karpathy's ideas. This is way 1 of the three ways
+to use the collection: [a one-time check-up, browse or ask, or a task at hand](README.md). The
 checklist guides you through his ideas; it does not set rules of ours. Each item has the same parts:
 
 - **Ask when:** what makes the question worth asking here. The trigger is ours. B2, B5 and B8 are
@@ -42,9 +42,9 @@ end: read that part first.
      per kind, for example a coordinator and its workers: a session started in another folder may
      load other instruction files and another memory store.
    - Trade-off / when not: too little context hurts, and so does too much (context engineering).
-     In the thread about shorter prompts he trusts a relaxed way of prompting only with Opus 5.5 or
-     later (Anthropic period). Our reading: do not cut what a smaller model still needs. More context
-     helps where intent is hard to put in few words: rambling into voice mode.
+     The shorter prompts idea is about strong models (Anthropic period). Our reading: do not cut
+     what a smaller model still needs. More context helps where intent is hard to put in few words:
+     rambling into voice mode.
 2. **Do sessions run long across topics?**
    - Ask when: one session covered unrelated topics, a compaction came in the middle of a task, or
      a long session is woken many times.
@@ -348,12 +348,12 @@ end: read that part first.
 This part is our procedure, not an idea from Karpathy. The project's owner decides: every proposal
 is an option, and nothing is applied without their yes.
 
-**The project** is the repository the agent works in. For a setup without a single repository, it is
-the folder sessions start in plus the user-level files they load. Run the review in a fresh session:
-one that built the project fills gaps from memory. A long-lived session can send the measuring to
-fresh subagents; save each one's findings to a file as they arrive.
+**The check-up** (a "review" below) covers the repository the agent works in, or the folder sessions
+start in, and the user-level files those sessions load. Run it in a fresh session: one that built the
+project fills gaps from memory. A long-lived session can send the measuring to fresh subagents; save
+each one's findings to a file outside the project as they arrive.
 
-**First look for the record:** `docs/karpathy-ideas.md`, or the file the last review named. No
+**First look for a record:** `docs/karpathy-ideas.md`, or the file the last review named. No
 record: a first review, steps 1 to 8. A record: [a revisit](#on-a-revisit). Say in one line which
 one you do and why.
 
@@ -414,33 +414,44 @@ one you do and why.
      what has to happen first.
    - Before you change a file outside the project (user-level instructions, skills, settings), show
      the exact text and wait for a yes. A diff counts.
+   - Do not name Karpathy or this collection in a file, a branch name or a commit message, unless the
+     owner wants that.
    - Before you cut or move text that every session loads, list each sentence that leaves, where it
      goes, and the behaviour that shows it still holds. That behaviour is the check. A size goal
      makes an agent drop lines that drive behaviour.
-8. **Write the record**, also when nothing is applied: `docs/karpathy-ideas.md`, or the file the
-   review named. A proposal the owner did not choose is skipped, unless they said "later"; skipped
-   is closed. A decision against an idea, with its reason, goes under "Owner's choices"; a plain
-   "no" does not. Put each item that waits for its first use where that event will be seen, such as
-   a line in the handoff or brief template, and let the session that sees it update the record. A
-   new review goes above the older ones; a record in another layout keeps it and gains these header
-   lines:
+8. **Finish, and leave nothing of ours behind.**
+   - Report each check's result, or the event that will show whether the change works, and where the
+     branch or the backup is.
+   - With a record: update [it](#the-record) after any answer, "apply none" included, without being
+     asked.
+   - Delete what you downloaded and any findings you saved.
+   - Without a record: write none unless the owner asks. End this last message, also after "apply
+     none", with: "If you will run this again, I can keep a record in `docs/karpathy-ideas.md`."
 
-   ```text
-   # Karpathy ideas: review record
+### The record
 
-   ## Review <N>: <YYYY-MM-DD HH:MM and time zone>, <first review or revisit>
-   - Newest log.md entry covered: <date — title>
-   - Corrections checked: <a first review: "covered by the corrected checklist, newest: <entry>"; a revisit, for each one: not affected / affected, repaired by proposals N-M / repaired by <project>, <date>>
-   - Run by: <agent and model>, <fresh session, or subagents for the measuring>
+A proposal the owner did not choose is skipped, unless they said "later"; skipped is closed. A
+decision against an idea, with its reason, goes under "Owner's choices"; a plain "no" does not. Put
+each item that waits for its first use where that event will be seen, such as a line in the handoff or
+brief template, and let the session that sees it update the record. A new review goes above the older
+ones; a record in another layout keeps it and gains these header lines:
 
-   | # | Question | Proposal | Lives in | Recommendation | Outcome |
-   |---|---|---|---|---|---|
-   | 1 | <question> | <title> | <where> | do, later or skip | <applied <date>, proven by <check> / waiting for first use: <event> / later / skipped <date>, closed / retired <date>: <why> / stopped: <failed check>>; undo when <event> |
+```text
+# Karpathy ideas: review record
 
-   No gap: <questions, one line each>. Not asked: <questions>.
-   Unchanged since <date>: <questions, with the reason> (a revisit only).
-   Owner's choices: <question>: <decision>, <date>, "<owner's words>", <reason>.
-   ```
+## Review <N>: <YYYY-MM-DD HH:MM and time zone>, <first review or revisit>
+- Newest log.md entry covered: <date — title>
+- Corrections checked: <a first review: "covered by the corrected checklist, newest: <entry>"; a revisit, for each one: not affected / affected, repaired by proposals N-M / repaired by <project>, <date>>
+- Run by: <agent and model>, <fresh session, or subagents for the measuring>
+
+| # | Question | Proposal | Lives in | Recommendation | Outcome |
+|---|---|---|---|---|---|
+| 1 | <question> | <title> | <where> | do, later or skip | <applied <date>, proven by <check> / waiting for first use: <event> / later / skipped <date>, closed / retired <date>: <why> / stopped: <failed check>>; undo when <event> |
+
+No gap: <questions, one line each>. Not asked: <questions>.
+Unchanged since <date>: <questions, with the reason> (a revisit only).
+Owner's choices: <question>: <decision>, <date>, "<owner's words>", <reason>.
+```
 
 ### On a revisit
 

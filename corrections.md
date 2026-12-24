@@ -3,7 +3,7 @@
 Errors in what this collection told projects to do, and how to repair a project that followed
 one. This is our procedure, not an idea from Karpathy.
 
-A revisit (the review prompt or command on a project that has a record) reads this file first. It
+A revisit (the check-up on a project that has a record) reads this file first. It
 checks each correction that the project's record file does not list as checked; the record then
 names the corrections it checked, with the date and the outcome. A project that a correction does
 not affect gets no proposal for it.

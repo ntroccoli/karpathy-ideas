@@ -102,6 +102,16 @@ for (const { file, meta, body, error } of ideas) {
   }
 }
 
+// The README says that the plugin adds nothing to other sessions: that holds while only the user can call the skills.
+{
+  const { readFileSync } = await import('node:fs');
+  for (const s of ['ideas', 'review']) {
+    const f = `skills/${s}/SKILL.md`;
+    const head = readFileSync(join(IDEAS_DIR, '..', f), 'utf8').replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? '';
+    if (!/^disable-model-invocation: true$/m.test(head)) err(f, 'needs "disable-model-invocation: true"');
+  }
+}
+
 // Installed plugins update by the version, so it follows the newest release named in a log.md heading.
 {
   const { readFileSync } = await import('node:fs');

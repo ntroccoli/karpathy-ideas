@@ -13,11 +13,11 @@ steps. Not affiliated with or endorsed by Andrej Karpathy.
 
 Three ways, the same in `README.md`, `llms.txt`, `checklist.md` and the skills:
 
-1. **A task at hand:** the user is about to do something. Follow the steps in
+1. **A one-time check-up:** the user wants to know what to change in how they work with coding
+   agents. Read `checklist.md` in full; its last part is the procedure.
+2. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`.
+3. **A task at hand:** the user is about to do something. Follow the steps in
    `skills/ideas/SKILL.md`, "A task at hand".
-2. **A project review:** the user wants a whole project looked at. Read `checklist.md` in full; its
-   last part is the procedure.
-3. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`.
 
 What to know about an idea file:
 
@@ -126,6 +126,8 @@ Field rules:
   steps keep the per-step labels.
   Each step must follow from that idea; a practice of ours that does not follow from it goes in
   a procedure section, not in an idea file.
+- Leave nothing of ours behind: the check-up writes a record only when the user asks for one or the
+  project already has one, and both skills run only when the user calls them.
 - Our own practices (how to run the checklist, record files, report formats) go only in clearly
   labelled procedure sections, such as "How to run this checklist", and in the skills. Never
   present them as his ideas.

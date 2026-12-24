@@ -3,6 +3,24 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — a one-time check-up that leaves nothing behind (release 2026.12.2)
+
+- **What changed for you:** the check-up (called "project review" before) no longer leaves a record
+  in your project, unless you ask for one. There is no need to run it again.
+  - **You have a record** (`docs/karpathy-ideas.md`): nothing changes. The next run finds it, does a
+    revisit and keeps it current. If you will not run it again, you can delete the file.
+  - **You have the plugin:** after the update, `ideas` runs only when you call it, as `review` did. You
+    can also remove it; the README says how, and the prompts do the same work.
+  - The prompts you saved still work. One that asks for a record gets one.
+- **Why:** a person who used this once and was done found that it stayed in their project.
+- **Changed:**
+  - The check-up comes first, then browse or ask, then a task at hand. Its prompt has nothing to fill in.
+  - The agent does not name this project in your files, branches or commit messages, unless you want
+    that, and tells you where the branch or the backup is.
+  - Without a record, a second run starts from zero and may propose again what you declined.
+- **Checklist impact:** A1 names no model version for the shorter prompts idea; the advice is the same.
+  In the procedure, step 8 (finish) and the record.
+
 ## 2026-12-24 — three ways in, 26 new ideas, corrected claims (release 2026.12.1)
 
 - **What changed for you:** you can now ask for the ideas that fit one task, before you start it. In

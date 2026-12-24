@@ -12,10 +12,10 @@ prompts. Reports never change an idea file.
 ## For the agent that drafts a report
 
 The user asked you to share a review ([the prompt](review.md#share-what-you-learned-optional)). A
-task at hand leaves no record, so there is nothing to report from one. Do this:
+task at hand measures nothing, so there is nothing to report from one. Do this:
 
-1. Read the project's record file (usually `docs/karpathy-ideas.md`) and this page. Use only
-   what the record and this review show. Do not invent numbers.
+1. Read this page and the project's record file (usually `docs/karpathy-ideas.md`), when it has
+   one; write none for this. Use only what the record and this review show. Do not invent numbers.
 2. Use level 0 unless the user chose level 1 or 2. Never raise the level yourself.
 3. Fill the JSON below. Generate `report_id` once (a random UUID). Write the issue body (JSON
    block plus the consent line, as in the example) to a local file outside the repository's
