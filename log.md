@@ -15,6 +15,8 @@ Newest first.
 - **Kept from 2026.12.3:** the ten new ideas, the details added to others, and [try.md](try.md) with the
   things you could have.
 - **Changed:** [AGENTS.md](AGENTS.md) opens with the purpose of the project, and every change is judged by it.
+  The README says that the check-up measures against his ideas, that each proposal comes with its idea and
+  the link, and how to have all 17 questions measured ("Ask all 17.").
 - **Checklist impact:** none; the questions are the same.
 
 ## 2026-12-24 — a check-up in two texts, and things you could have (release 2026.12.3)

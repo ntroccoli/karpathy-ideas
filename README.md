@@ -1,7 +1,8 @@
 # Karpathy Ideas
 
-Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up of how you
-work with them. Paste one prompt, answer three questions, pick changes, and you are finished.
+Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that measures
+how you work with them against his ideas. Paste one prompt, answer three questions, pick changes, and
+you are finished.
 
 **Unofficial.** Karpathy did not write, review or endorse this. The summaries are in our own words
 and link to his; the steps are ours.
@@ -30,13 +31,16 @@ Open your agent in the project, best in a fresh session, and paste this as it is
 Do a one-time check-up of how I work with coding agents, in this project and in my user-level agent files. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete the downloaded files when we are done.
 ```
 
-You get numbered proposals. Say "apply the ones marked do", "apply 1 and 3" or "apply none". Nothing
+You get numbered proposals, each with the idea of his that it comes from and the link, what it costs
+you and a recommendation. Say "apply the ones marked do", "apply 1 and 3" or "apply none". Nothing
 changes before that.
 
 ![The check-up: paste one prompt, answer three questions, pick changes, finished. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
 
 - **It reads private files:** [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
 - **Will you run it again?** Ask the agent to keep a record ([details](docs/review.md)).
+- **All 17 questions:** it always measures three and asks the others when something points to them. To
+  have every one measured, add "Ask all 17." after the prompt ([details](docs/review.md#all-17-questions)).
 
 Reviewed between 2026-11-09 and 2026-11-15? Run it again: it repairs what
 [size limits of ours](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15) cut.
