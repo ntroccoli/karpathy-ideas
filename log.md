@@ -16,9 +16,8 @@ Newest first.
     what agents write; the short one is the good one.
 
   If one of the three touches your project, run the review again. Otherwise there is no need.
-- **Why:** we checked every idea file again against his posts, talks and pictures, and we looked at
-  how applied ideas fared. They lasted where they became part of a step that already happens, such as
-  a plan, a brief template or a hook, and seldom as one more line of rules.
+- **Why:** we checked every idea file again against his posts, talks and pictures, and the review
+  asked for too much at once.
 - **Changed, how you use it:**
   - Three ways in, in the same words everywhere: a task at hand, a project review, browse or ask. The
     README is shorter; details of the review are in [docs/review.md](docs/review.md), with what the
