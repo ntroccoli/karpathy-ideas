@@ -73,6 +73,33 @@ What does Karpathy say about <subject>? Download https://raw.githubusercontent.c
 
 An LLM that cannot browse can take [llms-full.txt](llms-full.txt), every idea in one file.
 
+## What you get
+
+From a real run on a sample project (a small CSV tool made for our checks), shortened only by
+cutting. The request: *"I am about to give docs/plan.md to an agent that will make this tool faster
+overnight, alone."* Step 3 of that plan said "Keep the changes that feel faster".
+
+> Five ideas fit your plan. The biggest gap is step 3: "feel faster" gives an agent working alone
+> nothing to check. I have changed nothing. […]
+>
+> **2. [Repeat a noisy measurement before you believe it](ideas/2026-03-04-repeat-noisy-measurements.md)**
+>
+> Add to step 3:
+>
+> > Run the unchanged version 5 times first. Time each candidate 5 times and compare medians. A gain
+> > smaller than the baseline's spread does not count. Before finishing, re-time the final version
+> > against the original.
+>
+> - **Mine:** the count of 5 and the use of medians (the idea says to report mean and spread).
+> - **Against:** it takes more of the night if each run is slow. […]
+>
+> Should I write all five into `docs/plan.md`, or only some?
+
+And for a task that needs no idea, changing the year in a LICENSE file:
+
+> **None fits.** Your plan is a one-line change and a commit, and none of Karpathy's ideas would
+> change a step, check or sentence in it. […]
+
 ## What is inside
 
 - **One file per idea** in [ideas/](ideas/): the date, the link to the source, a summary in our
@@ -92,7 +119,8 @@ An LLM that cannot browse can take [llms-full.txt](llms-full.txt), every idea in
 With [Claude Code](https://claude.com/claude-code), about once a month. An agent collects new public
 posts and writes or revises the ideas; a second agent that did not write them checks the new ones
 against their sources; scripts check quotes and links; the maintainer decides what the project does.
-Corrections are welcome: a wrong date, a broken link, a summary that misreads the source. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+Corrections are welcome: a wrong date, a broken link, a summary that misreads the source. See
+[CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Legal
 
