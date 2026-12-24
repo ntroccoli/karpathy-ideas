@@ -3,6 +3,38 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — a check-up in two texts, and things you could have (release 2026.12.3)
+
+- **What changed for you:** the check-up is now two short texts that you paste into the session you
+  already work in. There is nothing to download, and it asks one question. New is
+  [try.md](try.md): things Karpathy made, uses or wished for that you can have too. There is no need to run
+  the check-up again.
+  - **You saved an older prompt:** it still works. It leads to the long check-up, whose files stay.
+  - **You have a record** (`docs/karpathy-ideas.md`): use the long check-up in
+    [docs/review.md](docs/review.md). `/karpathy-ideas:review` does that by itself.
+  - **You have the plugin:** after the update, `review` gives the two texts, and `ideas` also answers
+    "what could I build or have?".
+- **Why:** people want to be finished soon. The README began with a long explanation, and it said nothing
+  about the small things that Karpathy makes for himself.
+- **Changed:**
+  - The README has the two texts with the idea behind each point, ten things you could have, and "Browse or
+    ask", which now holds the prompt for a task too.
+  - The long check-up with its 17 questions moved to [docs/review.md](docs/review.md). It asks what it
+    asked before.
+  - The example of a report and the drawing are gone from the README: they showed the long check-up.
+  - More detail in the ideas that try.md leads to, such as the wiki, the code map and the book reader.
+- **Checklist impact:** none of the ten new ideas changes a question. All are things to have:
+  - [2013-11-23-change-a-website-with-your-own-extension](ideas/2013-11-23-change-a-website-with-your-own-extension.md)
+  - [2014-08-03-see-where-your-computer-time-goes](ideas/2014-08-03-see-where-your-computer-time-goes.md)
+  - [2017-03-14-a-feed-that-learns-from-what-you-save](ideas/2017-03-14-a-feed-that-learns-from-what-you-save.md)
+  - [2025-02-27-small-helpers-for-a-foreign-language](ideas/2025-02-27-small-helpers-for-a-foreign-language.md)
+  - [2025-03-17-a-safety-check-of-your-digital-life](ideas/2025-03-17-a-safety-check-of-your-digital-life.md)
+  - [2025-03-24-test-on-yourself-which-gadget-to-trust](ideas/2025-03-24-test-on-yourself-which-gadget-to-trust.md)
+  - [2025-06-06-slides-you-edit-by-telling-an-agent](ideas/2025-06-06-slides-you-edit-by-telling-an-agent.md)
+  - [2025-06-17-approve-the-course-before-the-ai-teaches-it](ideas/2025-06-17-approve-the-course-before-the-ai-teaches-it.md)
+  - [2026-02-19-a-one-page-tracker-for-one-goal](ideas/2026-02-19-a-one-page-tracker-for-one-goal.md)
+  - [2026-04-30-turn-a-recording-into-pages-you-can-read](ideas/2026-04-30-turn-a-recording-into-pages-you-can-read.md)
+
 ## 2026-12-24 — a one-time check-up that leaves nothing behind (release 2026.12.2)
 
 - **What changed for you:** the check-up (called "project review" before) no longer leaves a record

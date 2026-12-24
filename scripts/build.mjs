@@ -3,7 +3,7 @@
 //        node scripts/build.mjs --check  exit 1 if any generated file is out of date
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, RAW_BASE, THEMES, WAYS, loadIdeas, notice, skillSection } from './lib.mjs';
+import { ROOT, RAW_BASE, THEMES, WAYS, loadIdeas, notice, fileSection } from './lib.mjs';
 
 const check = process.argv.includes('--check');
 const ideas = loadIdeas().filter(i => !i.error);
@@ -106,7 +106,9 @@ out['llms.txt'] = [
   '',
   '## 1. A one-time check-up: applying the ideas to a project',
   '',
-  skillSection('review', 'A one-time check-up'),
+  fileSection('docs/review.md', 'The steps the agent follows'),
+  '',
+  'There is a shorter check-up, two texts that a person pastes and that download nothing: [README, "A check-up in two texts"](https://github.com/ntroccoli/karpathy-ideas#1-a-check-up-in-two-texts). When the user asked for the check-up in this file, follow this file.',
   '',
   'A prompt that somebody saved before 2026-12-24 may list other steps. Measure every question when it asks for that; what to propose is as above. When it asks you to update a record and the project has none, create none before the user has chosen.',
   '',
@@ -116,13 +118,13 @@ out['llms.txt'] = [
   '',
   '## 2. Browse or ask',
   '',
-  skillSection('ideas', 'Browse or ask'),
+  fileSection('skills/ideas/SKILL.md', 'Browse or ask'),
   '',
   `For a question like "what could I build or have?", start from [try.md](${RAW_BASE}/try.md): things he made, uses or wished for, by need, each with its idea file.`,
   '',
   '## 3. A task at hand',
   '',
-  skillSection('ideas', 'A task at hand'),
+  fileSection('skills/ideas/SKILL.md', 'A task at hand'),
   '',
   '## Themes',
   '',

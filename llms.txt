@@ -27,6 +27,8 @@ Read the files from disk, not through a web-fetch tool, which may hand you a sma
 4. Steps 7 and 8 apply the choice and leave nothing of ours behind: a record only when the user asks
    or the project has one.
 
+There is a shorter check-up, two texts that a person pastes and that download nothing: [README, "A check-up in two texts"](https://github.com/ntroccoli/karpathy-ideas#1-a-check-up-in-two-texts). When the user asked for the check-up in this file, follow this file.
+
 A prompt that somebody saved before 2026-12-24 may list other steps. Measure every question when it asks for that; what to propose is as above. When it asks you to update a record and the project has none, create none before the user has chosen.
 
 The files: [checklist.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md), [corrections.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md), [log.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md). A review from 2026-11-09 to 2026-11-15 is worth running again: it repairs what old size limits of ours cut ([C1](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).

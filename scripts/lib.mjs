@@ -22,21 +22,27 @@ export const THEMES = {
   'ai-progress': 'Views on the field, timelines, society, jobs.',
 };
 
-// The three ways to use the collection, in the same words everywhere: build.mjs writes them into
-// llms.txt, validate.mjs checks README.md, checklist.md and AGENTS.md for the names.
+// The three ways to use the collection, as llms.txt tells them to agents: build.mjs writes them there,
+// validate.mjs checks checklist.md and AGENTS.md for the names. The README leads with a shorter check-up.
 export const WAYS = [
   ['A one-time check-up', 'How you work with coding agents, in one project and your user-level agent files. The agent asks you three questions, reads recent sessions, measures, and proposes changes with their cost. You choose; nothing changes without your yes, and nothing of ours stays behind.'],
   ['Browse or ask', 'Read the ideas by theme or newest first, or ask what he said about something.'],
   ['A task at hand', '"I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".'],
 ];
 
-// A "## <heading>" section of a skill file, without its heading. The skills hold the steps of each
-// way; llms.txt repeats them for agents without the plugin.
-export function skillSection(skill, heading) {
-  const text = readFileSync(join(ROOT, 'skills', skill, 'SKILL.md'), 'utf8').replace(/\r\n/g, '\n');
-  const parts = text.split(/^## /m).filter(p => p.startsWith(heading + '\n'));
-  if (parts.length !== 1) throw new Error(`skills/${skill}/SKILL.md needs one "## ${heading}" section`);
+// The part of a file under one "## " or "### " heading, up to the next heading, without the heading. llms.txt
+// repeats such parts: the steps of the long check-up from docs/review.md, the other two ways from skills/ideas.
+export function fileSection(file, heading) {
+  const text = readFileSync(join(ROOT, file), 'utf8').replace(/\r\n/g, '\n');
+  const parts = text.split(/^###? /m).filter(p => p.startsWith(heading + '\n'));
+  if (parts.length !== 1) throw new Error(`${file} needs one section "${heading}"`);
   return parts[0].slice(heading.length).trim();
+}
+
+// The text block under a "<!-- prompt: name -->" line.
+export function promptBlock(file, name) {
+  const text = readFileSync(join(ROOT, file), 'utf8').replace(/\r\n/g, '\n');
+  return text.match(new RegExp(`<!-- prompt: ${name} -->\\n+\`\`\`text\\n([\\s\\S]*?)\\n\`\`\``))?.[1].trim() ?? null;
 }
 
 // The line under the title of every idea file: people reach these files without the README.

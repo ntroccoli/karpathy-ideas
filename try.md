@@ -119,4 +119,4 @@ Anthropic in May 2026. Unofficial: he did not write or check this page.
   Your agent goes through his list with you, one point at a time, and writes down what is left to do. *He
   uses most of the list, March 2025.*
 
-Something else in mind? Ask what he said about it: [README, "Browse or ask"](README.md#2-browse-or-ask).
+Something else in mind? Ask what he said about it: [README, "Browse or ask"](README.md#3-browse-or-ask).

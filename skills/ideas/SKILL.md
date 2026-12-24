@@ -11,7 +11,7 @@ allowed-tools: Read(${CLAUDE_PLUGIN_ROOT}/**), Read(/${CLAUDE_PLUGIN_ROOT}/**)
 Unofficial notes on Andrej Karpathy's public ideas, one file per idea. He did not write or approve
 them.
 
-The collection is in `${CLAUDE_PLUGIN_ROOT}`: `themes/`, `ideas/`, `index.md`. Read it from there with
+The collection is in `${CLAUDE_PLUGIN_ROOT}`: `themes/`, `ideas/`, `index.md`, `try.md`. Read it from there with
 the Read tool; do not fetch it from the web. When you may not read it, say so and stop: do not answer
 from memory. If that path is not filled in or does not exist (this skill was copied alone), download
 `https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt` with `curl` into a
@@ -19,8 +19,9 @@ temporary folder outside the project and follow it.
 
 The request: $ARGUMENTS
 
-For a question, follow "Browse or ask". For something the user is about to do, follow "A task at
-hand". For a check-up of a whole project, tell the user to run `/karpathy-ideas:review`.
+For a question, follow "Browse or ask". For "what could I build or have?", start from `try.md`: things he
+made, uses or wished for, by need, each with its idea file. For something the user is about to do, follow
+"A task at hand". For a check-up of a whole project, tell the user to run `/karpathy-ideas:review`.
 
 ## A task at hand
 
