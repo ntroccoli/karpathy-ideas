@@ -21,7 +21,8 @@ Newest first.
     ask", which now holds the prompt for a task too.
   - The long check-up with its 17 questions moved to [docs/review.md](docs/review.md). It asks what it
     asked before.
-  - The example of a report and the drawing are gone from the README: they showed the long check-up.
+  - The example of a report in the README is from the new texts. The drawing is gone: it showed the long
+    check-up.
   - More detail in the ideas that try.md leads to, such as the wiki, the code map and the book reader.
 - **Checklist impact:** none of the ten new ideas changes a question. All are things to have:
   - [2013-11-23-change-a-website-with-your-own-extension](ideas/2013-11-23-change-a-website-with-your-own-extension.md)

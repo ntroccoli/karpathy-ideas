@@ -106,7 +106,9 @@ for (const { file, meta, body, error } of ideas) {
 for (const n of [1, 2]) {
   const words = (s) => s?.replace(/\s+/g, ' ').trim();
   const readme = words(promptBlock('README.md', `step-${n}`));
-  const skill = words(fileSection('skills/review/SKILL.md', `Step ${n}`).match(/```text\n([\s\S]*?)\n```/)?.[1]);
+  let section = '';
+  try { section = fileSection('skills/review/SKILL.md', `Step ${n}`); } catch (e) { err('skills/review/SKILL.md', e.message); continue; }
+  const skill = words(section.match(/```text\n([\s\S]*?)\n```/)?.[1]);
   if (!readme) err('README.md', `has no "<!-- prompt: step-${n} -->" text`);
   else if (readme !== skill) err('skills/review/SKILL.md', `step ${n} differs from the text in README.md`);
 }

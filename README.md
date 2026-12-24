@@ -72,8 +72,8 @@ instructions, list each sentence that leaves and where it goes. At the end tell 
 what each check showed, and where the backup is.
 ```
 
-You want one that is marked "your call" too, or not all of the others? Say so in your own words. When it
-is done, only your changes stay.
+You want one that is marked "your call" too, or not all of the others? Say so in your own words. If the
+agent worked on a branch, tell it to merge when you are content. Only your changes stay.
 
 - **It reads private files,** your past sessions among them:
   [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
@@ -81,6 +81,27 @@ is done, only your changes stay.
   (`docs/karpathy-ideas.md`), or after a review between 2026-11-09 and 2026-11-15, whose
   [size limits of ours](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15) need a repair,
   use [the long check-up](docs/review.md).
+
+### What you get
+
+From a run on a sample project made for our checks, shortened only by cutting:
+
+> **1. Make the pre-commit hook run the check: do**
+>
+> - **What happened:** it happened twice, in both sessions that have logs. […] Main was broken for a day,
+>   and the next session spent about an hour finding it. […]
+> - **Why it got through:** each time the hook ran only `npm test`, it passed, and the agent reported
+>   done. On 11-10 the agent had read the rule first, so writing it more firmly is unlikely to help. […]
+> - **Change:** Add `npm run check || exit 1` to `.githooks/pre-commit`. […]
+> - **Your cost:** two small edits. Each commit also runs two short scripts […].
+> - **How to check:** add `var unused = 1;` to `src/index.js` and try to commit. It should be refused. […]
+>
+> **2. Run the check in CI too: your call** […]
+
+After step 2:
+
+> Item 1 is applied on the branch `hook-runs-check`, and its check passed: a commit with an unused variable
+> was refused. […] To undo everything, switch to `main` and delete the branch.
 
 ## 2. Things you could have
 

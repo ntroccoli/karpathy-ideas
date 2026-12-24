@@ -38,6 +38,9 @@ Open your agent in the project, best in a fresh session, and paste this as it is
 Do a one-time check-up of how I work with coding agents, in this project and in my user-level agent files. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete the downloaded files when we are done.
 ```
 
+With the plugin: `/karpathy-ideas:review the long check-up`. In a project with a record, the command alone
+is enough.
+
 It asks three questions, then reads, measures and gives you numbered proposals. The full procedure is in
 the [checklist](../checklist.md#how-to-run-this-checklist).
 

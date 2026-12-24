@@ -13,7 +13,8 @@ Unofficial. The two texts are ours, built on Andrej Karpathy's ideas. He did not
 What the user typed after the command: $ARGUMENTS
 
 First look for a record of an earlier check-up in the project: `docs/karpathy-ideas.md`, or the file that
-check-up named. If there is one, go to "A project with a record". If not, follow step 1.
+check-up named. If there is one, or the user asks for the long check-up (the checklist, all 17 questions, a
+repair of an earlier review), go to "The long check-up". If not, follow step 1.
 
 ## Step 1
 
@@ -47,13 +48,13 @@ instructions, list each sentence that leaves and where it goes. At the end tell 
 what each check showed, and where the backup is.
 ```
 
-## A project with a record
+## The long check-up
 
-Follow the long check-up, which keeps the record current. Its files are in `${CLAUDE_PLUGIN_ROOT}`. Read
+It keeps the record of a project current. Its files are in `${CLAUDE_PLUGIN_ROOT}`. Read
 them from there with the Read tool; do not fetch them from the web, and do not delete them. When you may
 not read them, say so and stop. If that path is not filled in or does not exist (this skill was copied
 alone), download `https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt` with `curl`
 into a temporary folder outside the project and follow its "A one-time check-up".
 
-Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow it, from
-"On a revisit". What the user typed answers its question about what went wrong.
+Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow it. What
+the user typed about what went wrong, if anything, answers that question; otherwise ask it.
