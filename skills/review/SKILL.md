@@ -1,6 +1,6 @@
 ---
 name: review
-description: A check-up of how you work with coding agents: one question, then a short list of changes. Nothing changes without your yes.
+description: A check-up of how you work with coding agents, with one question and then a short list of changes. Nothing changes without your yes.
 argument-hint: what has gone wrong lately, or nothing
 disable-model-invocation: true
 allowed-tools: Read(${CLAUDE_PLUGIN_ROOT}/**), Read(/${CLAUDE_PLUGIN_ROOT}/**)

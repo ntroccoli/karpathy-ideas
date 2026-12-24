@@ -140,6 +140,10 @@ for (const n of [1, 2]) {
     const f = `skills/${s}/SKILL.md`;
     const head = readFileSync(join(IDEAS_DIR, '..', f), 'utf8').replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? '';
     if (!/^disable-model-invocation: true$/m.test(head)) err(f, 'needs "disable-model-invocation: true"');
+    // A strict YAML parser refuses ": " in an unquoted value, and the line above is lost with it.
+    for (const [, key, value] of head.matchAll(/^([\w-]+):[ \t]+(.*)$/gm)) {
+      if (!/^["']/.test(value) && /:(\s|$)/.test(value)) err(f, `${key}: an unquoted value must not hold ": "`);
+    }
   }
 }
 
