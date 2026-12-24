@@ -23,8 +23,8 @@ What the user said with the command: $ARGUMENTS
 
 1. Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow
    it.
-2. It first looks for the project's record, `docs/karpathy-ideas.md`. No record means a first review.
-   A record means a revisit, which reads `corrections.md` and the newer entries of `log.md` first. Say
-   in one line which path you took and why.
+2. It first looks for the project's record: `docs/karpathy-ideas.md`, or the file the last review
+   named. No record means a first review. A record means a revisit, which reads `corrections.md` and
+   the newer entries of `log.md` first. Say in one line which path you took and why.
 3. It asks the user three short questions, then reads, measures and proposes. Change nothing until
    the user chooses.
