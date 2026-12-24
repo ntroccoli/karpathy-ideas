@@ -127,17 +127,19 @@ why. Then these parts, in this order:
 2. **Worth trying.** What he brings: a way of working that this person would not have thought of, tied
    to something they do every week, and what it would look like here; never marked "do". Leave out a
    general precaution with nothing seen here. An empty part is a good answer.
-3. **What you said.** Each complaint from step 3 in the person's words, with its answer: the number of a
-   proposal, "fixed, seen by <what>", "none of his ideas speaks to this", or "nothing I would defend".
+3. **What you said.** The complaints from step 3 that are still open or not proven, each in the person's
+   words with its answer: the number of a proposal, "none of his ideas speaks to this", or "nothing I
+   would defend". The ones that the project already mended go together in one line: "fixed, seen by
+   <what>".
 4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. The costliest
-   problem you followed stands here too, if none of his ideas speaks to it. Before a line goes here,
-   hold it once more against the ideas you have open: a fault that one of them speaks to belongs in a
-   proposal.
+   problem you followed stands here too, if none of his ideas speaks to it. Each line names the idea
+   that came nearest and, in a few words, why it does not speak to this fault. When you cannot say why,
+   it is a proposal.
 5. One line on what is fine as it is.
-6. **Reach.** For each part you went through, by title: the ideas you opened, and of those the ones
-   proposed, already followed here, and read and not fitting, each of the last with its reason in a few
-   words. Then one line: the tool and the model that
-   ran this check-up, as far as you know them. Then the parts you did not look at, and, when you took a
+6. **Reach.** One row for each of the eight parts of step 4, by its name: the ideas you opened for it,
+   and of those the ones proposed, already followed here, and read and not fitting, each of the last
+   with its reason in a few words. A part you did not look at keeps its row, with the reason. Then one
+   line: the tool and the model that ran this check-up, as far as you know them. And, when you took a
    first look only, the parts worth going deep in.
 
 Each entry has every line:
@@ -165,8 +167,8 @@ End with what the person can say: "apply the ones marked do", numbers, or "apply
 Two last acts before you send the report:
 
 - Ask each address in it once, for example `curl -s -o /dev/null -w "%{http_code}" <address>`. One that
-  does not answer 200 is wrong: copy it again from the file. Without web access, compare each address
-  with the line in its file.
+  does not answer 200 is wrong: copy it again from the file. Without web access, or when the request
+  rules the web out, ask none: compare each address with the line in its file.
 - Delete what you downloaded and any notes you saved. You have read what the next steps need, and the
   person may never answer.
 
