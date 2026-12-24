@@ -82,8 +82,11 @@ For each part:
 1. Go through `index.md` again with only this part in mind, and open every idea that may speak to it:
    rather one too many than one too few. **Read each of those idea files in full.** Follow
    `superseded_by` to his newer view.
-2. Then read the part itself with those ideas in hand: the files, not a summary of them. Run what can be
-   run without changing anything.
+2. Then read the part itself with those ideas in hand: the files, not a summary of them. Run only what
+   the person will not see, hear or lose by: no window, no sound, nothing that takes the keyboard or the
+   focus, and no write outside a scratch folder of your own. Do not copy or change the person's own data
+   (saves, records, databases); to try a failure, make a small file of your own. A check that needs more
+   than this is not run: name it in the report, with what it would show.
 3. For each idea you opened, look for the place where it shows here: a file and a line, a command and
    its output, a count. An idea is proposed when, read in full, it really speaks to that detail.
 4. Keep a list for the report: the ideas opened, proposed, already followed here, and read and not
@@ -121,12 +124,14 @@ why. Then these parts, in this order:
 3. **What you said.** Each complaint from step 3 in the person's words, with its answer: the number of a
    proposal, "fixed, seen by <what>", "none of his ideas speaks to this", or "nothing I would defend".
 4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. The costliest
-   problem you followed stands here too, if none of his ideas speaks to it.
+   problem you followed stands here too, if none of his ideas speaks to it. Before a line goes here,
+   hold it once more against the ideas you have open: a fault that one of them speaks to belongs in a
+   proposal.
 5. One line on what is fine as it is.
 6. **Reach.** For each part you went through, by title: the ideas you opened, and of those the ones
    proposed, already followed here, and read and not fitting. Then one line: the tool and the model that
-   ran this check-up, as far as you know them. And, when you took a first look only, the parts worth
-   going deep in.
+   ran this check-up, as far as you know them. Then the parts you did not look at, and, when you took a
+   first look only, the parts worth going deep in.
 
 Each entry has every line:
 
