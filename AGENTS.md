@@ -2,6 +2,12 @@
 
 Instructions for AI agents that read or maintain this repository. Humans: see `README.md`.
 
+## The first rule
+
+The purpose of this project is to bring Karpathy's ideas into people's projects. Every change and every
+test is judged by that first: does his idea reach the person's project? A shorter text, fewer tokens or more
+problems found come after it.
+
 ## What this repository is
 
 An unofficial, curated collection of Andrej Karpathy's public ideas about working with LLMs and
@@ -11,14 +17,11 @@ steps. Not affiliated with or endorsed by Andrej Karpathy.
 
 ## Using the collection (for agents)
 
-Three ways:
+Three ways, the same in `README.md`, `llms.txt`, `checklist.md` and the skills:
 
 1. **A one-time check-up:** the user wants to know what to change in how they work with coding
-   agents. Follow the two texts in `README.md`, "A check-up in two texts". When the project has a record of
-   an earlier check-up, or the user asked for the checklist or for `llms.txt`, do the long one: read
-   `checklist.md` in full; its last part is the procedure.
-2. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`. For "what could I build or
-   have?", start from `try.md`.
+   agents. Read `checklist.md` in full; its last part is the procedure.
+2. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`.
 3. **A task at hand:** the user is about to do something. Follow the steps in
    `skills/ideas/SKILL.md`, "A task at hand".
 
@@ -153,12 +156,9 @@ Field rules:
 4. Add an entry to `log.md` for each sweep: date, period covered, ideas added and changed. Start
    it with one "**What changed for you:**" line in plain words, for a reader who only applies the
    ideas: what is new, and whether to run the review again.
-5. `build.mjs` copies steps into `llms.txt`: those of the long check-up from `docs/review.md`, those of
-   the other two ways from `skills/ideas/SKILL.md`. Change them there. The prompts are in `README.md` and
-   `docs/review.md`, each under a `<!-- prompt: ... -->` line that the maintainer's checks read. The two
-   texts of the check-up stand in `README.md` and in `skills/review/SKILL.md`; `validate.mjs` compares them.
-   Prompts that people saved must keep working: they lead to `llms.txt`, `checklist.md` and
-   `corrections.md`.
+5. The steps of the three ways live in `skills/`; `build.mjs` copies them into `llms.txt`. Change them
+   there. The prompts are in `README.md` and `docs/review.md`, each under a `<!-- prompt: ... -->`
+   line that the maintainer's checks read.
 6. The `version` in `.claude-plugin/plugin.json` follows the release tag, in three parts (`2026.12.1`,
    `2027.1.0`): installed copies update only when it changes. Name the release in the heading of its
    `log.md` entry, "(release 2026.12.1)"; `validate.mjs` compares the two.

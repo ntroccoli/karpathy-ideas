@@ -3,6 +3,20 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — the check-up with Karpathy's ideas is back (release 2026.12.4)
+
+- **What changed for you:** the check-up of 2026.12.2 is the check-up again. The two short texts of 2026.12.3
+  are gone from the README: an agent that followed them never read one of Karpathy's ideas, and to bring his
+  ideas into your project is what this collection is for.
+  - **You ran the two texts:** the changes you chose can stay. For his ideas on how you work, run the
+    check-up in the [README](README.md).
+  - **You saved an older prompt, or you have a record:** nothing changes.
+  - **You have the plugin:** after the update, `review` does the check-up of 2026.12.2 again.
+- **Kept from 2026.12.3:** the ten new ideas, the details added to others, and [try.md](try.md) with the
+  things you could have.
+- **Changed:** [AGENTS.md](AGENTS.md) opens with the purpose of the project, and every change is judged by it.
+- **Checklist impact:** none; the questions are the same.
+
 ## 2026-12-24 — a check-up in two texts, and things you could have (release 2026.12.3)
 
 - **What changed for you:** the check-up is now two short texts that you paste into the session you

@@ -1,7 +1,7 @@
 # Project checklist
 
 Questions to ask about any project, each built on Karpathy's ideas. This is way 1 of the three ways
-to use the collection: [a one-time check-up, browse or ask, or a task at hand](llms.txt). The
+to use the collection: [a one-time check-up, browse or ask, or a task at hand](README.md). The
 checklist guides you through his ideas; it does not set rules of ours. Each item has the same parts:
 
 - **Ask when:** what makes the question worth asking here. The trigger is ours. B2, B5 and B8 are

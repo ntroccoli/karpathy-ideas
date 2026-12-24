@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="t d">
+  <title id="t">A one-time check-up with Karpathy Ideas, and two more ways to use them</title>
+  <desc id="d">The check-up in four steps: paste one prompt; answer three questions while the agent reads recent sessions and measures; pick from the proposals; finished, with the changes you chose and nothing of ours left behind. Two more ways: browse or ask, answered with date and source; a task at hand, where the ideas that fit go into your plan. Nothing changes without your yes.</desc>
+  <!-- Our own drawing (MIT). It has its own background, so it reads the same on a light and a dark page. -->
+  <style>
+    text { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .way { font-size: 20px; font-weight: 600; }
+    .step { font-size: 19px; font-weight: 600; }
+    .say { font-size: 15px; fill: #9da7b3; }
+    .foot { font-size: 15px; fill: #9da7b3; }
+    .card { fill: #161b22; stroke: #3d444d; }
+    .gate { fill: none; stroke: #3fb950; stroke-width: 2; }
+    .line { stroke: #7d8590; stroke-width: 2; fill: none; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#7d8590"/></marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="328" rx="14" fill="#0d1117" stroke="#3d444d"/>
+
+  <rect x="24" y="22" width="5" height="24" rx="2" fill="#3fb950"/>
+  <text class="way" x="42" y="41">A one-time check-up</text>
+
+  <rect class="card" x="24" y="62" width="201" height="112" rx="10"/>
+  <text class="step" x="42" y="95">Paste one prompt</text>
+  <text class="say" x="42" y="123">The same text for</text>
+  <text class="say" x="42" y="144">every project.</text>
+  <path class="line" d="M230 118H256" marker-end="url(#a)"/>
+
+  <rect class="card" x="261" y="62" width="201" height="112" rx="10"/>
+  <text class="step" x="279" y="95">Answer questions</text>
+  <text class="say" x="279" y="123">Three. The agent then</text>
+  <text class="say" x="279" y="144">reads and measures.</text>
+  <path class="line" d="M467 118H493" marker-end="url(#a)"/>
+
+  <rect class="gate" x="498" y="62" width="201" height="112" rx="10"/>
+  <text class="step" x="516" y="95">Pick changes</text>
+  <text class="say" x="516" y="123">Each with its cost.</text>
+  <text class="say" x="516" y="144">"None" is fine too.</text>
+  <path class="line" d="M704 118H730" marker-end="url(#a)"/>
+
+  <rect class="card" x="735" y="62" width="201" height="112" rx="10"/>
+  <text class="step" x="753" y="95">Finished</text>
+  <text class="say" x="753" y="123">Your changes stay,</text>
+  <text class="say" x="753" y="144">nothing of ours does.</text>
+
+  <rect class="card" x="24" y="196" width="438" height="76" rx="10"/>
+  <rect x="24" y="208" width="5" height="52" rx="2" fill="#58a6ff"/>
+  <text class="way" x="46" y="228">Browse or ask</text>
+  <text class="say" x="46" y="253">"What did he say about X?" With date and source.</text>
+
+  <rect class="gate" x="498" y="196" width="438" height="76" rx="10"/>
+  <rect x="498" y="208" width="5" height="52" rx="2" fill="#d29922"/>
+  <text class="way" x="520" y="228">A task at hand</text>
+  <text class="say" x="520" y="253">"I am about to do X." New lines in your plan, or none.</text>
+
+  <rect class="gate" x="26" y="293" width="22" height="16" rx="4"/>
+  <text class="foot" x="58" y="307">Changes only after your yes.</text>
+  <text class="foot" x="934" y="307" text-anchor="end">Unofficial. The ideas are Andrej Karpathy's; the steps are ours.</text>
+</svg>

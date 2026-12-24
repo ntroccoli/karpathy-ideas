@@ -3,7 +3,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { IDEAS_DIR, RAW_BASE, THEMES, WAYS, SOURCES, STATUSES, KINDS, REQUIRED, fileSection, loadIdeas, notice, promptBlock } from './lib.mjs';
+import { IDEAS_DIR, RAW_BASE, THEMES, WAYS, SOURCES, STATUSES, KINDS, REQUIRED, loadIdeas, notice } from './lib.mjs';
 
 const errors = [];
 const ideas = loadIdeas();
@@ -90,7 +90,7 @@ for (const { file, meta, body, error } of ideas) {
 {
   const { readFileSync } = await import('node:fs');
   const text = (f) => readFileSync(join(IDEAS_DIR, '..', f), 'utf8');
-  for (const f of ['checklist.md', 'AGENTS.md']) {
+  for (const f of ['README.md', 'checklist.md', 'AGENTS.md']) {
     const t = text(f).toLowerCase().replace(/\s+/g, ' ');
     for (const [name] of WAYS) if (!t.includes(name.toLowerCase())) err(f, `does not name the way "${name}"`);
   }
@@ -100,17 +100,6 @@ for (const { file, meta, body, error } of ideas) {
       if (target && !existsSync(join(IDEAS_DIR, '..', target))) err(f, `links to ${target}, which does not exist`);
     }
   }
-}
-
-// The two texts of the check-up are the same words in the README and in the review skill.
-for (const n of [1, 2]) {
-  const words = (s) => s?.replace(/\s+/g, ' ').trim();
-  const readme = words(promptBlock('README.md', `step-${n}`));
-  let section = '';
-  try { section = fileSection('skills/review/SKILL.md', `Step ${n}`); } catch (e) { err('skills/review/SKILL.md', e.message); continue; }
-  const skill = words(section.match(/```text\n([\s\S]*?)\n```/)?.[1]);
-  if (!readme) err('README.md', `has no "<!-- prompt: step-${n} -->" text`);
-  else if (readme !== skill) err('skills/review/SKILL.md', `step ${n} differs from the text in README.md`);
 }
 
 // try.md: every entry leads to a current idea with Apply steps, and no idea stands there twice.
