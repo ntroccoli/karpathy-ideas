@@ -42,9 +42,9 @@ end: read that part first.
      per kind, for example a coordinator and its workers: a session started in another folder may
      load other instruction files and another memory store.
    - Trade-off / when not: too little context hurts, and so does too much (context engineering).
-     The shorter prompts idea is about strong models: check what a smaller model still needs before
-     you cut its instructions. It also links the case where more context helps: rambling into voice
-     mode.
+     He limits the shorter prompts idea to the strongest models (Opus 5.5 or later; Anthropic
+     period): do not cut what a smaller model still needs. More context helps where intent is hard to
+     put in few words: rambling into voice mode.
 2. **Do sessions run long across topics?**
    - Ask when: one session covered unrelated topics, a compaction came in the middle of a task, or
      a long session is woken many times.
@@ -255,9 +255,9 @@ end: read that part first.
      main purpose and the code that exists twice. Which MCP servers, plugins and skills are loaded
      and not used? Measure their calls in recent sessions.
    - Trade-off / when not: judge size by how easy the code is to read, not by the smallest line
-     count. He says package managers must change their defaults too. Our reading: he writes
-     simple functions himself; a package whose output the project stores, such as password
-     hashes, is not one of those.
+     count. He says package managers must change their defaults too. He
+     writes simple functions himself, but not cryptography. Our reading: the same goes for a package
+     whose output the project stores, such as password hashes.
 7. **Are big decisions tested against the other side?**
    - Ask when: a decision that is hard to undo was taken lately or is near.
    - His idea: [argue the opposite](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-28-ask-llm-to-argue-the-opposite.md):
