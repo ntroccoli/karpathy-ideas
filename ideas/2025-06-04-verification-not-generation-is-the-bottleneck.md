@@ -14,7 +14,7 @@ kind: practice
 
 # Verification, not generation, is the bottleneck
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-04-verification-not-generation-is-the-bottleneck.md>
 
 He split creative work into generation and discrimination, as in a GAN. Discrimination can be costly. Images are easiest to judge, since the visual system is fast. Text is harder: you must read, and code needs reasoning. Audio may be harder still, because it forces a time axis and cannot be skimmed. LLMs made code generation near instant but did little for checking. A person still reads the result. His main criticism is that models give far too much code per request, as if stage two did not exist. A good model should split work into small steps that are easy to check. Programming is mostly staring at code, not typing it, so a faster step one gives little overall gain (Amdahl's law). In a reply he said a coloured diff view is a weak but real way to use vision, and he wants richer visual code views.
 

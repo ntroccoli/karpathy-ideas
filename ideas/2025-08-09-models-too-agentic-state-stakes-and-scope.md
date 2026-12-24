@@ -14,7 +14,7 @@ kind: practice
 
 # Models are too agentic by default, so state stakes and scope
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-08-09-models-too-agentic-state-stakes-and-scope.md>
 
 Karpathy notes that models tuned hard on benchmarks are agentic by default. They think a long time, search the whole repository, and take minutes on a simple question. He often has to say stop, you are overthinking, look only at this one file. He wants a way to tell the model how much effort the stakes deserve: from a quick look to go away for thirty minutes and be certain. Until models offer that, you must say it in the prompt.
 

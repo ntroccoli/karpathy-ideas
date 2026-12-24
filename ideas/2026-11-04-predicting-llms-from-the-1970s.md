@@ -14,7 +14,7 @@ kind: view
 
 # How you could have predicted LLMs from the 1970s
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-11-04-predicting-llms-from-the-1970s.md>
 
 Replying to a post on how science fiction got AI wrong, Karpathy says most pre-2000 stories missed.
 To get it right from about 1970, you would imagine the world 50 years later and make six

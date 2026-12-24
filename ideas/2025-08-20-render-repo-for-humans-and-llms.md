@@ -14,7 +14,7 @@ kind: practice
 
 # Flatten a repository into one page for humans and LLMs
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-08-20-render-repo-for-humans-and-llms.md>
 
 Clicking through a deep file tree is slow. rendergit clones a repository, renders all source files
 into one static HTML page, and opens it. The page has two views of the same content. The human

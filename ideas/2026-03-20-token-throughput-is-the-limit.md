@@ -14,7 +14,7 @@ kind: practice
 
 # With coding agents, your skill and token use are the limit
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-token-throughput-is-the-limit.md>
 
 Karpathy says that since December 2025 he writes almost no code by hand. He delegates to agents
 and works in "macro actions": a whole feature goes to one agent, a separate feature to a second,

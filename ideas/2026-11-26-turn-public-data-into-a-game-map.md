@@ -14,7 +14,7 @@ kind: practice
 
 # Let an agent turn public data into a game map you can browse
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-11-26-turn-public-data-into-a-game-map.md>
 
 Karpathy asked Claude to fill a Civilization-style map with real data about the United States.
 Opus 5.5 downloaded and parsed 31 public sources, such as the Census, BLS, NOAA and USGS.

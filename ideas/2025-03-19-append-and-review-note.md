@@ -14,7 +14,7 @@ kind: practice
 
 # Keep one note you append to and review
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-19-append-and-review-note.md>
 
 Karpathy has used one single text note for years. He keeps it in a notes app and calls it
 "notes". He adds every idea, to-do, quote, command or experiment log to the top as plain text. He

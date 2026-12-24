@@ -14,7 +14,7 @@ kind: view
 
 # Cheaper software raises the demand for software
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-cheaper-software-more-demand.md>
 
 Asked about jobs, Karpathy says he is no economist and the answer will differ by field. On
 software he is cautiously optimistic. Software was scarce and costly. As it gets cheaper, demand

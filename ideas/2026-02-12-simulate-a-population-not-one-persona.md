@@ -14,7 +14,7 @@ kind: practice
 
 # A pretrained LLM can simulate a population, not one persona
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-12-simulate-a-population-not-one-persona.md>
 
 Chat models usually have one crafted personality. Karpathy notes that the raw pretrained model is something else: a simulation engine trained on text from a very diverse population of people. He asks why we simulate one "person" when we could simulate many. He lists open questions: how to build such a simulator, how to manage its entropy, how faithful it is, how it is useful, and what appears when simulated people interact in loops. He calls this an under-explored dimension of LLMs. He is a small angel investor in Simile, which works on it.
 

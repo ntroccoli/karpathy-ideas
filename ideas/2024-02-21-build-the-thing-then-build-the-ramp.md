@@ -14,7 +14,7 @@ kind: practice
 
 # Build the thing, then build the ramp
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-02-21-build-the-thing-then-build-the-ramp.md>
 
 Karpathy says his micrograd project stagnated until he made a from-scratch video. The same code then got about a hundred times more engagement. Technical people assume code and a README explain themselves. They do not. Accessibility leaves ten to a hundred times of reach on the table. His rule has two steps: build the thing, then build the ramp that lets others climb onto it.
 

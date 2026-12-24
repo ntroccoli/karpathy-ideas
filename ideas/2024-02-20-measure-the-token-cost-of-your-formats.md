@@ -14,7 +14,7 @@ kind: practice
 
 # Measure what your text costs in tokens, not in characters
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-02-20-measure-the-token-cost-of-your-formats.md>
 
 A model reads tokens, which are chunks of text cut by a separate program, the tokenizer. Karpathy
 shows that the cut is uneven. The same small data set took 116 tokens as JSON and 99 as YAML. A short

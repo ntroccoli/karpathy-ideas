@@ -14,7 +14,7 @@ kind: practice
 
 # Check which tools the model has before you trust its answer
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-check-which-tools-the-model-has.md>
 
 By default a model is a closed file of learned patterns with a knowledge cutoff. Two tools fix
 its main gaps. Web search brings recent or niche pages into the context window. A code

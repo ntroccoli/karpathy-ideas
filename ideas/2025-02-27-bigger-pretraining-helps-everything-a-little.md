@@ -14,7 +14,7 @@ kind: view
 
 # Bigger pretraining improves everything a little, and is hard to point to
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-bigger-pretraining-helps-everything-a-little.md>
 
 Karpathy used the release of GPT-4.5 to read the slope of gains from scaling pretraining alone.
 Each 0.5 step in the version number is roughly 10X pretraining compute. GPT-3.5 was where chat

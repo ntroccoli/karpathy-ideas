@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const IDEAS_DIR = join(ROOT, 'ideas');
 export const RAW_BASE = 'https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main';
+export const BLOB_BASE = 'https://github.com/ntroccoli/karpathy-ideas/blob/main';
 
 // Theme slugs and descriptions. Keep in sync with the table in AGENTS.md.
 export const THEMES = {
@@ -40,9 +41,10 @@ export function skillSection(skill, heading) {
 }
 
 // The line under the title of every idea file: people reach these files without the README.
-export const notice = (body) => /^## Apply\s*$/m.test(body)
+// It ends with the page's own address: an agent that cites an idea copies it from there and never types it.
+export const notice = (body, file) => (/^## Apply\s*$/m.test(body)
   ? '*Unofficial summary in our words; the Apply steps are ours, not his.*'
-  : '*Unofficial summary in our words.*';
+  : '*Unofficial summary in our words.*') + ` This page: <${BLOB_BASE}/ideas/${file}>`;
 
 export const SOURCES = ['x', 'blog', 'github', 'talk', 'hn'];
 export const STATUSES = ['current', 'superseded'];

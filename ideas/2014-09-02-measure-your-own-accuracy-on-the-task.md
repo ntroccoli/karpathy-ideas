@@ -14,7 +14,7 @@ kind: practice
 
 # Do the task yourself, to know what a model's score means
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2014-09-02-measure-your-own-accuracy-on-the-task.md>
 
 In 2014 the best image model had an error of 6.7%. Karpathy found that number hard to judge without
 a human score next to it, so he made one. He built a labelling page, trained himself on 500 images and

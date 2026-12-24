@@ -14,7 +14,7 @@ kind: practice
 
 # Run coding agents on the developer's own computer
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-19-agents-run-on-your-computer.md>
 
 Karpathy calls Claude Code the first convincing agent: it strings tool use and reasoning into
 long problem solving. He adds that it runs on your computer, with your environment, data and

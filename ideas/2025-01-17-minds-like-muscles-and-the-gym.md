@@ -14,7 +14,7 @@ kind: view
 
 # People may train their minds the way they go to the gym
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-01-17-minds-like-muscles-and-the-gym.md>
 
 A reply to a worry that skills AI can teach, AI can also perform for the economy, so learning
 loses its point. Karpathy answers with an analogy from the physical world. Machines removed the

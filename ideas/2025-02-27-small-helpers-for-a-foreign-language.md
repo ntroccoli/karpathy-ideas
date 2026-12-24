@@ -14,7 +14,7 @@ kind: practice
 
 # Make small helpers for a language you are learning
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-small-helpers-for-a-foreign-language.md>
 
 Karpathy learns Korean and made three helpers. Each is only a saved prompt. The first takes a sentence
 and returns its words in dictionary form with the English beside them, one pair on each line, in a form that

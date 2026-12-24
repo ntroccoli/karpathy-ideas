@@ -14,7 +14,7 @@ kind: practice
 
 # Measure a project's weight with its lockfile, and rewrite heavy parts small
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-14-count-dependencies-with-the-lockfile.md>
 
 One reader said that counting only a project's own lines hides its dependencies. Karpathy answered that he counts and reports the lines in the lockfile (`uv.lock`). It includes every package, also the nested ones, so it is a simple 80:20 proxy for total weight. He would also like to measure "cognitive complexity". He dislikes shrinking line counts by packing code into unreadable lines. His example: to score a base model with a standard benchmark, he found that a job of about 300 lines needed a large pile of outside infrastructure. He wrote 263 clean lines instead and calls this "bacterial" code.
 

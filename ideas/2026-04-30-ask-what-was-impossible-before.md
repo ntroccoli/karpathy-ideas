@@ -14,7 +14,7 @@ kind: practice
 
 # Look past speedups, to what should vanish and what was impossible
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-30-ask-what-was-impossible-before.md>
 
 In his own notes on his Sequoia Ascent 2026 talk, Karpathy says that people meet every new paradigm in the
 same way: they use it to do the old things faster. He pushes on two other kinds of change. Some software

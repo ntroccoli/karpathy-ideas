@@ -14,7 +14,7 @@ kind: practice
 
 # Cut options until a reader can tell which code runs
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-07-10-if-then-else-monster.md>
 
 Karpathy describes a common monster: a bloated function that takes dozens of keyword arguments.
 When you read it, you cannot tell which code runs, because the options multiply and no person can

@@ -14,7 +14,7 @@ kind: practice
 
 # Code is now free, custom and disposable
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-19-code-is-free-and-ephemeral.md>
 
 In 2025, models crossed the threshold where English is enough to build many useful programs.
 Professionals can now write software that would never have been worth writing. Karpathy had a

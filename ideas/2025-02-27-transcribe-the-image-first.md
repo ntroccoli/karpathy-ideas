@@ -14,7 +14,7 @@ kind: practice
 
 # Have the model transcribe an image before you ask about it
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-transcribe-the-image-first.md>
 
 Karpathy is not sure that a model reads a picture correctly. So he works in two steps when he can.
 First he asks for the content of the picture as text or as a table, and checks that the values are

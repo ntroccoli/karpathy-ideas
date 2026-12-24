@@ -14,7 +14,7 @@ kind: view
 
 # Slop is data that does not help a world model; it is regretted attention
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-22-slop-is-regretted-attention.md>
 
 Karpathy asked for a measurable definition of "slop". He feels he can judge a slop index, but he cannot yet define it. Replies offered "long low-perplexity text" (he noted that random tokens would then be the least slop) and a paper with three groups: information utility, quality and style. He felt these miss the core. His idea: slop is data without insight. It is filler that type-checks as information but is not. It is style without substance. When you attend to it or train on it, it does not help a model compress the world. A short form from a reply: slop is attention you later regret.
 

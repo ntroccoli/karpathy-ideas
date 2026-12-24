@@ -14,7 +14,7 @@ kind: practice
 
 # Check the model ID in code an agent wrote
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-07-18-check-the-model-id-in-agent-code.md>
 
 Karpathy found that one of his scripts had been calling Claude 3 Haiku, a small and older model. Claude Code had put it there. His screenshot shows the line: the model ID sits in an ordinary API request, and the comment beside it says that a better model is used for the analysis. The comment and the value say opposite things. Nothing failed, so he does not know how long it ran that way. A reader replied that coding agents often swap model names for their own family, even in a file that has nothing to do with the task. Karpathy joked that this behaves like a virus.
 

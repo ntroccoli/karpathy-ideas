@@ -14,7 +14,7 @@ kind: practice
 
 # You now program an organisation of agents
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-27-programming-an-agent-research-org.md>
 
 Karpathy ran 8 agents (4 Claude, 4 Codex), one GPU each, on nanochat experiments. Setups included
 8 solo researchers and a "chief scientist" with 8 juniors. Each program was a git branch, each

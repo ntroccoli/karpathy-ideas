@@ -14,7 +14,7 @@ kind: practice
 
 # Do not split train and test with positive and negative seeds
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-09-do-not-split-train-and-test-with-seed-sign.md>
 
 Karpathy found a bug in nanochat. He had used the sign of the seed as a clever way to get different random streams for train and test. In Python, `random.seed(3)` and `random.seed(-3)` give the same generator, because the code takes the absolute value of an integer seed. The docs say only that the same seed gives the same sequence. They do not promise that different seeds give different sequences. He also argues that dropping the sign bit was a mistake, since the algorithm has many state bits that could use it. The bug was small and showed up only in one evaluation, but it made train equal to test.
 

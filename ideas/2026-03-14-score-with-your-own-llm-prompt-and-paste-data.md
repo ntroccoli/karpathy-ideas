@@ -14,7 +14,7 @@ kind: practice
 
 # Score data with an LLM rubric and ship it as one prompt
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-14-score-with-your-own-llm-prompt-and-paste-data.md>
 
 The jobs repo takes the US Bureau of Labor Statistics handbook (342 occupations) and builds a
 treemap. Rectangle area shows employment. Colour shows a chosen metric, including "AI exposure",

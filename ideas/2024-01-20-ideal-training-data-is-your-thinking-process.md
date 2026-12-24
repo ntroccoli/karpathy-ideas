@@ -14,7 +14,7 @@ kind: view
 
 # The ideal training data is the thinking, not the final text
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-01-20-ideal-training-data-is-your-thinking-process.md>
 
 Karpathy says the ideal data for training an LLM is the whole sequence of internal thoughts and edits that led to a text, not the final text. We usually only keep the output. For a user, the point carries over: an agent that reads your reasoning can help better than one that sees only results.
 

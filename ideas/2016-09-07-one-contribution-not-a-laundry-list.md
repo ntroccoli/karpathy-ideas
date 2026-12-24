@@ -14,7 +14,7 @@ kind: practice
 
 # Report one main point and justify each step, not a list of what you did
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2016-09-07-one-contribution-not-a-laundry-list.md>
 
 Karpathy's writing advice for papers has two rules that fit any technical report. First, find the single
 thing the text contributes, and build everything around it. He once added a second, minor result

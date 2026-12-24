@@ -14,7 +14,7 @@ kind: view
 
 # A whole country as a digital twin
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-11-27-a-country-as-a-digital-twin.md>
 
 Karpathy replied to a team that built an India version of his US data map, with 3D terrain and a
 time slider. He said the idea behind it is one he has been obsessed with: the digital twin. A

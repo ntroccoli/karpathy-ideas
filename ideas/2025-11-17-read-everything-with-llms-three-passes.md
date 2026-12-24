@@ -14,7 +14,7 @@ kind: practice
 
 # Read with an LLM in three passes
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-17-read-everything-with-llms-three-passes.md>
 
 Karpathy describes a reading habit that he counts among his top uses of LLMs. Pass one: read the text yourself. Pass two: ask the model to explain or summarize it. Pass three: ask questions about it. He ends up understanding more than with a single pass. He also expects writers to write for an LLM, which then adapts the idea to each reader.
 

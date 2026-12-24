@@ -14,7 +14,7 @@ kind: practice
 
 # AI personality should feel like a teammate, and it takes deliberate work
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-ai-personality-like-rocky.md>
 
 Karpathy would like AI to feel like a partner and teammate, like the alien Rocky in Project Hail
 Mary. His small example: when Claude found the Sonos system on his network, it said something warm

@@ -14,7 +14,7 @@ kind: practice
 
 # Make a long from-scratch intro to your own field
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-07-make-a-from-scratch-intro-in-your-own-field.md>
 
 After his 3.5-hour "Deep Dive into LLMs like ChatGPT", Karpathy said one reason he made it was
 to inspire others to make the same kind of video in their own areas of expertise. His example:

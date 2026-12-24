@@ -14,7 +14,7 @@ kind: practice
 
 # Write new knowledge for AI readers, not as a PDF
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-07-10-write-research-for-llms-not-pdf.md>
 
 A researcher complained that nobody has time to read papers. Karpathy answered with two claims.
 First, as AI improves, a person's real contribution is original knowledge: something that cannot

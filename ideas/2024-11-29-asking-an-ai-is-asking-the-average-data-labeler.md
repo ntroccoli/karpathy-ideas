@@ -14,7 +14,7 @@ kind: view
 
 # Asking an AI is like asking the average data labeler
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-11-29-asking-an-ai-is-asking-the-average-data-labeler.md>
 
 Karpathy says that people have too much awe for "asking an AI". A model learns mostly by imitating
 human labelers. So in general you ask the average data labeler on the internet. He adds two caveats.

@@ -14,7 +14,7 @@ kind: practice
 
 # Look at exactly what goes into the model
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2019-04-25-look-at-exactly-what-goes-into-the-model.md>
 
 In his training recipe Karpathy names one right place to look at your data: immediately before the
 model receives it. Not the source files, and not the output of an earlier step. Take the raw input of

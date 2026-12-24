@@ -14,7 +14,7 @@ kind: practice
 
 # Apps should be APIs, and agents the glue between them
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-apps-become-apis-agents-are-glue.md>
 
 Karpathy built a home agent he calls Dobby. He asked it to find his Sonos system on the local
 network. It scanned the network, found the system, and read the web to learn its API. In a few

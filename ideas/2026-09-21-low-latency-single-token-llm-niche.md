@@ -14,7 +14,7 @@ kind: practice
 
 # Fast, no-thinking LLMs fill an under-served niche
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-09-21-low-latency-single-token-llm-niche.md>
 
 A product was described as a zero-shot classifier built on a strong LLM. Karpathy explains its
 success this way: it sits at one point of the Pareto curve of LLM trade-offs. At that point there

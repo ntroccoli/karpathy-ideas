@@ -14,7 +14,7 @@ kind: practice
 
 # Give examples in prompts, and save the prompts you reuse
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-few-shot-prompts-and-saved-instructions.md>
 
 When Karpathy writes instructions for an LLM, he gives a description and also concrete examples.
 This is a few-shot prompt. He says it always raises accuracy compared with a bare request. His

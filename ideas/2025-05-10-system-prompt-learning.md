@@ -14,7 +14,7 @@ kind: practice
 
 # System prompt learning, where the model writes its own lessons
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-05-10-system-prompt-learning.md>
 
 Karpathy names a missing way for LLMs to learn: they should edit their own system prompt or notes,
 like the man in the film Memento who writes notes to himself. This is separate from changing

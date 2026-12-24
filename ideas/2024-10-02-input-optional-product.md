@@ -14,7 +14,7 @@ kind: practice
 
 # Make input optional, predict it and let people steer
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-10-02-input-optional-product.md>
 
 Karpathy tells product builders not to ask users for input. To come up with input is hard, so it
 keeps people out. Think of users as people who want to play. The AI can predict the input. The

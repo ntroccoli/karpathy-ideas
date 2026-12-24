@@ -14,7 +14,7 @@ kind: view
 
 # Text diffusion is a bidirectional transformer that re-masks a token canvas
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-20-text-diffusion-is-bidirectional-denoising.md>
 
 Karpathy points to a short post that shows how simple discrete text diffusion can be. Image and video models mostly use diffusion, while text models mostly use autoregression. Without the formalism, diffusion is an ordinary transformer with bidirectional attention. It repeatedly re-samples and re-masks all tokens of a "canvas" on a noise schedule until the last step. In code terms, autoregression appends one token and looks only backwards. Diffusion sets any position in the canvas and looks both ways. Bidirectional attention is stronger, but it makes training costlier because you cannot parallelise over the sequence. He thinks the two may blend, and calls this part of the stack still fungible.
 

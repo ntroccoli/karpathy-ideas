@@ -14,7 +14,7 @@ kind: practice
 
 # Ask an LLM whether a library function exists, and give it docs for new tools
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-25-ask-an-llm-if-a-function-exists.md>
 
 A well-known programmer found that PyTorch had a built-in for a tensor rearrangement he had written by hand. Karpathy has had medium success asking LLMs whether such a thing exists. It works for well-known functions: two top models knew the function when he described the tensor change in words. For esoteric or new libraries (`uv` is his example) he has done better by packing the docs into one markdown file and adding it to the context. A built-in "Ask AI" over the docs, which uses retrieval, was not very bright. The limit: you must suspect the function exists, and then ask. He doubts that a model would offer it without being asked.
 

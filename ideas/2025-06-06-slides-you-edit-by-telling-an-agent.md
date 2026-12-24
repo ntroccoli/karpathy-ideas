@@ -14,7 +14,7 @@ kind: practice
 
 # Edit slides by saying the change, and see what changed
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-06-slides-you-edit-by-telling-an-agent.md>
 
 In June 2025 Karpathy complained that he still made slides by hand, although a tool like the code editor
 Cursor should exist for them. Our reading: he means an editor where you say what you want and accept or

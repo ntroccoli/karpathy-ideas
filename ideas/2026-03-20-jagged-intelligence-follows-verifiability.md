@@ -14,7 +14,7 @@ kind: practice
 
 # Jagged intelligence follows verifiability and training focus
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-jagged-intelligence-follows-verifiability.md>
 
 Karpathy feels he talks to a brilliant systems programmer and a ten-year-old at once. His
 explanation is a guess: labs train with reinforcement learning, which works best where a result

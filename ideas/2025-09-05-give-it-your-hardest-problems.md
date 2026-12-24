@@ -14,7 +14,7 @@ kind: practice
 
 # Get a second opinion from a stronger model on hard problems
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-09-05-give-it-your-hardest-problems.md>
 
 Karpathy reports a pattern that happened three times. His coding agent struggled for an hour on a hard problem. Then GPT-5 Pro worked for about ten minutes and returned working code. When he gave the agent that solution, the agent admired it. His lesson is that people who never hand over their hardest problems miss what current models can do. Our reading: a second model from another family also gives a check that the first one cannot give itself.
 

@@ -14,7 +14,7 @@ kind: practice
 
 # Have a one-page tracker made for one goal
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-19-a-one-page-tracker-for-one-goal.md>
 
 Karpathy wanted to lower his resting heart rate from 50 to 45 in eight weeks. He says that he should not have to look for an
 app for this. In about an hour Claude made a page for this one experiment. On top stand a few numbers: minutes done, the target, weeks

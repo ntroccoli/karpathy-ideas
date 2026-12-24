@@ -14,7 +14,7 @@ kind: practice
 
 # Find valuable domains that are verifiable and undertrained
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-30-find-valuable-verifiable-environments.md>
 
 Asked what founders should do while the labs race ahead in coding and maths, Karpathy gives one
 angle. A task that can be checked is tractable, because reinforcement learning can train on it at

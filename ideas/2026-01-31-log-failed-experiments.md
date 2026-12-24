@@ -14,7 +14,7 @@ kind: practice
 
 # Log failed experiments with numbers, and retry them later
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-31-log-failed-experiments.md>
 
 nanochat keeps a file, `dev/LOG.md`, with one dated entry per experiment. Many entries are marked
 as negative results. Each says what was tried, at which model size, the numbers against the

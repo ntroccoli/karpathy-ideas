@@ -14,7 +14,7 @@ kind: practice
 
 # Expect silent failure, so start simple and add one thing at a time
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2019-04-25-expect-silent-failure-and-build-up-in-steps.md>
 
 Karpathy's recipe for training neural networks starts from one fact: they fail silently. Ordinary
 code throws an error when you misuse it. A badly set up network trains anyway and works a bit worse,

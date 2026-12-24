@@ -14,7 +14,7 @@ kind: practice
 
 # Build a small app in a language you do not know, one chat step at a time
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-23-build-an-app-in-a-language-you-do-not-know.md>
 
 Karpathy built an iOS app in Swift, which he had not used before, and had it running on his
 phone about an hour later. He read no docs. He opened a ChatGPT conversation and followed its

@@ -14,7 +14,7 @@ kind: practice
 
 # Ask the model to write a small app just for you
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-one-off-apps-on-demand.md>
 
 In the video, Karpathy asks Claude for 20 flashcards from a text. Then he asks it to use the
 artifacts feature to write an app that quizzes him on them. The model writes a small React app

@@ -14,7 +14,7 @@ kind: practice
 
 # Vibe coding a real app is easy locally and hard to ship
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-04-27-vibe-coding-real-app-lessons.md>
 
 Karpathy built MenuGen (photo of a menu in, dish images out) without writing code himself. The
 first local version took very little time and felt 80% done; it was closer to 20%. The slow part

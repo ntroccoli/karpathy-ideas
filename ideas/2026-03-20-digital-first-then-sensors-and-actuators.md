@@ -14,7 +14,7 @@ kind: view
 
 # Digital work changes first, then the sensors and actuators, then atoms
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-digital-first-then-sensors-and-actuators.md>
 
 Karpathy expects three phases. First, a large "overhang" of digital work is rewritten, because
 copying bits is far cheaper than moving matter. Second, once agents have used up what is already

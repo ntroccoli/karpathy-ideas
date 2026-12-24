@@ -14,7 +14,7 @@ kind: view
 
 # Jobs change before they vanish, and supervision grows
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-09-25-ai-and-jobs-radiologists-and-engineers.md>
 
 Using radiologists as the example, Karpathy argues that AI and jobs is more complex than benchmarks
 show. Benchmarks are narrow, jobs have many parts, and deployment meets friction. Demand may rise

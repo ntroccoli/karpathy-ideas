@@ -14,7 +14,7 @@ kind: practice
 
 # Coding agents are weak on novel code
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-coding-agents-weak-on-novel-code.md>
 
 Building the nanochat repo, Karpathy found agents of little help. He sees three styles of coding:
 write by hand, write with autocomplete, or hand the task to an agent. Agents do well on boilerplate

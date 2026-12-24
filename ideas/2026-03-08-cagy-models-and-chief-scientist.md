@@ -14,7 +14,7 @@ kind: practice
 
 # Models turn cagy on open-ended research; try a chief scientist
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-08-cagy-models-and-chief-scientist.md>
 
 Karpathy says the models feel unwilling to follow a creative research direction. When a problem is
 too open, they act cagy and scared. He gives a setup that helped early on: a "chief scientist"

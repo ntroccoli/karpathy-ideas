@@ -14,7 +14,7 @@ kind: practice
 
 # Autoresearch: the agent edits the code, the human edits the prompt
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-07-autoresearch-loop.md>
 
 Autoresearch is a small repo: a single-GPU, one-file LLM training script of about 630 lines. The
 human edits a markdown prompt. The agent edits the training code. Each experiment is a full

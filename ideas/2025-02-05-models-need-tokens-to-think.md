@@ -14,7 +14,7 @@ kind: practice
 
 # Let the model work before it answers, and use code for exact work
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-05-models-need-tokens-to-think.md>
 
 A model does about the same small amount of computation for every token. So it cannot do a hard
 problem inside one token. Karpathy compares two answers to a word problem. One opens with "The answer

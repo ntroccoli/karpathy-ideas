@@ -14,7 +14,7 @@ kind: practice
 
 # Make model output easier to understand, from STE to video
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-10-02-make-model-outputs-easy-to-understand.md>
 
 As agents do more work, people will spend more time understanding what models produce. Karpathy
 gives four formats, each better than the one before. First, writing: ask the model to explain

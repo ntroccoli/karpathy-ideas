@@ -14,7 +14,7 @@ kind: practice
 
 # Keep the AI on a tight leash for code you care about
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-04-24-ai-assisted-coding-rhythm.md>
 
 For code he cares about, Karpathy uses a fixed loop. Put the relevant context into the prompt.
 Describe one small change and ask for several approaches with pros and cons, not code. Pick one and

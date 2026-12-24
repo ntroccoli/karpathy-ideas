@@ -14,7 +14,7 @@ kind: view
 
 # Agency matters more than intelligence, and is scarcer
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-24-agency-matters-more-than-intelligence.md>
 
 Karpathy says he got this wrong for decades, because culture, media and IQ talk put
 intelligence on a pedestal. Agency, the capacity to take initiative and shape what happens, is

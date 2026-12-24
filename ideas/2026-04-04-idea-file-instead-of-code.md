@@ -14,7 +14,7 @@ kind: practice
 
 # Share an idea file, not code
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-04-idea-file-instead-of-code.md>
 
 The LLM-wiki gist says at the top that it is an "idea file". It is written to be copy-pasted into
 the reader's own agent (Codex, Claude Code, OpenCode or similar). It states the high-level

@@ -14,7 +14,7 @@ kind: practice
 
 # See where your computer time really goes, in a log that stays with you
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2014-08-03-see-where-your-computer-time-goes.md>
 
 As a PhD student Karpathy wanted to know from data, not from memory, how he spent his days. The existing
 trackers did not please him, so he made ulogme. A script writes down the title of the active window every

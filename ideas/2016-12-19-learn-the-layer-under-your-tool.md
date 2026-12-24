@@ -14,7 +14,7 @@ kind: practice
 
 # Learn the layer under your tool, because abstractions leak
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2016-12-19-learn-the-layer-under-your-tool.md>
 
 Karpathy's Stanford students had to write the backward pass of a network by hand. Some complained:
 the framework does this for you. His answer is practical. The automatic part is a leaky abstraction.

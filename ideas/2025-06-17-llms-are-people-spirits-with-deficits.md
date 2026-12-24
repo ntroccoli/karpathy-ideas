@@ -14,7 +14,7 @@ kind: practice
 
 # LLMs are people spirits with superpowers and deficits
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-17-llms-are-people-spirits-with-deficits.md>
 
 Karpathy describes an LLM as a stochastic simulation of people, with a human-like psychology
 that comes from its training text. It has perfect-seeming recall, like the savant in the film

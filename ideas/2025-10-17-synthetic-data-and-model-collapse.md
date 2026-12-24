@@ -14,7 +14,7 @@ kind: practice
 
 # Model outputs are silently collapsed, so synthetic data needs entropy
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-synthetic-data-and-model-collapse.md>
 
 Karpathy asks why we cannot let a model think about a book and train on that. Any one sample
 looks good. But ask ten times and the answers are almost the same, because the model covers only a

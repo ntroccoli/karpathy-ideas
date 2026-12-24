@@ -14,7 +14,7 @@ kind: practice
 
 # Let the agent run experiments and keep a results log
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-28-agent-runs-experiments-and-keeps-a-log.md>
 
 Karpathy reports a day in which Claude ran his nanochat experiments. It implemented ideas and
 debugged them on toy examples. It wrote tests and made them fail, then pass. It launched training

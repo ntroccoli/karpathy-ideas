@@ -14,7 +14,7 @@ kind: practice
 
 # Delete features on purpose, because an LLM can add them back
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-07-03-delete-features-code-is-nearly-free.md>
 
 On 2 and 3 July 2026 Karpathy cleaned nanochat by deletion. The web chat interface went, about a
 thousand lines. So did the report generator, which he now calls a bad idea that only bloats the

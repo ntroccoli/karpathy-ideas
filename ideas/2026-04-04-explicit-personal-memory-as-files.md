@@ -14,7 +14,7 @@ kind: practice
 
 # Personal AI memory should be plain files you own
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-04-explicit-personal-memory-as-files.md>
 
 Farza built a personal wiki of 400 articles from his diary, notes and messages. Karpathy used it
 as an example of a better way to personalise AI than the usual promise that the AI improves with use. He gives four reasons. It is explicit: you can see what the AI knows and does not

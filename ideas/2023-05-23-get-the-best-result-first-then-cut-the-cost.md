@@ -14,7 +14,7 @@ kind: practice
 
 # Get the best result first, then make it cheaper
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2023-05-23-get-the-best-result-first-then-cut-the-cost.md>
 
 Karpathy splits work on an LLM application into two goals, in a fixed order. Goal one is the best
 possible performance. Use the most capable model, detailed prompts, retrieved context, examples and

@@ -14,7 +14,7 @@ kind: practice
 
 # Count the full cost of a part before you add it
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2022-10-29-count-the-full-cost-of-every-part.md>
 
 Asked whether removing radar made Tesla's vision problem harder, Karpathy said the question is
 framed wrongly. An extra sensor seems to be an asset. Over the whole product it can be a

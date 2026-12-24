@@ -14,7 +14,7 @@ kind: practice
 
 # Coding agents make subtle conceptual mistakes, so watch them
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-26-coding-agents-make-subtle-conceptual-mistakes.md>
 
 Karpathy says the mistakes of coding agents have changed. They are no longer syntax errors. They look like the errors of a hasty junior developer. The agent makes a wrong assumption for you and keeps going without a check. It does not ask questions, show trade-offs or push back, and it is often too agreeable. It also bloats code: a 1000-line design shrinks to 100 lines when you ask it for a simpler way. It may edit or delete comments it does not understand. Short rules in CLAUDE.md did not fix this. His answer is not to drop agents but to review closely. Hype about "no IDE" and "agent swarms" is too early for code you care about.
 

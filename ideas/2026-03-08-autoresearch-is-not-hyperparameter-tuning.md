@@ -14,7 +14,7 @@ kind: view
 
 # Autoresearch is not hyperparameter tuning
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-08-autoresearch-is-not-hyperparameter-tuning.md>
 
 A critic said autoresearch is only hyperparameter tuning. Karpathy names three differences. The
 agent may change code freely, so the idea of a "hyperparameter" dissolves. It needs no sweeps,

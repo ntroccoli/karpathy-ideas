@@ -14,7 +14,7 @@ kind: practice
 
 # Hallucination is the LLM's main feature, so the system must check it
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2023-12-08-hallucination-is-the-llms-feature.md>
 
 In December 2023 Karpathy called LLMs dream machines that are directed by prompts. A search engine dreams 0 percent of the time, which gives it a creativity problem. An LLM dreams 100 percent of the time, which gives it a hallucination problem. So the assistant system should reduce the risk with retrieval, comparing several samples, reflection, verification chains and tool use. This view still helps when you design checks around an agent.
 

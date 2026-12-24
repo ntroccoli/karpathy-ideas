@@ -14,7 +14,7 @@ kind: view
 
 # Reinforcement learning sucks supervision through a straw
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-rl-supervision-through-a-straw.md>
 
 Karpathy says reinforcement learning is much worse than most people think, and that what came
 before, imitating humans, is worse still. In RL on a math problem, the model tries many

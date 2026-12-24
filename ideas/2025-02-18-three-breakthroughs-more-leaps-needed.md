@@ -14,7 +14,7 @@ kind: view
 
 # Three breakthroughs so far; autonomous agents need a few more
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-18-three-breakthroughs-more-leaps-needed.md>
 
 Asked whether LLM limits come from the architecture, Karpathy first limited the question. Today's
 evals are small "task" problems served neatly, even when hard. When people talk about AGI they

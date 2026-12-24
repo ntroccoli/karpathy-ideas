@@ -14,7 +14,7 @@ kind: practice
 
 # Rethink dependencies after supply chain attacks
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-24-rethink-dependencies-supply-chain.md>
 
 In March 2026 two popular packages were poisoned: litellm on PyPI and axios on npm. A plain install
 of the bad litellm version could steal SSH keys, cloud credentials, API keys and more. Projects

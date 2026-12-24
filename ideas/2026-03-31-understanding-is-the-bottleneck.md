@@ -14,7 +14,7 @@ kind: practice
 
 # You can outsource thinking, but not understanding
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-31-understanding-is-the-bottleneck.md>
 
 The line in the title is by @yacineMTB (2026-02-04), and Karpathy cites it often. He said he
 thinks about this often, because he feels it become the bottleneck. What is in his head is private

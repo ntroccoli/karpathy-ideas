@@ -14,7 +14,7 @@ kind: practice
 
 # Change a website you use with a small extension of your own
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2013-11-23-change-a-website-with-your-own-extension.md>
 
 In 2013 Karpathy did not wait for Twitter to fix its site. He wrote a small Chrome extension, about 100
 lines, that ran his own code on the page. It removed useless labels and advertisements and loaded new

@@ -14,7 +14,7 @@ kind: practice
 
 # Write the agent's operating rules as a program.md skill
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-06-program-md-is-the-research-org.md>
 
 In autoresearch, the human does not edit the Python code. The human edits `program.md`, which
 Karpathy calls a very light "skill". The file shows how to brief an agent that runs for hours.

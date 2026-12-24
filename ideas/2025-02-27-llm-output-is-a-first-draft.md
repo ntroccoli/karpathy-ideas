@@ -14,7 +14,7 @@ kind: practice
 
 # Treat LLM output as a first draft and check the sources
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-llm-output-is-a-first-draft.md>
 
 Karpathy shows several cases where a good-looking answer was wrong. A deep-research table of US
 model labs left out a major lab and listed one that did not fit. A data-analysis run quietly

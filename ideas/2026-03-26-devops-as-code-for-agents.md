@@ -14,7 +14,7 @@ kind: practice
 
 # Make the whole DevOps lifecycle agent-native
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-26-devops-as-code-for-agents.md>
 
 When Karpathy built MenuGen, the code was not the hardest part. The hard part was assembling many
 services like furniture: payments, auth, database, security, domain names. He wants to tell an

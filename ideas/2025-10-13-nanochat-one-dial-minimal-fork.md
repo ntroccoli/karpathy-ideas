@@ -14,7 +14,7 @@ kind: practice
 
 # Keep the codebase minimal and forkable, with one dial
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-13-nanochat-one-dial-minimal-fork.md>
 
 nanochat is a full pipeline for training a small chat model: tokenizer, pretraining, finetuning,
 evaluation and a chat interface. It is built around one setting, `--depth`, the number of

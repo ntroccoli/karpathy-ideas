@@ -14,7 +14,7 @@ kind: view
 
 # Agents need to collaborate like a research community, not one PhD student
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-08-agent-research-community.md>
 
 The first autoresearch code grows one thread of commits in one direction. Karpathy wants the next
 step: many agents, on many research directions and many hardware platforms, working at the same

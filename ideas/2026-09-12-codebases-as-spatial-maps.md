@@ -14,7 +14,7 @@ kind: practice
 
 # Show big codebases as spatial maps, not file lists
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-09-12-codebases-as-spatial-maps.md>
 
 Someone built a 120 Hz explorer for a 2.5-million-line codebase. Karpathy replies that he sees large
 projects such as Linux as digital megastructures, but you cannot see them. An office looks like

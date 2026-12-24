@@ -14,7 +14,7 @@ kind: practice
 
 # Test candidates on building and securing a project with agents
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-30-hire-for-agentic-engineering.md>
 
 If agentic engineering is the new core skill, interviews should test it. Karpathy finds coding
 puzzles a poor match now. He suggests a different task: for example, build a copy of Twitter

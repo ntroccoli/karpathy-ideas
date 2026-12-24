@@ -14,7 +14,7 @@ kind: view
 
 # LLMs are like 1960s operating systems
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-17-llms-are-1960s-operating-systems.md>
 
 Karpathy tries three analogies for LLMs. As utilities they are served by the labs, paid per token,
 and a global outage is an "intelligence brownout". As fabs they need huge capital and secret

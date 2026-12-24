@@ -14,7 +14,7 @@ kind: practice
 
 # Models cannot yet check their own work in video and games
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-08-02-models-cannot-audit-video-and-games.md>
 
 While Opus 5 built a Lord of the Rings scene in code, Karpathy saw a limit. The model could not
 watch a video or play a game at speed. To audit its work it took screenshots at chosen moments,

@@ -14,7 +14,7 @@ kind: practice
 
 # Plan in text first, then ask an image model to illustrate, and re-roll
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-23-plan-in-text-then-illustrate-with-an-image-model.md>
 
 Karpathy tried Nano Banana Pro, an image model that also reasons. For a workout plan he first asked for a weekly plan in a separate text chat, giving his goals and preferences. Then he asked the model to illustrate the whole week, and each day, as posters to print. He also had it solve exam questions inside the exam page image, with doodles and diagrams, and fix a math problem "in my handwriting". It makes mistakes: one poster showed an odd push-up. You re-roll until it is right, and if it loops you start a new conversation. He asked a second model to check the exam answers, and it reported two small mistakes (see Context for how that check held up). He sees this as a sign of a future where the model's interface is an intelligent canvas.
 

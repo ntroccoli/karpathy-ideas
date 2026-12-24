@@ -44,7 +44,7 @@ for (const { file, meta, body, error } of ideas) {
 
   // Body: title heading, Apply section (required for practices, optional for views), quote rule.
   if (!new RegExp(`^# ${meta.title?.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`, 'm').test(body)) err(file, 'first heading must equal the title');
-  if (!body.trimStart().split('\n').slice(1).join('\n').startsWith(`\n${notice(body)}\n\n`)) err(file, `the line under the title must be: ${notice(body)}`);
+  if (!body.trimStart().split('\n').slice(1).join('\n').startsWith(`\n${notice(body, file)}\n\n`)) err(file, `the line under the title must be: ${notice(body, file)}`);
   if (meta.kind === 'practice' && !/^## Apply\s*$/m.test(body)) err(file, 'a practice needs a "## Apply" section');
   const quotes = body.split('\n').filter(l => /^>\s*"/.test(l));
   if (quotes.length > 1) err(file, 'at most one quote per file');

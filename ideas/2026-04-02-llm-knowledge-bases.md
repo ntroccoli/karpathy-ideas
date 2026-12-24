@@ -14,7 +14,7 @@ kind: practice
 
 # Let an LLM compile and maintain your knowledge base
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-02-llm-knowledge-bases.md>
 
 Karpathy says more of his token use now goes into knowledge, not code. Most "chat with your
 documents" tools retrieve a few chunks per question, so nothing builds up. His pattern is

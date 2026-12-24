@@ -14,7 +14,7 @@ kind: practice
 
 # Convert books and PDFs with an agent, in chunks
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-02-convert-documents-with-an-agent.md>
 
 Attaching a PDF and asking for a summary gives weak results, says Karpathy. He gets very good
 results by working in stages. Use EPUB, not PDF. Convert it to text or markdown. Summarise the

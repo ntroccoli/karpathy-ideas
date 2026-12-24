@@ -14,7 +14,7 @@ kind: practice
 
 # Software 3.0 means programming computers in English
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-17-software-3-0-english-as-programs.md>
 
 Karpathy names three kinds of software. Software 1.0 is code a person writes. Software 2.0 is the
 weights of a neural network, which you shape with data and an optimizer instead of writing them.

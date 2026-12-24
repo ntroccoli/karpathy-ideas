@@ -14,7 +14,7 @@ kind: view
 
 # Move AI predictions to betting markets
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-04-04-move-ai-predictions-to-betting-markets.md>
 
 Many AI predictions live in blog posts, podcasts and tweets, where nobody checks them. He wants to move them to betting markets, which he calls the best tool we have for finding truth. The hard part is the question. A good one has a concrete outcome that anyone can resolve later. Industry metrics and macroeconomics fit best. He doubts GDP works well, and he doubts evals work, because evals are incomplete and easy to game. In a reply he gave an example: the number of employees at the five biggest call-centre companies falls by 50% by a set year.
 

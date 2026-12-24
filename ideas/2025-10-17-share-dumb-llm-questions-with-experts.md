@@ -14,7 +14,7 @@ kind: practice
 
 # Share your beginner questions to an LLM with the author
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-share-dumb-llm-questions-with-experts.md>
 
 Experts explain badly because of the curse of knowledge: they forget what is hard at the start.
 Karpathy does something about this as a reader. Given a biology paper he did not follow, he put

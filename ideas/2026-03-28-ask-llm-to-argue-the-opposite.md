@@ -14,7 +14,7 @@ kind: practice
 
 # Ask the LLM to argue the opposite side
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-28-ask-llm-to-argue-the-opposite.md>
 
 Karpathy tells a short story. He drafted a blog post and spent four hours improving the argument
 with an LLM. It felt convincing. Then he asked the LLM to argue the opposite. It took the first

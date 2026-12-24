@@ -14,7 +14,7 @@ kind: view
 
 # A good assistant skips the lecture and the flattery
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-01-02-llm-personality-no-lectures-no-flattery.md>
 
 Asked what he would change about Claude, Karpathy listed quirks of tone. The model talks down
 to him with phrases like "it's important to". It follows a refusal with a lecture on morals. It

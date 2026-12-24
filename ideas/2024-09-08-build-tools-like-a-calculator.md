@@ -14,7 +14,7 @@ kind: practice
 
 # Build tools like a pocket calculator, with no other master
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-09-08-build-tools-like-a-calculator.md>
 
 Karpathy praises the pocket calculator as a philosophy of technology. You buy it once and it is
 yours. It has almost no dependencies: light or a battery is enough. It needs no account, no network,

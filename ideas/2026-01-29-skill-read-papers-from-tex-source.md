@@ -14,7 +14,7 @@ kind: practice
 
 # Have the agent read a paper's TeX source and relate it to your repo
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-29-skill-read-papers-from-tex-source.md>
 
 nanochat holds a small Claude Code skill, `read-arxiv-paper`. Given an arXiv link, it changes
 the URL to the `/src/` form, downloads the archive into a cache folder (skipping files it has),

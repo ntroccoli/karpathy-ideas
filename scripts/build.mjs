@@ -47,7 +47,7 @@ const full = [
     '',
     `Date: ${i.meta.date} · Kind: ${i.meta.kind} · Source: ${i.meta.url} · Themes: ${(i.meta.themes || []).join(', ')} · Status: ${i.meta.status}${i.meta.superseded_by ? ' (by ' + i.meta.superseded_by + ')' : ''}${i.meta.anthropic === true ? ' · Anthropic period' : ''}`,
     '',
-    absoluteLinks(i.body.trim()).replace(`${notice(i.body)}\n\n`, ''), // the head of the file says it once
+    absoluteLinks(i.body.trim()).replace(`${notice(i.body, i.file)}\n\n`, ''), // the head of the file says it once
     '',
   ].join('\n')),
 ].join('\n');

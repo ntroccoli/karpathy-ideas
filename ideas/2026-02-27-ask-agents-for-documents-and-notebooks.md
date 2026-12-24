@@ -14,7 +14,7 @@ kind: practice
 
 # Ask agents for long documents and notebooks, and read them in the IDE
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-27-ask-agents-for-documents-and-notebooks.md>
 
 Karpathy still keeps an IDE open next to his agents. One reason is output format. He asks agents for Jupyter notebooks for analysis and for longer Markdown documents, and previews them in the IDE. He finds this much better than reading text in a terminal. When you ask for docs or summaries, agents can be more detailed and clear, and he likes that.
 

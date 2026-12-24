@@ -14,7 +14,7 @@ kind: practice
 
 # Count your angry messages as an eval signal
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-06-count-your-frustration-as-an-eval-signal.md>
 
 While he listed what still went wrong with his coding agent, Karpathy noticed that he wrote to it in
 capital letters a lot. He suggested that this could be a better measure for comparing two versions

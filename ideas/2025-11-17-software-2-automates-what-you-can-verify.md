@@ -14,7 +14,7 @@ kind: practice
 
 # Software 2.0 automates what you can verify
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-17-software-2-automates-what-you-can-verify.md>
 
 Karpathy sees AI as a new computing paradigm. In the 1980s, the best predictor of whether
 computers would take a task was specifiability: could you write rote rules for it? Hand-written

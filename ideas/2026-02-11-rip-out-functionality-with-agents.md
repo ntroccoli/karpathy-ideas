@@ -14,7 +14,7 @@ kind: practice
 
 # Point an agent at a library and rip out only the part you need
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-11-rip-out-functionality-with-agents.md>
 
 Karpathy asked Claude to study how torchao implements fp8 training and write a self-contained module with the same API. He used DeepWiki (Q&A over a repo, also via MCP) and the GitHub CLI. In five minutes Claude returned about 150 lines that worked at once, with tests showing equal results. He deleted the dependency, and the code ran 3% faster. The agent also found small details that docs rarely cover. His wider point: you may no longer need to take a giant library; you can extract the exact part. This favours "bacterial code": small, modular, self-contained, with few dependencies. He names risks: libraries also bring supply chain attacks and upkeep.
 

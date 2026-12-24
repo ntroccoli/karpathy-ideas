@@ -14,7 +14,7 @@ kind: practice
 
 # RL gives thinking models strategies you cannot write by hand
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-01-28-cognitive-strategies-cannot-be-hand-programmed.md>
 
 Karpathy says that RL on thinking models produces cognitive strategies: trying angles, making analogies, backtracking. People cannot hand-program these. The model may even develop an internal language that we cannot read. He notes that nobody has yet seen a Move 37 from these models. That was the brilliant AlphaGo move that a human would play with a chance of about 1 in 10,000.
 

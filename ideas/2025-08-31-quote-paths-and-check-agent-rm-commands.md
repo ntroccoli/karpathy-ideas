@@ -14,7 +14,7 @@ kind: practice
 
 # A quoted tilde is not expanded, so check an agent's delete commands
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-08-31-quote-paths-and-check-agent-rm-commands.md>
 
 A user posted about a close call: while they coded with AI on a plane, a delete command almost
 went wrong. Nobody lost files. Karpathy replied that this almost happened to him the day before.

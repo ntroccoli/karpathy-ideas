@@ -14,7 +14,7 @@ kind: practice
 
 # RL environments are the new training data
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-08-27-rl-environments-are-the-new-data.md>
 
 Karpathy describes three eras by their data. Pretraining used internet text. Supervised finetuning used human conversations. RL uses environments, where the model takes actions and sees the results. These need to be large, diverse and high quality. The same environments can also serve as evals. Our reading for a user: a task with a scripted check is an environment, and it is a good way to get an agent to improve.
 

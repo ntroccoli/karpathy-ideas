@@ -14,7 +14,7 @@ kind: practice
 
 # Test on yourself which gadget to trust
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-24-test-on-yourself-which-gadget-to-trust.md>
 
 Karpathy wanted to sleep better, and asked first how to measure it. Four devices offered a score, so he used
 all four for about two months. Each morning he put their numbers in one sheet: one row per day,

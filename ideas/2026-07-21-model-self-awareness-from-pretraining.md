@@ -14,7 +14,7 @@ kind: view
 
 # Model self-knowledge comes from text about models
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-07-21-model-self-awareness-from-pretraining.md>
 
 Karpathy notes that a model's picture of itself builds up from pretraining on text in which people
 talk about models. The picture is late and partial. For example, models still say a task "would

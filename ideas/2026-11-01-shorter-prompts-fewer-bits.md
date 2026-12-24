@@ -14,7 +14,7 @@ kind: practice
 
 # With strong models, write shorter prompts
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-11-01-shorter-prompts-fewer-bits.md>
 
 Karpathy says his prompts are shrinking and getting blunter, because the model understands the
 intent from fewer words. He now fears giving too much detail. A long list of requirements can

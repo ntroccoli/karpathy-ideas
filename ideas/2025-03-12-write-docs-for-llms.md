@@ -14,7 +14,7 @@ kind: practice
 
 # Build docs and tools for agents, which curl instead of click
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-12-write-docs-for-llms.md>
 
 In March 2025 Karpathy said most content is still written for humans, while nearly all attention
 will become LLM attention. In April he put it as a notice: the main audience of your product or

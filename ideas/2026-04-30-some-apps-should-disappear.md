@@ -14,7 +14,7 @@ kind: practice
 
 # Some apps should disappear into the model
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-30-some-apps-should-disappear.md>
 
 Karpathy built MenuGen as a normal web app: OCR the menu, generate a picture for each dish,
 show the page. It needed a front end, APIs, deployment, auth and payments. He later saw a

@@ -14,7 +14,7 @@ kind: practice
 
 # Plan failover for intelligence brownouts
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-11-plan-for-intelligence-brownouts.md>
 
 An authentication outage at an AI provider stopped Karpathy's autoresearch runs. He drew a wider
 lesson. As work moves to frontier models, a stall at one provider acts like a power cut: the

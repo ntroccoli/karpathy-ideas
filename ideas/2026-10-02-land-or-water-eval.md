@@ -14,7 +14,7 @@ kind: practice
 
 # Test a model by asking if coordinates are land or water
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-10-02-land-or-water-eval.md>
 
 Karpathy shared a cheap eval made by another user. Give a model a latitude and longitude as text
 and ask "Land or Water?". Repeat for 16,200 points, one every two degrees, and draw the answers

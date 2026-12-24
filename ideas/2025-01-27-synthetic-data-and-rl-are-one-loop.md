@@ -14,7 +14,7 @@ kind: view
 
 # Filtering synthetic data is crude reinforcement learning
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-01-27-synthetic-data-and-rl-are-one-loop.md>
 
 Karpathy describes two kinds of learning, in children and in networks. Imitation (pretraining,
 supervised finetuning) copies a source. Trial and error (reinforcement learning) tries things

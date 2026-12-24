@@ -14,7 +14,7 @@ kind: practice
 
 # Invisible Unicode characters can smuggle data and prompts into an LLM
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-12-invisible-unicode-can-hide-prompts.md>
 
 Karpathy knew about look-alike characters such as a Latin "e" and a Cyrillic "е". He then
 pointed to a write-up showing that you can also hide any byte stream inside a single character

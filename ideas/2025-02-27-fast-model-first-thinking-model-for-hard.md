@@ -14,7 +14,7 @@ kind: practice
 
 # Try a fast model first, switch to a thinking model for hard problems
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md>
 
 Karpathy asks users to check which model answers them. Free tiers often use a smaller model that
 writes worse and makes up more. Bigger models cost the vendor more, so they sit behind paid tiers.

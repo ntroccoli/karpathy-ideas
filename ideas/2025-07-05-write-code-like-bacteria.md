@@ -14,7 +14,7 @@ kind: practice
 
 # Write small, modular, copy-paste code like bacteria do
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-07-05-write-code-like-bacteria.md>
 
 Karpathy compares two ways to organise code. Bacterial genomes are small, split into swappable
 groups, and self-contained, so genes pass between cells by copying. This makes bacteria fast to

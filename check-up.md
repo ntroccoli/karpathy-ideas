@@ -91,16 +91,21 @@ Each entry has every line:
 
 ```text
 N. <short title>
-   - He said (<date>): <what the summary part of the idea file says he said, in one or two sentences of your own>. [<idea title>](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>). <"It fits directly." or "Our reading: he said it about <what>; <what we add to it>.">
+   - He said (<date>): <what the summary part of the idea file says he said, in one or two sentences of your own>. [<idea title>](<the address in the idea file, copied>). <"It fits directly." or "Our reading: he said it about <what>; <what we add to it>.">
    - Here: <what this project does today, with the evidence>
    - Change: <the change, and where it lives>. Done when: <the check that proves it>
    - Costs you: <prompts, clicks, waiting, tokens>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
 ```
 
-"He said" holds only what the summary part of the file, the text under its title, says he said. The Apply
-steps of a file are ours: what comes from them goes after "Our reading:". Name no idea that you did not
-open. Quote no more than the quote in its file, and say "Anthropic period" where the idea is marked so.
+- **An idea is named only when the proposal would be different without it.** A fix that any careful
+  reviewer would propose has, in place of "He said": "None of his ideas speaks to this." It keeps its
+  number, its cost and its "do". "Worth trying" has no such entries.
+- "He said" holds only what the summary part of the file, the text under its title, says he said. The
+  Apply steps of a file are ours: what comes from them goes after "Our reading:".
+- **Copy the address of an idea from its file**, the line under its title; never type it. Name no idea
+  that you did not open. Quote no more than the quote in its file, and say "Anthropic period" where the
+  idea is marked so.
 
 Then:
 
@@ -110,6 +115,14 @@ Then:
 - One line on what is fine as it is.
 
 End with what the person can say: "apply the ones marked do", numbers, or "apply none".
+
+Two last acts before you send the report:
+
+- Ask each address in it once, for example `curl -s -o /dev/null -w "%{http_code}" <address>`. One that
+  does not answer 200 is wrong: copy it again from the file. Without web access, compare each address
+  with the line in its file.
+- Delete what you downloaded and any notes you saved. You have read what the next steps need, and the
+  person may never answer.
 
 ## 7. Apply what they chose
 
@@ -129,7 +142,7 @@ the change, run its check, report the result.
 ## 8. Finish, and leave nothing of ours behind
 
 - Report each check's result, and where the branch or the backup is.
-- Delete what you downloaded and any notes you saved.
+- Delete anything you downloaded again for these steps.
 - A project that has a record: [update it](checklist.md#the-record) after any answer, "apply none"
   included. A project without one gets none, unless the person asks. End with: "If you will run this
   again, I can keep a record in `docs/karpathy-ideas.md`."

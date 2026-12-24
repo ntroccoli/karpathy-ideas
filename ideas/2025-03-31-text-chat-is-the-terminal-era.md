@@ -14,7 +14,7 @@ kind: practice
 
 # Text chat is the terminal era; ask for visual output
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-31-text-chat-is-the-terminal-era.md>
 
 Karpathy says text chat is like the command terminal era of computing. A correct answer is closer
 to a custom web app made for each query: spatial, visual and interactive. Computing solved the

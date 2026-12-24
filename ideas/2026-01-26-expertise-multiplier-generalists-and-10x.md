@@ -14,7 +14,7 @@ kind: view
 
 # Expertise may matter more with agents, not less
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-26-expertise-multiplier-generalists-and-10x.md>
 
 Karpathy asks open questions about who gains from coding agents. The "10X engineer" ratio, the gap between the average and the best engineer, may grow a lot. Generalists may do better against specialists, since LLMs are strong at filling in details and weak at grand strategy. In a reply on 2026-02-25 he gave a firmer view: calling people "prompters" is a misunderstanding. Vibe coders now get somewhere, but at the top, deep technical expertise may multiply leverage even more than before.
 

@@ -14,7 +14,7 @@ kind: practice
 
 # Use an LLM to grade past predictions with hindsight
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-10-llm-hindsight-grading-hn.md>
 
 hn-time-capsule fetches the Hacker News front page from exactly ten years earlier, with each article
 and its comment tree. For each thread, an LLM writes what actually happened, names the most

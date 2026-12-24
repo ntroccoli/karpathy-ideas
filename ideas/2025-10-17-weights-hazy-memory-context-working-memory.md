@@ -14,7 +14,7 @@ kind: practice
 
 # Weights are a hazy memory; the context window is working memory
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-weights-hazy-memory-context-working-memory.md>
 
 Karpathy compares two kinds of knowledge in an LLM. What the model learned in training is
 compressed hard: trillions of tokens in a few billion weights. So it is only a hazy recollection,

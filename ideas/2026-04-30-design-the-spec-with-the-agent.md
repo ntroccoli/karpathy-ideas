@@ -14,7 +14,7 @@ kind: practice
 
 # Design a detailed spec with the agent, and own its top level
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-30-design-the-spec-with-the-agent.md>
 
 Asked which human skill gains value, Karpathy says people must be in charge of the spec and the
 plan. He finds plan mode useful but too narrow. The more general habit is to design a very

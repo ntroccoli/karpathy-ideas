@@ -14,7 +14,7 @@ kind: practice
 
 # Evaluate models by making them play each other
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-01-evaluate-models-by-making-them-play-games.md>
 
 Fixed evals saturate. Karpathy likes the idea of using games to compare LLMs head to head.
 When a model plays another intelligent player, the difficulty balances itself: a strong player

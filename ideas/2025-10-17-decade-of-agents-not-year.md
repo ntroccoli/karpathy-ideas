@@ -14,7 +14,7 @@ kind: view
 
 # This is the decade of agents, not the year of agents
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-decade-of-agents-not-year.md>
 
 Karpathy uses Claude and Codex daily and finds them impressive. But he says they do not yet work
 like an employee or intern you would hand work to. They are not smart enough, they cannot use a

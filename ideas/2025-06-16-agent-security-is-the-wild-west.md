@@ -14,7 +14,7 @@ kind: practice
 
 # Agent security is the wild west
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-16-agent-security-is-the-wild-west.md>
 
 Sharing Simon Willison's "lethal trifecta" (private data, untrusted content, outside communication), he compared today to early computing. Malicious prompts hidden in web data and tools play the role of viruses, and defences are weak. He pointed to the mature idea of kernel and user space: an agent should get a few specific action types, not the power to run any bash script. He wants to adopt agents early, but the risk holds him back. In a follow-up he said the risk is highest for local agents such as Cursor or Claude Code. Chat on a website is safer until you turn on connectors, which combine badly with memory.
 

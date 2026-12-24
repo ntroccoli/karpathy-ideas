@@ -14,7 +14,7 @@ kind: view
 
 # Building a web app is like assembling IKEA furniture; make it just work for AIs
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-27-web-app-stack-is-ikea-furniture.md>
 
 Karpathy, newer to modern web development, listed what a 2025 app needs: frontend and backend,
 hosting, a database, login, file storage, email, payments, background jobs, analytics,

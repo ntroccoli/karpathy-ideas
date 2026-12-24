@@ -14,7 +14,7 @@ kind: practice
 
 # Delegate long tasks to agents and make work legible to them
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-25-delegate-long-tasks-decompose-well.md>
 
 Karpathy says coding agents basically did not work before December 2025 and basically work since. He gives an example: one prompt told an agent to log in to a machine, set up a model server, build a web dashboard, test it, set up services and write a report. The agent worked about 30 minutes, solved its own problems and finished. He says the next prize is to climb the layers: set up orchestrators with tools, memory and instructions that manage several coding agents. Agents work best on well-specified tasks you can test. The skill is to split a task, hand off the parts that work and help at the edges. In replies he added: it is delegation, not magic. Be explicit, and make your system testable, observable and legible so agents can run longer without you.
 

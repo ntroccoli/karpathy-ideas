@@ -14,7 +14,7 @@ kind: practice
 
 # Put the answer first and spend effort when you write
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-25-answer-first-compute-at-creation-time.md>
 
 Karpathy praises a format that gets to the point first and then expands for those who want more.
 He calls it good and under-used, and says he gives the same advice for email: open with the

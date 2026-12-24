@@ -14,7 +14,7 @@ kind: view
 
 # People judge AI differently because they use different AI
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-09-ai-capability-gap-two-groups.md>
 
 Karpathy sees a growing gap in how people understand AI. One group tried a free or old model, saw
 silly errors and formed a view from that. Another pays for top agentic models and uses them in

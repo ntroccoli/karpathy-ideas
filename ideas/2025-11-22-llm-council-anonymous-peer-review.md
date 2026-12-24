@@ -14,7 +14,7 @@ kind: practice
 
 # Ask several models, then let them rank each other anonymously
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-22-llm-council-anonymous-peer-review.md>
 
 LLM Council is a local web app. You ask one question and it goes to several models through
 OpenRouter. Stage 1 collects the first opinions, shown in tabs. In stage 2, each model gets the

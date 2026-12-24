@@ -14,7 +14,7 @@ kind: practice
 
 # Start a new chat when the topic changes
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-fresh-chat-per-topic.md>
 
 A chat is one growing sequence of tokens. The model reads all of it each time it writes the next
 token. Karpathy treats this context window as the model's working memory. Old text that does not

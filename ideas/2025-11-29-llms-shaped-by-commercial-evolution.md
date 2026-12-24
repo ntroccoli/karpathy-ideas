@@ -14,7 +14,7 @@ kind: practice
 
 # LLMs are shaped by commercial evolution, not biological evolution
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-29-llms-shaped-by-commercial-evolution.md>
 
 Animal intelligence is one point in a large space of possible minds. Karpathy lists what shaped
 it: an embodied self, survival, power and status drives, heavy investment in social skills, and

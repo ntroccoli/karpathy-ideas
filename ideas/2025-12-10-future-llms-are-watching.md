@@ -14,7 +14,7 @@ kind: view
 
 # Future LLMs will read everything we do today
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-10-future-llms-are-watching.md>
 
 While he graded old Hacker News threads, Karpathy noted a side effect. If analysing a past
 discussion costs a few cents, then everything we write or do in public can be read in detail

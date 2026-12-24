@@ -14,7 +14,7 @@ kind: practice
 
 # Open agent swarms fit work that is costly to find and cheap to verify
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-untrusted-workers-cheap-to-verify.md>
 
 Karpathy sketches a way for unknown workers on the internet to help improve a model. A worker
 runs many experiments and proposes a commit. Trusted machines then verify that the commit really

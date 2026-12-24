@@ -14,7 +14,7 @@ kind: view
 
 # LLM simulators are the tractable form of brain upload
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-10-llm-simulators-as-brain-upload.md>
 
 Science fiction about brain upload needs exotic technology, such as scanning and simulating a
 brain. Karpathy says a lossy, approximate version will arrive much sooner through LLM simulators

@@ -14,7 +14,7 @@ kind: practice
 
 # Any metric that is cheap to evaluate can be autoresearched
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-09-autoresearch-gains-transfer.md>
 
 Karpathy left an agent tuning a depth-12 model for about two days. It tried roughly 700 changes
 and kept about 20. All of them added up, and they carried over to a depth-24 model. The time to

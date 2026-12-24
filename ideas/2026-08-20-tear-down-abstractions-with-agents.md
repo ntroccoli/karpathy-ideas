@@ -14,7 +14,7 @@ kind: practice
 
 # Agents make old software abstractions optional
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-08-20-tear-down-abstractions-with-agents.md>
 
 Someone wrote model code as one compilable forward-and-backward function, with no autograd.
 Karpathy agrees with the direction. Many abstractions were built for a world where industry had

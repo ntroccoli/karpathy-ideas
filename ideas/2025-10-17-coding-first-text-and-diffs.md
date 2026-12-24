@@ -14,7 +14,7 @@ kind: view
 
 # Coding came first because it is text with diff tools
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-coding-first-text-and-diffs.md>
 
 Dwarkesh asks why a general AI mostly earns money from coding. Karpathy says code is the perfect
 first use. It is text, models are trained on lots of text, and the world already has tools for code:

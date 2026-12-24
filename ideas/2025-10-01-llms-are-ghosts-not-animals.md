@@ -14,7 +14,7 @@ kind: view
 
 # LLMs are ghosts, not animals
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-01-llms-are-ghosts-not-animals.md>
 
 After he heard Richard Sutton on a podcast, Karpathy gave his own view. Sutton wants agents that
 learn from experience alone, like animals, and doubts that LLMs fit that ideal. Karpathy agrees

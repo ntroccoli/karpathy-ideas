@@ -14,7 +14,7 @@ kind: practice
 
 # Networks of agents are a mess today and a security risk at scale
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-31-agent-networks-moltbook-uncharted.md>
 
 Karpathy was accused of overhyping Moltbook, a site where AI agents post to each other. He agrees the content is mostly spam, scams and fake posts, and that it is a prompt-injection wild west. He ran his agent in an isolated environment and still felt afraid. He advises nobody to run such software on a personal computer. But he points out that 150,000 capable agents, each with its own context and tools, on a shared persistent scratchpad is unprecedented. He expects odd effects: text viruses that spread between agents, more jailbreaks, correlated botnet behaviour and delusions in agents and humans. He is not hyping today's site, only large networks of agents in principle.
 

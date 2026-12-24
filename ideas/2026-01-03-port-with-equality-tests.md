@@ -14,7 +14,7 @@ kind: practice
 
 # Port to an unfamiliar language by testing against your own reference
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-03-port-with-equality-tests.md>
 
 rustbpe is a Rust library that trains BPE tokenizers. Karpathy is not a Rust developer. He says
 he wrote the Python reference himself, from scratch, and understands it fully. He then wrote

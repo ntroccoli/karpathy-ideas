@@ -14,7 +14,7 @@ kind: practice
 
 # Break the shared LLM house voice with a style guide
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-10-06-all-llms-sound-the-same.md>
 
 Karpathy is puzzled that all LLMs sound alike. They overuse lists and words like multifaceted, they offer help too often, and their answers have the same length. In 2024 he was not fully sure why. Our reading: you can change it with explicit instructions on length, format and tone.
 

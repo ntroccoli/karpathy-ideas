@@ -14,7 +14,7 @@ kind: practice
 
 # Arrange your work so that it needs almost no action from you
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-28-aggressively-jit-your-work.md>
 
 Karpathy gave a short rule: aggressively JIT your work. The task at hand matters only a little. What
 matters more is how you could have added almost no latency and taken almost no actions yourself. He

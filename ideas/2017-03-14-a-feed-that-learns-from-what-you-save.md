@@ -14,7 +14,7 @@ kind: practice
 
 # Have a feed that learns from what you save
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2017-03-14-a-feed-that-learns-from-what-you-save.md>
 
 Too many research papers appear for one person to follow, so Karpathy made a site that sorts them. You save the
 papers that matter to you. The site compares the words of every new paper with the words of your saved

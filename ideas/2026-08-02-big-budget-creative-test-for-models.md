@@ -14,7 +14,7 @@ kind: practice
 
 # Test frontier models with a large creative job
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-08-02-big-budget-creative-test-for-models.md>
 
 Karpathy says simple tests such as a pelican riding a bicycle are no longer enough. His
 extension: give the model the opening paragraph of The Lord of the Rings, a budget of one million

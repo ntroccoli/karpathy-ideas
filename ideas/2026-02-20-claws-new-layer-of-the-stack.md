@@ -14,7 +14,7 @@ kind: practice
 
 # Claws are a new layer on top of LLM agents
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-02-20-claws-new-layer-of-the-stack.md>
 
 Karpathy bought a Mac mini to try "claws": persistent personal agents that handle orchestration, scheduling, context, tool calls and memory. Agents were a layer on LLMs, he says, and claws are a layer on agents. He is wary of OpenClaw: giving private data and keys to a 400,000-line vibe-coded project under attack is unappealing, with reports of exposed instances, RCE bugs and poisoned skills. He likes smaller ones such as NanoClaw (about 4000 lines in the core, runs in containers). Such code fits in a human head and in an agent context, so it is easier to audit. He prefers local hosting for tinkering and home devices.
 

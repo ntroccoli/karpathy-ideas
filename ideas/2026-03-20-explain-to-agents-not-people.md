@@ -14,7 +14,7 @@ kind: practice
 
 # Explain things to agents, and let agents teach people
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-20-explain-to-agents-not-people.md>
 
 Karpathy boiled GPT training down to about 200 lines of Python, called microGPT. He started a
 video guide, then stopped. The code is so short that anyone can ask an agent to explain it in

@@ -14,7 +14,7 @@ kind: practice
 
 # Go through your own digital safety, from basic to rare
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-03-17-a-safety-check-of-your-digital-life.md>
 
 Karpathy wrote down how he protects his accounts, his computer and his privacy. The order goes
 from the basic to the rare. First come a different password for every site, kept in a password manager, and

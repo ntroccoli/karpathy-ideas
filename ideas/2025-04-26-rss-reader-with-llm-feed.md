@@ -14,7 +14,7 @@ kind: practice
 
 # Go back to RSS, with a feed you control
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-04-26-rss-reader-with-llm-feed.md>
 
 Karpathy wants to go back to RSS because it is open and you own your content. In April 2025 he
 found RSS readers too raw and proposed a better one: a feed that fades instead of an inbox that

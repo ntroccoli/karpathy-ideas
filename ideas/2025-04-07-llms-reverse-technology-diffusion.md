@@ -14,7 +14,7 @@ kind: view
 
 # LLMs reverse the usual path of technology diffusion
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-04-07-llms-reverse-technology-diffusion.md>
 
 Electricity, computers, flight and the internet all reached the military and large firms before
 they reached individuals. LLMs went the other way. ChatGPT reached hundreds of millions of

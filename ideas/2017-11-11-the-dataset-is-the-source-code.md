@@ -14,7 +14,7 @@ kind: practice
 
 # In Software 2.0 the dataset is the source code
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2017-11-11-the-dataset-is-the-source-code.md>
 
 This is the essay that named Software 2.0. A programmer of classic software picks one exact program,
 line by line. In Software 2.0 you say what a good program must do, give a rough structure, and let

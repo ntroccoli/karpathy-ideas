@@ -14,7 +14,7 @@ kind: view
 
 # AI will blend into the same 2% growth curve
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-agi-blends-into-gdp-growth.md>
 
 Karpathy sees AI as an extension of computing and automation. He looked for AI in GDP data and
 could not find a jump, just as computers and phones leave no visible step. Technology spreads

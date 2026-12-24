@@ -14,7 +14,7 @@ kind: practice
 
 # Approve the course first, then let the AI teach it
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-17-approve-the-course-before-the-ai-teaches-it.md>
 
 Karpathy does not believe in telling a chat to teach you physics: the model loses its way. He splits the job in
 two. One app helps a teacher to make the course. Another takes the student through it. Between

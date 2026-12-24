@@ -14,7 +14,7 @@ kind: practice
 
 # Ask the model for a conceptual diagram of what you read
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-02-27-ask-for-a-diagram-of-what-you-read.md>
 
 Karpathy likes to see the layout of an argument. After he loads a chapter, he asks for a
 conceptual diagram of the whole chapter. The model often writes Mermaid code, and the app draws it

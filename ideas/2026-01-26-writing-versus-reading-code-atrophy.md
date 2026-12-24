@@ -14,7 +14,7 @@ kind: view
 
 # Writing code can atrophy while reading code stays strong
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-26-writing-versus-reading-code-atrophy.md>
 
 Karpathy notices that his ability to write code by hand is slowly fading because agents write most of it. He argues that generating code and judging code are different skills. Many small syntax details matter for writing, but you can review code well without remembering them. A related risk came from a reply he praised: "comprehension debt". When an agent produces something that seems to work, it is tempting to move on without understanding it. Our reading: review keeps the skill that matters, but only if you actually read and understand the result.
 

@@ -14,7 +14,7 @@ kind: practice
 
 # Make memory and compaction tools that RL trains
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-05-memory-as-rl-tools.md>
 
 Karpathy guesses that the current paradigm can go far on long-term memory. Today's compaction and
 memory features are early and bolted on. They can become "memory operations" that the model calls

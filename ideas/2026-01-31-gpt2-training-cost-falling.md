@@ -14,7 +14,7 @@ kind: practice
 
 # The cost to train a GPT-2 level model falls about 2.5X per year
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-31-gpt2-training-cost-falling.md>
 
 Karpathy reproduced GPT-2 level quality (CORE score) in nanochat on one 8xH100 node in about 3 hours for about 73 dollars. OpenAI paid about 43,000 dollars in 2019. That is a 600X drop in 7 years, about 2.5X per year, and he thinks it is an underestimate. Big gains came from Flash Attention 3, the Muon optimizer, gated residual and skip connections, and value embeddings, plus many small changes. He added a "time to GPT-2" leaderboard. Days later fp8 cut the time to 2.91 hours, with a lesson: fp8 gave much less than the 2X on paper because of overhead.
 

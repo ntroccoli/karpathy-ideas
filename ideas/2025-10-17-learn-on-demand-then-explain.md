@@ -14,7 +14,7 @@ kind: practice
 
 # Learn on demand through projects, then explain it to others
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-learn-on-demand-then-explain.md>
 
 Asked for study tips, Karpathy gives two. First, learn depth-first and on demand: pick a project
 with a reward and learn what it needs. Mix this with breadth-first study, the "trust me, you will

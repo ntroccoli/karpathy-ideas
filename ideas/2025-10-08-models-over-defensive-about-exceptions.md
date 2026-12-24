@@ -14,7 +14,7 @@ kind: practice
 
 # Models write over-defensive error handling
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-08-models-over-defensive-about-exceptions.md>
 
 Karpathy jokes that models are terrified of exceptions, as if RL had taught them to fear errors
 above all. Over-defensive code hides real failures: the program keeps going with wrong data. In a

@@ -14,7 +14,7 @@ kind: practice
 
 # LLM memory over-uses old facts about you
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-25-memory-personalization-overreach.md>
 
 Karpathy sees a common flaw in personalisation across all LLMs he uses. One question from months
 ago can come back again and again, as if it were a deep interest. The model tries too hard. He

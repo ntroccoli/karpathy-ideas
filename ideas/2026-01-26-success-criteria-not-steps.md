@@ -14,7 +14,7 @@ kind: practice
 
 # Give agents success criteria, not steps
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-26-success-criteria-not-steps.md>
 
 LLM agents are very good at looping until they meet a specific goal. Karpathy finds most of the
 leverage there. So change from imperative instructions to declarative ones: say what "done"

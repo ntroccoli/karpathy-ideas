@@ -14,7 +14,7 @@ kind: practice
 
 # Write boring code with NASA-style rules
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-04-06-write-boring-code-with-nasa-style-rules.md>
 
 Asked for a better language than C, he said C gives too much rope. He would move toward an ideal by subtracting features. His best pointer is the NASA requirements for C code. They remove what is too exotic, too clever or too fancy, and each line does one thing. His test for a banned feature: it lets you impress friends with esoteric knowledge, or it makes a reader ask what a snippet will print.
 

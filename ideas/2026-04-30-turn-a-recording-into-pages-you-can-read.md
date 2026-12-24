@@ -14,7 +14,7 @@ kind: practice
 
 # Turn a talk or recording into pages you can read
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-04-30-turn-a-recording-into-pages-you-can-read.md>
 
 The machine transcript of a talk is hard to read. For his talk at Sequoia in 2026 Karpathy tried this. First
 the model read everything he had written lately on his blog and on X. Then it read the transcript and wrote

@@ -14,7 +14,7 @@ kind: view
 
 # A small cognitive core that reasons and looks facts up
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-27-the-llm-cognitive-core.md>
 
 Karpathy sketches a "cognitive core": an always-on model of a few billion parameters on every
 computer. It is multimodal, has dials for capability and reasoning, uses tools freely,

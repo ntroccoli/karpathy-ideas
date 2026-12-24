@@ -14,7 +14,7 @@ kind: practice
 
 # Say what number you expect before you run it
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2024-06-09-say-what-you-expect-before-you-run-it.md>
 
 In a four-hour video Karpathy rebuilds GPT-2 from an empty file. The way he works is as useful as the
 code. Before a run he says what he expects and why. A random model should score a loss near 10.8,

@@ -14,7 +14,7 @@ kind: practice
 
 # A demo is the first nine; each next nine costs the same work
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-17-demo-to-product-gap-march-of-nines.md>
 
 In 2013 Karpathy rode in a self-driving car for about 30 minutes with no problem. He thought the
 problem was nearly solved. Twelve years later it still is not, at scale. His lesson is a large gap

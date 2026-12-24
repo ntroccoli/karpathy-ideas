@@ -14,7 +14,7 @@ kind: practice
 
 # Read a few cases in depth, not only dashboards
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-07-14-study-a-few-cases-not-dashboards.md>
 
 Karpathy says he learns more from a detailed look at a few random examples than from dashboards
 of statistics over every example. Both views are useful. The aggregate view, he says, is far

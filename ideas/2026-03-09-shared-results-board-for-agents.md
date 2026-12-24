@@ -14,7 +14,7 @@ kind: practice
 
 # Give parallel agents one shared results board, failures included
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-09-shared-results-board-for-agents.md>
 
 A branch of autoresearch holds a draft brief for many agents that work on one goal without a manager.
 It separates two kinds of memory. A message board gets every result, also discards and crashes, in

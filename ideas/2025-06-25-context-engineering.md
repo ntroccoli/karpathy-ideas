@@ -14,7 +14,7 @@ kind: practice
 
 # Context engineering, not prompt engineering
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-25-context-engineering.md>
 
 Karpathy supports the term context engineering over prompt engineering. In an industrial LLM app,
 the job is to fill the context window with the right information for the next step. That covers

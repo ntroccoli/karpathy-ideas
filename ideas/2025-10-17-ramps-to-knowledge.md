@@ -14,7 +14,7 @@ kind: practice
 
 # Teach by building ramps to knowledge
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-10-17-ramps-to-knowledge.md>
 
 Karpathy treats education as a technical task: build ramps so that each idea depends only on
 earlier ones. His method comes from physics. Find the first-order term, the simplest thing that

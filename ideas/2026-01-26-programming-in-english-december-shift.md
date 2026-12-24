@@ -14,7 +14,7 @@ kind: practice
 
 # Programming moved to English in December 2025
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-26-programming-in-english-december-shift.md>
 
 Karpathy reports a fast change in his own work. In November 2025 about 80% of his coding was
 manual with autocomplete. In December about 80% was agent coding with edits on top. He calls it

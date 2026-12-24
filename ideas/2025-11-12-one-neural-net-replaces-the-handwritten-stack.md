@@ -14,7 +14,7 @@ kind: view
 
 # One big neural net can replace a hand-written stack, if data and compute scale
 
-*Unofficial summary in our words.*
+*Unofficial summary in our words.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-11-12-one-neural-net-replaces-the-handwritten-stack.md>
 
 After a test drive of a new Tesla, Karpathy describes what he sees as the full Software 1.0 to Software 2.0 rewrite. Long streams of sensor data (video, maps, motion, audio, about 30 seconds) go into one large network, and steering and acceleration come out. This scales with data from millions of cars and with chip compute. It does not depend on an engineer's clever special-case module, which has unclear memory and runtime behaviour at test time. He adds that the same general parts (world reconstruction, simulators that dream dynamics, RL) make a car one kind of robot. He still sees a long march of 9s: single drives no longer show faults, so problems must be mined from the fleet.
 

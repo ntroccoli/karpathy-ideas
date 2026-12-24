@@ -58,7 +58,7 @@ kind: practice
 
 # Give agents success criteria, not steps
 
-*Unofficial summary in our words; the Apply steps are ours, not his.*
+*Unofficial summary in our words; the Apply steps are ours, not his.* This page: <https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-01-26-success-criteria-not-steps.md>
 
 Summary in our own words, 40 to 150 words.
 
@@ -82,8 +82,10 @@ Field rules:
 - `also`: other URLs that carry the same idea, as an inline list `[url1, url2]` or `[]`.
 - `themes`: one to three slugs from the list below. Do not invent new themes; propose one in an
   issue instead.
-- The line under the title stands in every file, exactly as above; a file without Apply steps has
-  "*Unofficial summary in our words.*". `validate.mjs` checks it, and `llms-full.txt` leaves it out.
+- The line under the title stands in every file, exactly as above, and ends with the address of the
+  file itself: an agent that cites an idea copies the address from there and never types it. A file
+  without Apply steps has "*Unofficial summary in our words.*" before the address. `validate.mjs` checks
+  the line, and `llms-full.txt` leaves it out.
 - `summary`: one sentence, at most 160 characters. It appears in `index.md`.
 - `status`: `current` or `superseded`. When `superseded`, `superseded_by` is the file name of the
   newer idea (without folder), and the newer idea's Context links back.
