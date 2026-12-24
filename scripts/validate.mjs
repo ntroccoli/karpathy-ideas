@@ -3,7 +3,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { IDEAS_DIR, THEMES, SOURCES, STATUSES, KINDS, REQUIRED, loadIdeas } from './lib.mjs';
+import { IDEAS_DIR, RAW_BASE, THEMES, WAYS, SOURCES, STATUSES, KINDS, REQUIRED, loadIdeas } from './lib.mjs';
 
 const errors = [];
 const ideas = loadIdeas();
@@ -82,6 +82,23 @@ for (const { file, meta, body, error } of ideas) {
   const { readFileSync } = await import('node:fs');
   const { checkProvenance } = await import('./check-provenance.mjs');
   for (const p of checkProvenance(readFileSync(join(IDEAS_DIR, '..', 'checklist.md'), 'utf8'))) err('checklist.md', p);
+}
+
+// The ways in: the same names in each file, and every full link to a file of ours leads to one (the
+// link checker skips raw.githubusercontent.com, where a renamed idea would go unseen).
+{
+  const { readFileSync } = await import('node:fs');
+  const text = (f) => readFileSync(join(IDEAS_DIR, '..', f), 'utf8');
+  for (const f of ['README.md', 'checklist.md', 'AGENTS.md']) {
+    const t = text(f).toLowerCase().replace(/\s+/g, ' ');
+    for (const [name] of WAYS) if (!t.includes(name.toLowerCase())) err(f, `does not name the way "${name}"`);
+  }
+  for (const f of ['README.md', 'checklist.md', 'corrections.md', 'llms.txt', 'docs/review.md', 'docs/field-reports.md', 'skills/ideas/SKILL.md', 'skills/review/SKILL.md']) {
+    for (const m of text(f).split(RAW_BASE + '/').slice(1)) {
+      const target = m.match(/^[\w./-]*/)[0].replace(/\.$/, '');
+      if (target && !existsSync(join(IDEAS_DIR, '..', target))) err(f, `links to ${target}, which does not exist`);
+    }
+  }
 }
 
 if (errors.length) {

@@ -1,0 +1,12 @@
+{
+  "name": "karpathy-ideas",
+  "description": "Unofficial, curated notes on Andrej Karpathy's public ideas about LLMs and agents.",
+  "owner": { "name": "Nelson Troccoli Jr" },
+  "plugins": [
+    {
+      "name": "karpathy-ideas",
+      "source": "./",
+      "description": "The ideas that fit the task at hand, or a review of a whole project. Unofficial."
+    }
+  ]
+}

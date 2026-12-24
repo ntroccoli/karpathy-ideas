@@ -3,7 +3,7 @@
 //        node scripts/build.mjs --check  exit 1 if any generated file is out of date
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, RAW_BASE, THEMES, loadIdeas } from './lib.mjs';
+import { ROOT, RAW_BASE, THEMES, WAYS, loadIdeas, skillSection } from './lib.mjs';
 
 const check = process.argv.includes('--check');
 const ideas = loadIdeas().filter(i => !i.error);
@@ -27,7 +27,7 @@ const section = (list, kind, heading, note) => {
 };
 
 // Explains the "(Anthropic period)" flag wherever it appears.
-const ANTHROPIC_NOTE = '*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://x.com/karpathy/status/2056753169888334312), and about Claude or Anthropic. Weigh these with that in mind.';
+const ANTHROPIC_NOTE = '*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.';
 
 // Idea files link to each other by bare file name; in one combined file these must be full URLs.
 const absoluteLinks = (text) => text.replace(/\]\((?!https?:)([^)\s]+\.md)\)/g, (_, rel) =>
@@ -98,30 +98,29 @@ out['llms.txt'] = [
   '',
   ANTHROPIC_NOTE,
   '',
-  '## Applying the ideas to a project',
+  '## Three ways to use it',
   '',
-  `To review a whole project, use the [project checklist](${RAW_BASE}/checklist.md), not the themes: 17 questions about agent setup and token use, how the project is built, and the product. Each item gives his idea with the link, what it looks like in a project, questions to ask with what to measure, and the trade-offs his ideas name; proposals are options for the project's owner. Measure each question first (where it says "Ask"), then open only the linked ideas that point to a gap.`,
+  ...WAYS.map(([name, text], n) => `${n + 1}. **${name}.** ${text}`),
   '',
-  `Read the files from disk, not through a web-fetch tool. Download them with \`curl\` (for example \`curl -sLO ${RAW_BASE}/checklist.md\`) or \`git clone https://github.com/ntroccoli/karpathy-ideas\` into a temporary folder outside the project: this file, checklist.md, corrections.md, log.md and any idea file you open. A web-fetch tool may hand you a smaller model's summary instead of the text (Anthropic calls Claude Code's WebFetch "lossy by design": https://code.claude.com/docs/en/tools-reference#webfetch-tool-behavior). Delete the folder when the work with it is done.`,
+  'The request decides the way. "Review this project", "study this project" or a request to apply the ideas to a project means way 2.',
   '',
-  'First look for the project\'s record: `docs/karpathy-ideas.md`, or the record file the last review named. It decides the path:',
+  `Read the files from disk, not through a web-fetch tool, which may hand you a smaller model's summary instead of the text. Download each file you need with \`curl\` (for example \`curl -sLO ${RAW_BASE}/checklist.md\`), or \`git clone https://github.com/ntroccoli/karpathy-ideas\`, into a temporary folder outside the project. Delete the folder when the work is done. Paths like \`themes/\` and \`ideas/\` below, and relative links inside the files, are under ${RAW_BASE}/.`,
   '',
-  `- **No record: a first review.** Measure every checklist question; do not judge from memory. Write numbered proposals in the report format (step 4 of the checklist's "How to run this checklist"), and change nothing.`,
-  `- **A record: a revisit.** Read [corrections.md](${RAW_BASE}/corrections.md) first (errors in what this collection told projects to do, and how to repair them), then the [log.md](${RAW_BASE}/log.md) entries newer than the one the record names. Re-check the recorded items, re-measure what the checklist's "On a revisit" names, and propose only what is new, earlier "later" items and items that stopped holding. A skipped or declined proposal is closed: raise it again only for a new idea or a changed measurement, and say which.`,
+  '## 1. A task at hand',
   '',
-  `Either way, say in one line which path you took and why, and change nothing until the user chooses. The record is written when they do (the checklist's step 8). Whoever ran the review between 2026-11-09 and 2026-11-15 should run the review prompt again: because a record exists, it does the revisit ([correction C1](${RAW_BASE}/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).`,
+  skillSection('ideas', 'A task at hand'),
   '',
-  `No warranty: the ideas, the checklist and its steps are provided as they are. Show the user every proposal and wait for their choice before changing anything, suggest a branch or a backup first, apply one proposal at a time and stop at the first failing check, and remember the maintainer is not liable for what applying them changes.`,
+  '## 2. A project review: applying the ideas to a project',
   '',
-  '## For a single task: how to read this cheaply',
+  skillSection('review', 'A project review'),
   '',
-  'Use the themes when you need ideas for one task (a prompt, a workflow, a tool), not a project review.',
+  `The files: [checklist.md](${RAW_BASE}/checklist.md), [corrections.md](${RAW_BASE}/corrections.md), [log.md](${RAW_BASE}/log.md). A review from 2026-11-09 to 2026-11-15 is worth running again: it repairs what old size limits of ours cut ([C1](${RAW_BASE}/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).`,
   '',
-  '1. Pick the 2-3 themes below that match your task and read only those theme pages (one line per idea). Each page lists practices (ways of working) first, then views (his opinions and explanations); for a task, the practices are usually enough. Read the full index only if you need everything.',
-  '2. Open only the idea files you will use. Each is short: YAML front matter (title, date, url, kind, summary, themes, status and the other fields), then a `# Title` heading, a summary paragraph with no heading of its own, `## In his words` (optional, one short quote), `## Apply` (steps; views may have none) and `## Context`.',
-  '3. If you can delegate, let a smaller, cheaper model or subagent do steps 1-2 and return a shortlist of idea links with one line each on why they fit. The main model then reads only the shortlisted files. This saves cost and keeps the main context clean.',
+  'No warranty: the ideas, the checklist and its steps are provided as they are, and the maintainer is not liable for what applying them changes.',
   '',
-  `Relative links inside these files resolve against ${RAW_BASE}/ (for example \`../ideas/x.md\` in a theme page is ${RAW_BASE}/ideas/x.md).`,
+  '## 3. Browse or ask',
+  '',
+  skillSection('ideas', 'Browse or ask'),
   '',
   '## Themes',
   '',

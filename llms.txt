@@ -4,32 +4,59 @@
 
 Not affiliated with or endorsed by Andrej Karpathy. Prefer ideas with `status: current`; superseded ideas link to his newer view. Quotes belong to their author: link to the source instead of reproducing more text.
 
-*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://x.com/karpathy/status/2056753169888334312), and about Claude or Anthropic. Weigh these with that in mind.
+*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
-## Applying the ideas to a project
+## Three ways to use it
 
-To review a whole project, use the [project checklist](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md), not the themes: 17 questions about agent setup and token use, how the project is built, and the product. Each item gives his idea with the link, what it looks like in a project, questions to ask with what to measure, and the trade-offs his ideas name; proposals are options for the project's owner. Measure each question first (where it says "Ask"), then open only the linked ideas that point to a gap.
+1. **A task at hand.** "I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".
+2. **A project review.** The agent asks you three questions, reads recent sessions, measures, and proposes changes with their cost. You choose; nothing changes without your yes.
+3. **Browse or ask.** Read the ideas by theme or newest first, or ask what he said about something.
 
-Read the files from disk, not through a web-fetch tool. Download them with `curl` (for example `curl -sLO https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md`) or `git clone https://github.com/ntroccoli/karpathy-ideas` into a temporary folder outside the project: this file, checklist.md, corrections.md, log.md and any idea file you open. A web-fetch tool may hand you a smaller model's summary instead of the text (Anthropic calls Claude Code's WebFetch "lossy by design": https://code.claude.com/docs/en/tools-reference#webfetch-tool-behavior). Delete the folder when the work with it is done.
+The request decides the way. "Review this project", "study this project" or a request to apply the ideas to a project means way 2.
 
-First look for the project's record: `docs/karpathy-ideas.md`, or the record file the last review named. It decides the path:
+Read the files from disk, not through a web-fetch tool, which may hand you a smaller model's summary instead of the text. Download each file you need with `curl` (for example `curl -sLO https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md`), or `git clone https://github.com/ntroccoli/karpathy-ideas`, into a temporary folder outside the project. Delete the folder when the work is done. Paths like `themes/` and `ideas/` below, and relative links inside the files, are under https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/.
 
-- **No record: a first review.** Measure every checklist question; do not judge from memory. Write numbered proposals in the report format (step 4 of the checklist's "How to run this checklist"), and change nothing.
-- **A record: a revisit.** Read [corrections.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md) first (errors in what this collection told projects to do, and how to repair them), then the [log.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md) entries newer than the one the record names. Re-check the recorded items, re-measure what the checklist's "On a revisit" names, and propose only what is new, earlier "later" items and items that stopped holding. A skipped or declined proposal is closed: raise it again only for a new idea or a changed measurement, and say which.
+## 1. A task at hand
 
-Either way, say in one line which path you took and why, and change nothing until the user chooses. The record is written when they do (the checklist's step 8). Whoever ran the review between 2026-11-09 and 2026-11-15 should run the review prompt again: because a record exists, it does the revisit ([correction C1](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).
+1. Read the plan, brief, prompt or review the user has for the task. Without one, the plan is what
+   the user wrote in the request.
+2. Read the two or three pages in `themes/` that match the task: one line per idea, practices first.
+   Then open only the idea files that may fit. A cheaper model or a subagent can do this step and
+   return a shortlist.
+3. Keep an idea only when it changes something concrete in this task: a step, a check, a limit, a
+   sentence. Drop an idea that the plan already follows, and one that would fit any task.
+4. When nothing is left, say "none fits" and stop. That is a good answer: do not stretch an idea.
+5. Otherwise show each idea that fits: its title with a link
+   (`https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>`), the exact text to add or
+   change and where, and what speaks against it here. Name only ideas that have a file, and mark what
+   goes further than the idea as yours.
+6. Change nothing until the user says yes. Then write the chosen texts into that plan, brief, prompt
+   or review, and nowhere else; without a file, give the text to paste. Write no record, and do not
+   audit the rest of the project.
 
-No warranty: the ideas, the checklist and its steps are provided as they are. Show the user every proposal and wait for their choice before changing anything, suggest a branch or a backup first, apply one proposal at a time and stop at the first failing check, and remember the maintainer is not liable for what applying them changes.
+## 2. A project review: applying the ideas to a project
 
-## For a single task: how to read this cheaply
+1. Read `checklist.md` in full. Its last part, "How to run this checklist", is the procedure: follow
+   it.
+2. It first looks for the project's record, `docs/karpathy-ideas.md`. No record means a first review.
+   A record means a revisit, which reads `corrections.md` and the newer entries of `log.md` first. Say
+   in one line which path you took and why.
+3. It asks the user three short questions, then reads, measures and proposes. Change nothing until
+   the user chooses.
 
-Use the themes when you need ideas for one task (a prompt, a workflow, a tool), not a project review.
+The files: [checklist.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md), [corrections.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md), [log.md](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/log.md). A review from 2026-11-09 to 2026-11-15 is worth running again: it repairs what old size limits of ours cut ([C1](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).
 
-1. Pick the 2-3 themes below that match your task and read only those theme pages (one line per idea). Each page lists practices (ways of working) first, then views (his opinions and explanations); for a task, the practices are usually enough. Read the full index only if you need everything.
-2. Open only the idea files you will use. Each is short: YAML front matter (title, date, url, kind, summary, themes, status and the other fields), then a `# Title` heading, a summary paragraph with no heading of its own, `## In his words` (optional, one short quote), `## Apply` (steps; views may have none) and `## Context`.
-3. If you can delegate, let a smaller, cheaper model or subagent do steps 1-2 and return a shortlist of idea links with one line each on why they fit. The main model then reads only the shortlisted files. This saves cost and keeps the main context clean.
+No warranty: the ideas, the checklist and its steps are provided as they are, and the maintainer is not liable for what applying them changes.
 
-Relative links inside these files resolve against https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ (for example `../ideas/x.md` in a theme page is https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/x.md).
+## 3. Browse or ask
+
+1. Read the matching pages in `themes/`, or `index.md` for every idea, newest first. Then open the
+   idea files you will use.
+2. Answer in your own words, with the date and the source link of each idea. Quote no more than the
+   quote in the file. Say so when the collection holds nothing on the question.
+3. Prefer `status: current`; a superseded idea names his newer view in `superseded_by`. "Anthropic
+   period" marks ideas about Claude or Anthropic from after he joined the company: say so when you
+   use one.
 
 ## Themes
 

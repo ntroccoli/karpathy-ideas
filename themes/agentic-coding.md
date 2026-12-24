@@ -6,7 +6,7 @@ Coding with agents: workflows, IDEs, review, vibe coding vs agentic engineering.
 
 60 ideas, newest first.
 
-*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://x.com/karpathy/status/2056753169888334312), and about Claude or Anthropic. Weigh these with that in mind.
+*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 ## Practices
 

@@ -22,6 +22,23 @@ export const THEMES = {
   'ai-progress': 'Views on the field, timelines, society, jobs.',
 };
 
+// The three ways to use the collection, in the same words everywhere: build.mjs writes them into
+// llms.txt, validate.mjs checks README.md, checklist.md and AGENTS.md for the names.
+export const WAYS = [
+  ['A task at hand', '"I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".'],
+  ['A project review', 'The agent asks you three questions, reads recent sessions, measures, and proposes changes with their cost. You choose; nothing changes without your yes.'],
+  ['Browse or ask', 'Read the ideas by theme or newest first, or ask what he said about something.'],
+];
+
+// A "## <heading>" section of a skill file, without its heading. The skills hold the steps of each
+// way; llms.txt repeats them for agents without the plugin.
+export function skillSection(skill, heading) {
+  const text = readFileSync(join(ROOT, 'skills', skill, 'SKILL.md'), 'utf8').replace(/\r\n/g, '\n');
+  const parts = text.split(/^## /m).filter(p => p.startsWith(heading + '\n'));
+  if (parts.length !== 1) throw new Error(`skills/${skill}/SKILL.md needs one "## ${heading}" section`);
+  return parts[0].slice(heading.length).trim();
+}
+
 export const SOURCES = ['x', 'blog', 'github', 'talk', 'hn'];
 export const STATUSES = ['current', 'superseded'];
 export const KINDS = ['practice', 'view'];

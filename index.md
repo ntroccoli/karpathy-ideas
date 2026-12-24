@@ -5,7 +5,7 @@
 205 ideas, newest first. Latest source date: 2026-11-27.
 Each line: date · title — one-line summary. Browse by topic in [themes/](themes/).
 
-*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://x.com/karpathy/status/2056753169888334312), and about Claude or Anthropic. Weigh these with that in mind.
+*(Anthropic period)*: dated 2026-05-19 or later, after he [joined Anthropic](https://en.wikipedia.org/wiki/Andrej_Karpathy), and about Claude or Anthropic. Weigh these with that in mind.
 
 - 2026-11-27 · [A whole country as a digital twin](ideas/2026-11-27-a-country-as-a-digital-twin.md) — Commenting on others' country maps, he says he is drawn to digital twins, live software models of real systems, at the scale of a country. *(view)*
 - 2026-11-26 · [Let an agent turn public data into a game map you can browse](ideas/2026-11-26-turn-public-data-into-a-game-map.md) — An agent can join dozens of public datasets on one grid and show them in a game's terms, which makes dry statistics fun to explore. *(Anthropic period)*

@@ -1,0 +1,11 @@
+{
+  "name": "karpathy-ideas",
+  "displayName": "Karpathy Ideas (unofficial)",
+  "version": "2026.12.1",
+  "description": "Unofficial notes on Andrej Karpathy's public ideas about LLMs and agents, applied to the task at hand or to a whole project. Not affiliated with or endorsed by him.",
+  "author": { "name": "Nelson Troccoli Jr", "url": "https://github.com/ntroccoli" },
+  "homepage": "https://github.com/ntroccoli/karpathy-ideas",
+  "repository": "https://github.com/ntroccoli/karpathy-ideas",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": ["karpathy", "llm", "ai-agents", "agentic-coding", "context-engineering"]
+}
