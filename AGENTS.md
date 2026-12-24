@@ -6,7 +6,8 @@ Instructions for AI agents that read or maintain this repository. Humans: see `R
 
 The purpose of this project is to bring Karpathy's ideas into people's projects. Every change and every
 test is judged by that first: does his idea reach the person's project? A shorter text, fewer tokens or more
-problems found come after it.
+problems found come after it. The aim is not to improve a project in general, but to improve it with his
+ideas: what none of his ideas speaks to is not proposed in his name, nor as a fix of ours.
 
 ## What this repository is
 
