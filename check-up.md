@@ -78,14 +78,21 @@ ideas speaks to stays in the report as yours.
   person.
 - Run a new check once and time it, without changing the project, before you state its cost.
 
-## 6. Report, short enough to read at once
+## 6. Report, his ideas first
 
-Open with the one thing that matters most, and why. Then two parts.
+Keep it short enough to read at once. Open with the one thing that matters most, and why, whatever it
+comes from. Then these parts, in this order:
 
-- **Fixes:** it has already cost something here.
-- **Worth trying:** what he brings. A way of working that this person would not have thought of, tied to
-  something they do every week, and what it would look like here; never marked "do". Leave out a general
-  precaution with nothing seen here. An empty part is a good answer.
+1. **From his ideas.** First the fixes: an idea of his speaks to them, and they have already cost
+   something here. Then "Worth trying": what he brings. A way of working that this person would not have
+   thought of, tied to something they do every week, and what it would look like here; never marked
+   "do". Leave out a general precaution with nothing seen here. An empty "Worth trying" is a good answer.
+2. **What you said.** Each complaint from step 3 in the person's words, with its answer: the number of a
+   proposal, "fixed, seen by <what>", or "nothing I would defend".
+3. **Also worth fixing, not from his ideas.** The fixes that any careful reviewer would propose,
+   numbered on, each with every line of an entry; in place of "He said" they say "None of his ideas
+   speaks to this." Then the smaller finds, one line each with the evidence.
+4. One line on what is fine as it is.
 
 Each entry has every line:
 
@@ -98,21 +105,13 @@ N. <short title>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
 ```
 
-- **An idea is named only when the proposal would be different without it.** A fix that any careful
-  reviewer would propose has, in place of "He said": "None of his ideas speaks to this." It keeps its
-  number, its cost and its "do". "Worth trying" has no such entries.
+- **An idea is named only when the proposal would be different without it.** A fix without one goes to
+  part 3 and keeps its number, its cost and its "do".
 - "He said" holds only what the summary part of the file, the text under its title, says he said. The
   Apply steps of a file are ours: what comes from them goes after "Our reading:".
 - **Copy the address of an idea from its file**, the line under its title; never type it. Name no idea
   that you did not open. Quote no more than the quote in its file, and say "Anthropic period" where the
   idea is marked so.
-
-Then:
-
-- "What you said": each complaint from step 3 in the person's words, with its answer: the number of a
-  proposal, "fixed, seen by <what>", or "nothing I would defend".
-- "Found, but not from his ideas": one line each, with the evidence.
-- One line on what is fine as it is.
 
 End with what the person can say: "apply the ones marked do", numbers, or "apply none".
 
