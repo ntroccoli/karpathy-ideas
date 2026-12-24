@@ -9,9 +9,10 @@ stays in their project.
 
 ## 1. Get the ideas
 
-Have the whole collection on disk, in a temporary folder outside the project:
-`git clone --depth 1 https://github.com/ntroccoli/karpathy-ideas` (with the plugin it is already there).
-Read `index.md` whole: one line for each idea. Lines marked *(view)* are his opinions; the others are
+Have the collection's files on disk, in a temporary folder outside the project, the way the request
+says. With `curl`: this file, `index.md`, and later each idea file you open. Or one shallow clone,
+which holds everything: `git clone --depth 1 https://github.com/ntroccoli/karpathy-ideas`. With the
+plugin they are already there. Read `index.md` whole: one line for each idea. Lines marked *(view)* are his opinions; the others are
 ways of working. Now you know what he says. Do not judge the project from what you remember of him.
 
 ## 2. Ask, then end your turn
@@ -41,7 +42,8 @@ Then end your turn and wait for the answer.
   is a good answer.
 - A record of an earlier check-up (`docs/karpathy-ideas.md`, or the file it named): read it as the
   project's own decisions. What the person declined stays closed, unless a new idea or a changed count
-  speaks for it: say which. Then read `corrections.md` and check each correction that the record does
+  speaks for it: say which. Then, and also when there is no record but the person says that an earlier
+  check-up or review ran here, read `corrections.md` and check each correction that the record does
   not list as checked. Say in one line which ones you checked and whether they apply. One that applies
   comes first in the report: propose what it says, as it says. It needs no idea of his, because it
   undoes what an earlier version of this collection told the project to do.
@@ -85,10 +87,11 @@ bring. Before you write "none", search once more by the cause of the problem, no
 
 Keep it short enough to read at once. Every proposal comes from an idea of his: the purpose is not to
 fix the project in general, but to bring his ideas into it. The one exception is the repair of a
-correction (step 3). Open with the idea of his that would change
-most here, and why. Then these parts, in this order:
+correction (step 3). Open with the idea of his that would change most here, named by its title, and
+why. Then these parts, in this order:
 
-1. **Fixes.** An idea of his speaks to them, and they have already cost something here.
+1. **Fixes.** An idea of his speaks to a fault that you can show here. A cost already paid makes it a
+   "do"; without one it is "your call".
 2. **Worth trying.** What he brings: a way of working that this person would not have thought of, tied
    to something they do every week, and what it would look like here; never marked "do". Leave out a
    general precaution with nothing seen here. An empty part is a good answer.
@@ -148,5 +151,5 @@ the change, run its check, report the result.
 - Report each check's result, and where the branch or the backup is.
 - Delete anything you downloaded again for these steps.
 - A project that has a record: [update it](checklist.md#the-record) after any answer, "apply none"
-  included. A project without one gets none, unless the person asks. End with: "If you will run this
-  again, I can keep a record in `docs/karpathy-ideas.md`."
+  included. A project without one gets none, unless the person asks. End your last message, after
+  "apply none" too, with: "If you will run this again, I can keep a record in `docs/karpathy-ideas.md`."

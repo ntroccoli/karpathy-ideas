@@ -26,6 +26,8 @@ and link to his; the steps are ours.
 - **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
   record, no plugin, no line that names this project.
 - **What it does not promise:** fewer tokens.
+- **What a run takes:** 7 to 9 minutes in our five runs on two real projects with a strong model, and
+  about 3 million tokens read, nearly all from the cache. A larger project takes more.
 
 Open your agent in the project, best in a fresh session, and paste this as it is:
 
@@ -47,8 +49,9 @@ none". Nothing changes before that.
   questions of the [checklist](checklist.md) measured as well, add "Ask all 17." after the prompt
   ([details](docs/review.md#all-17-questions)).
 
-Reviewed between 2026-11-09 and 2026-11-15? Run it again: it repairs what
-[size limits of ours](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15) cut.
+Reviewed between 2026-11-09 and 2026-11-15? Run it again, and say so if you did not keep the record:
+it repairs what [size limits of ours](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)
+cut.
 
 ### What you get
 
