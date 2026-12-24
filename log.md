@@ -8,8 +8,9 @@ Newest first.
 - **What changed for you:** you can now ask for the ideas that fit one task, before you start it. In
   Claude Code the collection installs as a plugin; the prompts you already pasted still work. Three
   corrections change what a project should do first:
-  - **Shorter prompts hold only for the strongest models.** He limits it to Opus 5.5 or later. If you
-    cut instructions that a smaller model reads, look at them again.
+  - **Shorter prompts are for the strongest models.** In the same thread he trusts a relaxed way of
+    prompting only with Opus 5.5 or later; that this limits shorter prompts is our reading. If you cut
+    instructions that a smaller model reads, look at them again.
   - **For something you build, start with the strongest model** and make it cheaper once a check shows
     no loss. "Fast model first" is his habit for his own chat questions.
   - **The exceptions example was read backwards.** The long loader full of checks is his parody of
@@ -24,8 +25,14 @@ Newest first.
     agent can see and how to limit it.
   - The plugin has two skills, `ideas` and `review`. They replace the skill in
     `.claude/skills/karpathy-ideas`; a copy you made of it still works.
-  - The review asks you three questions, reads a few whole sessions before it counts, and always
-    measures B2, B5 and B8. The other questions have an "Ask when" line; "ask all 17" measures all.
+  - The review asks you three questions first: what the code is for, what went wrong lately, and what you
+    would do if it were possible. It then reads a few whole sessions before it counts. It always
+    measures three things: whether tools enforce your rules, whether a person still reviews and
+    understands the code, and what agents may run and read. It asks the rest when something points to
+    them; say "ask all 17" to have every question measured.
+  - Every idea file now says under its title that it is unofficial and that the Apply steps are ours.
+  - A question ("what does he say about ...") now searches the idea files, remarks in their Context
+    parts included.
   - A proposal says where the change lives and when to undo it. The agent drops a "do" it would not
     defend before you read it, times a new check before it states the cost, and names the cheap check
     that would show a fault nobody sees. New possibilities come apart, as "Worth a try".
@@ -42,7 +49,8 @@ Newest first.
 - **Corrected claims:**
   - [Models write over-defensive error handling](ideas/2025-10-08-models-over-defensive-about-exceptions.md): read backwards, see above.
   - Fast model first: only for your own questions; in his demo, other vendors found the bug too.
-  - Shorter prompts: strongest models only.
+  - Shorter prompts: for the strongest models (our reading, see above).
+  - Expect silent failure: his recipe starts with a long look at the data, before any model code.
   - When the prior overwhelms the likelihood: his picture has two circles of very different size,
     and the model said they are the same.
   - Plan in text, then illustrate: a second model's check is a hint, not proof.

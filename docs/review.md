@@ -50,8 +50,9 @@ Update the plugin first: `claude plugin update karpathy-ideas@karpathy-ideas`.
 
 ## All 17 questions
 
-A review measures three questions always, and the others when something in the project points to
-them. Say "ask all 17" to have every one measured.
+A review always measures three questions: are rules enforced by tools or only written down, does a
+person still review and understand the code, and what may agents run and read? The others are asked
+when something in the project points to them. Say "ask all 17" to have every one measured.
 
 ## Share what you learned (optional)
 

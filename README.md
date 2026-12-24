@@ -1,7 +1,8 @@
 # Karpathy Ideas
 
 Andrej Karpathy's public ideas on working with LLMs and agents, one file per idea, each with its
-date and source. Your coding agent finds the ones that fit your work and puts them to use.
+date and source. His advice is spread over hundreds of posts, talks and repositories, and it changes
+as the models do. Your coding agent finds the ideas that fit your work and puts them to use.
 
 **Unofficial.** Karpathy did not write, review or endorse this. The summaries are in our own words
 and link to his; the steps are ours.

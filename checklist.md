@@ -42,9 +42,9 @@ end: read that part first.
      per kind, for example a coordinator and its workers: a session started in another folder may
      load other instruction files and another memory store.
    - Trade-off / when not: too little context hurts, and so does too much (context engineering).
-     He limits the shorter prompts idea to the strongest models (Opus 5.5 or later; Anthropic
-     period): do not cut what a smaller model still needs. More context helps where intent is hard to
-     put in few words: rambling into voice mode.
+     In the thread about shorter prompts he trusts a relaxed way of prompting only with Opus 5.5 or
+     later (Anthropic period). Our reading: do not cut what a smaller model still needs. More context
+     helps where intent is hard to put in few words: rambling into voice mode.
 2. **Do sessions run long across topics?**
    - Ask when: one session covered unrelated topics, a compaction came in the middle of a task, or
      a long session is woken many times.
