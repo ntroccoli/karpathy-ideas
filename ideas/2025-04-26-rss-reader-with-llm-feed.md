@@ -35,7 +35,7 @@ Hacker News.
 - Install a feed reader and subscribe to blogs you trust, starting from a curated list.
 - Write the ranking rules for your feed in plain words and have an LLM score each item.
 - Ask an agent to build a small reader or a daily digest if you want custom behaviour. A digest he likes, AI News,
-  has two levels: a complete list below, so you miss nothing, and a short summary on top.
+  has two levels: a short summary on top, and below it a very full list, so you probably miss nothing major.
 - Our reading of two replies of his from early 2025: give the feed sections by community, as he does with lists of
   people on X, and groups of muted words that you can switch on and off, which he wished for. Example: mute one group
   during an election.

@@ -18,13 +18,13 @@ kind: practice
 
 In Karpathy's gist layer one is the raw sources. They never change. Layer two is the wiki, a folder of markdown pages that the LLM owns.
 Layer three is the schema: a plain file such as CLAUDE.md or AGENTS.md that states the structure,
-the conventions and the workflows. He calls it the key configuration file, because it turns a
-generic chatbot into a disciplined maintainer. Three operations keep the wiki healthy. On ingest,
+the conventions and the workflows. He calls it the key configuration file: it makes a chatbot
+a disciplined maintainer. Three operations keep the wiki healthy. On ingest,
 the agent reads one source, discusses it with you, writes a summary page and updates related
 pages. On query, it reads the index, opens the relevant pages and answers with citations; good
 answers become new pages. On lint, it looks for contradictions, stale claims, orphan pages and
 gaps. Two files support this: `index.md`, a catalog with one line per page, and `log.md`, an
-append-only timeline. The best view of its shape is, for him, a map of all pages and links.
+append-only timeline. For him, a map of all pages and links shows the shape of the wiki best.
 
 ## Apply
 
@@ -53,8 +53,8 @@ append-only timeline. The best view of its shape is, for him, a map of all pages
 ## Context
 
 - From the gist of 2026-04-04. He suggests a local search tool (qmd) when the wiki outgrows the
-  index file. For the map he names the graph view of Obsidian; he has it open while the agent
-  edits. In his
+  index file. For the map he names the graph view of Obsidian; he has Obsidian open beside the agent
+  and checks the graph while it edits. In his
   [post on personal wikis](https://x.com/karpathy/status/2040572272944324650) of the same day he says that
   you can view the files in Obsidian or in something of your own that an AI wrote.
 - The idea and its reasons: [Let an LLM compile and maintain your knowledge base](2026-04-02-llm-knowledge-bases.md).
