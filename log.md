@@ -8,9 +8,8 @@ Newest first.
 - **What changed for you:** you can now ask for the ideas that fit one task, before you start it. In
   Claude Code the collection installs as a plugin; the prompts you already pasted still work. Three
   corrections change what a project should do first:
-  - **Shorter prompts are for the strongest models.** In the same thread he trusts a relaxed way of
-    prompting only with Opus 5.5 or later; that this limits shorter prompts is our reading. If you cut
-    instructions that a smaller model reads, look at them again.
+  - **Shorter prompts are for strong models.** If you cut instructions that a smaller model reads, look
+    at them again (our reading).
   - **For something you build, start with the strongest model** and make it cheaper once a check shows
     no loss. "Fast model first" is his habit for his own chat questions.
   - **The exceptions example was read backwards.** The long loader full of checks is his parody of

@@ -157,9 +157,9 @@ embarrassing.
 ## Context
 
 - A Hacker News reply of 2026-11-01 in the thread on HackerTube, an app he built by talking to Claude.
-- **How far it reaches.** About an hour earlier in the same thread, a reader concluded that they had been
-  overprompting and that a more relaxed way may be better. He answered that he trusts that only with Opus 5.5 or
-  later. Our reading: the same limit holds for shorter prompts; the reply about them names none.
+- He speaks of strong models and names none in this reply. About an hour earlier in the same thread, a reader
+  concluded that a more relaxed way of prompting may be better. He answered that he trusts that only with the
+  newest models of the time (Opus 5.5 or later).
 - His example: to harden his server he sometimes types a few words, such as "check recent cyber stuff", and the model
   sends out subagents.
 - Compare [Success criteria, not steps](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-success-criteria-not-steps.md), and the case
