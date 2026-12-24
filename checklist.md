@@ -1,8 +1,11 @@
 # Project checklist
 
-Questions to ask about any project, each built on Karpathy's ideas. The checklist guides you
-through his ideas; it does not set rules of ours. Each item has the same parts:
+Questions to ask about any project, each built on Karpathy's ideas. This is way 2 of the three ways
+to use the collection: [a task at hand, a project review, or browse or ask](README.md). The
+checklist guides you through his ideas; it does not set rules of ours. Each item has the same parts:
 
+- **Ask when:** what makes the question worth asking here. The trigger is ours. B2, B5 and B8 are
+  always asked.
 - **His idea:** the idea's one-line summary from `index.md`, with the link. The summary is in
   our words; the idea file has his quote and the source.
 - **In a project:** what the idea looks like in a project.
@@ -10,33 +13,41 @@ through his ideas; it does not set rules of ours. Each item has the same parts:
 - **Trade-off / when not:** only what the idea or its context says. Anything that goes further
   is marked "Our reading" with its evidence.
 
-The questions and their wording are ours. How to run the checklist is at the end; on a revisit,
-read [corrections.md](corrections.md) first.
+The questions and their wording are ours. [How to run it](#how-to-run-this-checklist) is at the
+end: read that part first.
 
 ## A. Agent setup and token use
 
 1. **What does every agent session load at start?**
+   - Ask when: a session missed a rule that is written down, or what it reads before it starts to
+     work has grown.
    - His idea: [context engineering](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-25-context-engineering.md):
      the skill is filling the context window with the right information for the next step, plus
      specs, tools and workflows, not polishing one prompt. Also
      [shorter prompts](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-shorter-prompts-fewer-bits.md):
      strong models get the point from fewer words, and too many requirements can hold the model
-     below what it would do on its own.
+     below what it would do on its own. And
+     [look at exactly what goes into the model](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2019-04-25-look-at-exactly-what-goes-into-the-model.md):
+     inspect the input at the last point before the model call; every earlier view can hide a bug.
    - In a project: instruction files, skills, and handoff or state files that every session reads
      at start, user-level ones included. A skill counts with its description at start and with
      its body when read. Topic lessons that only some sessions need sit in a file every session
      loads.
-   - Ask: What loads at every start? Measure the size of each file, for example
-     `wc -c AGENTS.md CLAUDE.md ~/.claude/CLAUDE.md ~/.claude/skills/*/SKILL.md` (adapt the paths
-     to your agent), and the context at the first call. What do the first reads add after the
-     first call? Measure it from the session logs. Which parts serve only some topics? Measure the
-     sections that name one topic, and how often sessions need them. Which files does each kind of
-     session load where it starts? A session started in another folder may load other instruction
-     files and another memory store. Measure the files per kind of session, for example a
-     coordinator and its workers.
+   - Ask: What does the model get? Read one real session start, or one real request of the
+     product, in full, and note what is stale, doubled or cut. What loads at every start? Measure
+     it in tokens, not bytes: the context at the first call, then what the first reads add
+     ([formats differ in tokens](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-02-20-measure-the-token-cost-of-your-formats.md)).
+     Which parts serve only some topics? Measure the sections that name one topic, and how often
+     sessions need them. Which files does each kind of session load where it starts? Measure them
+     per kind, for example a coordinator and its workers: a session started in another folder may
+     load other instruction files and another memory store.
    - Trade-off / when not: too little context hurts, and so does too much (context engineering).
-     The shorter prompts idea links the case where more context helps: rambling into voice mode.
+     The shorter prompts idea is about strong models: check what a smaller model still needs before
+     you cut its instructions. It also links the case where more context helps: rambling into voice
+     mode.
 2. **Do sessions run long across topics?**
+   - Ask when: one session covered unrelated topics, a compaction came in the middle of a task, or
+     a long session is woken many times.
    - His idea: [fresh chat per topic](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-fresh-chat-per-topic.md):
      old context distracts the model and costs more per token, so reset when the topic changes;
      the lasting fix is context managed by the agent.
@@ -44,41 +55,53 @@ read [corrections.md](corrections.md) first.
      many times and re-reads its whole history each time.
    - Ask: How long do sessions run, and how many unrelated topics does one cover, the session you
      run in included? Measure the first and last timestamp, compactions and topics per session.
-     How often is a long session woken, and what does it re-read? Measure the tokens re-read: the
-     context at the first reply after each wake-up, summed.
-     What does a new session spend to learn the state? Measure the tokens its first reads take.
-   - Trade-off / when not: he keeps earlier text when it still helps. He weighed cost and speed,
-     attention over long text, signal to noise, and long chats being unlike training data. He
-     called a new conversation probably an implementation detail; the real answer is context
-     managed by the agent, with memory. He spoke about chat apps. Our reading: for coding agents,
-     a compaction with a written handoff and a new session are both ways of managing context.
-     Report the measured cost of each; the owner chooses.
+     How often is a long session woken, and what does it re-read? Measure the context at the first
+     reply after each wake-up, summed. What does a new session spend to learn the state? Measure
+     the tokens its first reads take.
+   - Trade-off / when not: he keeps earlier text when it still helps. He called a new conversation
+     probably an implementation detail; the real answer is context managed by the agent, with
+     memory. He spoke about chat apps. Our reading: for coding agents, a compaction with a written
+     handoff and a new session are both ways of managing context. Report the measured cost of
+     each; the owner chooses.
 3. **Which model does which work?**
-   - His idea: [fast model first](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md):
+   - Ask when: an answer was weak and redone, a usage limit or a bill hurt, a new model came out,
+     or the project's own code calls a model.
+   - His idea, for questions you ask: [fast model first](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-27-fast-model-first-thinking-model-for-hard.md):
      know which model and tier you use; start fast, move to a reasoning model for hard code and
-     math, and compare several vendors.
-   - In a project: the strongest model searches, reads and summarises, or a fast model gets the
-     hard design work.
+     math, and compare several vendors. For something you build and run many times, the reverse:
+     [the best result first, then cheaper](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2023-05-23-get-the-best-result-first-then-cut-the-cost.md):
+     start with the strongest model until the task works; only then try smaller models.
+   - In a project: the strongest model searches, reads and summarises; a fast model gets the hard
+     design work; a cheap model was chosen before anyone knew what a good result looks like.
    - Ask: Which model does each kind of work? Measure the model per session, subagent or app role,
-     with its tokens. Where was an answer weak and redone? Measure the retries after a weak answer.
+     with its tokens, and the retries after a weak answer. Was a cheaper model chosen after a
+     check showed no loss? Which own test cases are rerun when a new model comes
+     ([keep your own evals](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-18-go-talk-to-the-model-private-evals.md))?
+     Which model ids are in the code? Compare each with the one you meant
+     ([check the model id](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-07-18-check-the-model-id-in-agent-code.md)).
    - Trade-off / when not: thinking models help most on hard math and code; for simple questions
-     they only add waiting time. In a later reply he said the real choice is whether a question is
-     important enough to wait for. Model names date fast; the habit does not depend on them.
-     Our reading: the idea asks that you know which model does each job; one strong model
-     everywhere is not a gap unless a measured cost or a weak answer comes with it.
+     they only add waiting time. Model names date fast; the habit does not depend on them. Our
+     reading: one strong model everywhere is not a gap unless a measured cost or a weak answer
+     comes with it.
 4. **Do requests state scope and depth?**
+   - Ask when: a small question set off a wide search, or an agent built something else than you
+     meant.
    - His idea: [models too agentic](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-08-09-models-too-agentic-state-stakes-and-scope.md):
      tuned models over-think simple questions and search the whole repo, so tell them the scope
-     and the depth you want.
+     and the depth you want. Also
+     [the contractor who cannot email you back](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2023-05-23-brief-it-like-a-contractor-who-cannot-email-back.md):
+     put context, facts and instructions in the prompt as if the reader could never ask a question.
    - In a project: briefs and prompts that do not say "quick look, one file" or "deep, verify", so
      an agent searches everything for a small question.
-   - Ask: Do briefs and prompts name the files to read and the depth? Measure the share of recent
-     briefs that do, and the searches and reads on tasks meant to be quick.
+   - Ask: Could a contractor finish the last few briefs without asking anything? Measure the
+     questions, guesses and wrong turns that a missing fact caused. Do briefs name the files to
+     read and the depth? Measure the share that do, and the searches and reads on tasks meant to be
+     quick.
    - Trade-off / when not: the depth should match the stakes, from a quick look to thirty minutes
-     and certain. A model does not know which case applies, so the prompt must say it. A large,
-     high-stakes task is his exam case, where a deep run is expected. Our reading: judge the line
-     by the searches on quick tasks, not by the peak of large ones.
+     and certain. A large, high-stakes task is his exam case, where a deep run is expected. Our
+     reading: judge the line by the searches on quick tasks, not by the peak of large ones.
 5. **Where do lessons go?**
+   - Ask when: the same mistake or the same correction came back.
    - His idea: [system prompt learning](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-05-10-system-prompt-learning.md):
      a missing learning paradigm: after a task, the model reviews what happened and writes
      explicit lessons into its own system prompt, later distilled into weights. Also
@@ -89,15 +112,18 @@ read [corrections.md](corrections.md) first.
      instruction files that only people edit, or that agents rewrite with no comparison.
    - Ask: Are lessons written down after work and grouped by topic? Measure where they live
      (always-loaded files or topic files) and their dates. Which are stale or duplicate? Measure
-     the duplicates and the lessons about tools or versions the project no longer uses. Who edits
-     the instruction files, and is a new version compared with the old one? Measure who made the
-     recent edits and whether any comparison was run.
+     the duplicates and the lessons about tools or versions the project no longer uses. Which
+     lessons and suggestions in reports or chats got lost? Measure how many have no place and no
+     decision. Who edits the instruction files, and is a new version compared with the old one?
+     Measure who made the recent edits and whether any comparison was run.
    - Trade-off / when not: it is a research proposal, not a tested recipe; he wants the lessons
      distilled into weights to avoid bloat. The agents he ran implemented ideas well but
      generated poor ones of their own. Our reading: prune stale and duplicate lessons, not
      lessons cut to reach a size; a size goal led agents to drop lines that drive behaviour
      ([C1](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).
 6. **Is project knowledge readable by agents?**
+   - Ask when: an agent answered from memory what a document says, a pointer led nowhere, or
+     nobody could find a decision.
    - His idea: [LLM knowledge bases](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-llm-knowledge-bases.md):
      instead of RAG over loose files, let an LLM compile sources into a linked markdown wiki that
      grows with every source and every question. Also
@@ -109,10 +135,9 @@ read [corrections.md](corrections.md) first.
    - Ask: Where do decisions, specs and research live? Measure how many are in linked markdown an
      agent can read and update. Do prompts give the model the source text? Measure prompts that
      paste or link it against those that ask from memory. Is there an append-only log no one reads
-     whole? Measure its size and whether a page of what is current is compiled from it. Do
-     pointers lead to files that exist, and do older files contradict newer decisions? Measure the
-     stale pointers and the contradictions, as the knowledge-base idea's lint passes look for
-     contradictions and gaps.
+     whole? Measure whether a page of what is current is compiled from it. Do pointers lead to
+     files that exist, and do older files contradict newer decisions? Measure both, as the
+     knowledge-base idea's lint passes look for contradictions and gaps.
    - Trade-off / when not: the wiki saves writing, not reading and thinking. Where the sources fit
      in one context, he gives them whole
      ([put the whole text in context](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-01-put-the-whole-text-in-context-not-rag.md)).
@@ -121,6 +146,8 @@ read [corrections.md](corrections.md) first.
 ## B. How it is built
 
 1. **Does each task say when it is done?**
+   - Ask when: work was called done and was not, or agents write or edit the tests they are judged
+     by.
    - His idea: [success criteria, not steps](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-success-criteria-not-steps.md):
      agents loop well toward a checkable goal; describe the goal and the test, not the steps.
      Also [automate what you can verify](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-17-software-2-automates-what-you-can-verify.md):
@@ -132,84 +159,107 @@ read [corrections.md](corrections.md) first.
      run; an agent makes a check pass by changing the check: goldens regenerated, tests skipped,
      baselines or allow-lists widened.
    - Ask: Does each task say when it is done? Measure the share of recent briefs or tasks with
-     "Done when" and a runnable check, and the tasks closed with no check run. Can an agent change
-     the check it is judged by? Measure, in agent diffs, the changed tests, goldens, baselines and
-     allow-lists and the new skips, and which a person approved.
+     "Done when" and a runnable check, and the tasks closed with no check run. Does the check give
+     the same answer twice? Run it again unchanged and measure the difference
+     ([repeat noisy measurements](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-04-repeat-noisy-measurements.md)).
+     Can an agent change the check it is judged by? Measure, in agent diffs, the changed tests,
+     goldens, baselines and allow-lists and the new skips, and which a person approved.
    - Trade-off / when not: creative, strategic and context-heavy tasks lag. Where no automatic
      check exists, expect weak results and put human review there. Our reading of
      [an LLM judge gets gamed](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-08-07-rlhf-is-just-barely-rl.md):
      a check that suddenly passes is a reason to read the diff, not proof.
 2. **Are rules enforced by tools or only written in prose?**
+   - Ask when: always.
    - His idea: [agents ignore style rules](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-21-agents-ignore-code-style-rules.md):
      coding agents copy-paste, bloat abstractions and skip style rules; hooks or review may be
-     needed because AGENTS.md alone does not enforce them.
+     needed because AGENTS.md alone does not enforce them. He also saw an agent ignore the rules
+     while it wrote, and name its own violations correctly when asked afterwards.
    - In a project: rules written as "must", "never" and "always" that sessions keep breaking.
-   - Ask: Which written rules do sessions break? Measure the rules in prose against the rules a
-     hook, test or linter enforces, the breaches in logs or diffs, and hooks written but never
-     wired.
+   - Ask: Which written rules do sessions break? Measure the breaches in logs or diffs, and for
+     each broken rule how it is kept today: by a tool (a hook, test or linter), by a pass after the
+     work in which the agent lists its own violations, or by prose alone. Which hooks were written
+     and never wired?
    - Trade-off / when not: he mostly stopped fighting it and moved on. He sees long-term risk of
      reward hacking when an LLM judges soft rules. Our reading of
      [verification, not generation, is the bottleneck](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-04-verification-not-generation-is-the-bottleneck.md):
      prefer a hook that denies with a message naming the alternative over one that asks the owner;
      an ask moves the cost of checking to the person.
 3. **Is performance work driven by one number?**
+   - Ask when: somebody works on speed, cost, quality or a score.
    - His idea: [autoresearch loop](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-07-autoresearch-loop.md):
      an agent loops on a training script against a fixed 5-minute run and a loss number, while
      the human only tunes the prompt file.
-   - In a project: performance changes without a fixed benchmark, or a headline number that was
-     never measured.
+   - In a project: performance changes without a fixed benchmark, a headline number that was never
+     measured, or a gain that one lucky run produced.
    - Ask: Is there one metric, a fixed benchmark and a results log? Measure them, and the changes
-     kept or reverted. When was the headline number last measured? Measure its value and date.
+     kept or reverted. How much does the number move between identical runs
+     ([repeat noisy measurements](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-04-repeat-noisy-measurements.md))?
+     Does the log say what was expected before each run
+     ([say what you expect](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2024-06-09-say-what-you-expect-before-you-run-it.md))
+     and keep the failures
+     ([log failed experiments](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-31-log-failed-experiments.md))?
    - Trade-off / when not: only where a result can be measured; he says you cannot loop on what
      you cannot evaluate. Agents implement ideas well but invent creative ones poorly. He weighs
-     each gain against the code it adds. Our reading: without performance work, this question
-     does not apply. His loop is a fixed run that keeps or reverts each change on the number; a
-     log of usage is not one.
+     each gain against the code it adds. Our reading: his loop is a fixed run that keeps or
+     reverts each change on the number; a log of usage is not one.
 4. **Can agents work alone for long stretches?**
+   - Ask when: agents wait for the owner, or did more alone than the owner wanted.
    - His idea: [delegate long tasks](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-25-delegate-long-tasks-decompose-well.md):
      coding agents now run 30-minute tasks alone; gains come from clear specs, decomposition and
      making your system testable and observable. Also
      [autonomy slider](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-17-partial-autonomy-and-autonomy-slider.md):
      good LLM apps manage context, chain model calls, give a GUI for fast checking and let the
-     user set how much the AI does.
+     user set how much the AI does. And
+     [review every intervention](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-12-31-review-every-intervention-until-zero.md):
+     his team reviewed each takeover, sorted the causes and planned the work that removes them.
    - In a project: agents stop for help because they cannot check their work, or sessions run
-     alone on work the owner wanted to choose. Our observation, in the maintainer's own setups:
-     a session started from a handoff did this.
-   - Ask: Can an agent check its own work? Measure the tests, logs, metrics and health checks it
-     can run. How much does each kind of session do alone, and who set it? Measure what sessions
-     started from a handoff did before the owner's first answer.
+     alone on work the owner wanted to choose.
+   - Ask: Why did a person have to step in the last times? List them and sort them by cause. Can
+     an agent check its own work? Measure the tests, logs, metrics and health checks it can run.
+     How much does each kind of session do alone, and who set it? Measure what sessions started
+     from a handoff did before the owner's first answer.
    - Trade-off / when not: agents work best on well-specified tasks you can test; it is
      delegation, so be explicit. He prefers partial autonomy to demos of full autonomy: small
      reviewed edits for risky code, long runs for low-risk work.
 5. **Does a human still review and understand the code?**
+   - Ask when: always, for code somebody cares about.
    - His idea: [subtle conceptual mistakes](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-coding-agents-make-subtle-conceptual-mistakes.md):
      agent errors are no longer syntax slips but wrong assumptions and bloat, so keep an IDE open
      and review code you care about. Also
      [understanding is the bottleneck](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-31-understanding-is-the-bottleneck.md)
      and [verification, not generation, is the bottleneck](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-04-verification-not-generation-is-the-bottleneck.md).
    - In a project: agent changes merged on their summary; large patches no one reads.
-   - Ask: Are diffs reviewed, and for what? Measure the share of merged changes with a review and
-     what reviews found: wrong assumptions, bloat, unrelated edits. How large is a change handed to
-     review? Measure the lines per change. Count reviews by an agent and by a person apart: an
-     agent's review finds mistakes, but the person's understanding is what directs the next
-     change (understanding is the bottleneck).
+   - Ask: Are diffs reviewed, and for what? Measure the share of merged changes with a review, by
+     an agent and by a person apart, and what reviews found: wrong assumptions, bloat, unrelated
+     edits. Were the findings real? Measure how many a check of the code confirmed. How long is it
+     from a change to a person's verdict, and how large is a change handed to review? Can the owner
+     explain the last change in their own words? Ask them; a review by an agent does not show it.
    - Trade-off / when not: the caution is about code you care about. His autoresearch runs alone
      only where a metric checks each result. Short rules in CLAUDE.md did not fix the mistakes.
-6. **Are dependencies few and pinned?**
+6. **What can go: dependencies, features, parts?**
+   - Ask when: a package, plugin, skill or MCP server was added or broke, or code nobody uses is
+     still kept up.
    - His idea: [rethink dependencies](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-24-rethink-dependencies-supply-chain.md):
      after the litellm and axios attacks, he prefers fewer dependencies, uses LLMs to write simple
      functions himself, and wants safer package manager defaults. Also
-     [count dependencies with the lockfile](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-14-count-dependencies-with-the-lockfile.md).
+     [delete features](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-07-03-delete-features-code-is-nearly-free.md):
+     code is almost free, so an LLM can add a feature back for whoever wants it. And
+     [the full cost of a part](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2022-10-29-count-the-full-cost-of-every-part.md):
+     it brings upkeep, noise and lost focus; keep it when its measured gain beats that.
    - In a project: a small task pulls in a package with many nested dependencies; versions are
-     not pinned.
-   - Ask: How many dependencies, nested ones included? Measure the lockfile lines next to the
-     source lines. Are they pinned? Measure the unpinned ranges. Which packages serve one small
-     task? Measure the dependencies used in one or two places.
+     not pinned; the same code exists twice; a feature serves nobody's main purpose.
+   - Ask: How many dependencies, nested ones included, and are they pinned? Measure
+     [the lockfile](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-14-count-dependencies-with-the-lockfile.md)
+     next to the source, and the unpinned ranges. Which packages serve one small task? Measure the
+     dependencies used in one or two places. What could be deleted? List the features outside the
+     main purpose and the code that exists twice. Which MCP servers, plugins and skills are loaded
+     and not used? Measure their calls in recent sessions.
    - Trade-off / when not: judge size by how easy the code is to read, not by the smallest line
      count. He says package managers must change their defaults too. Our reading: he writes
      simple functions himself; a package whose output the project stores, such as password
      hashes, is not one of those.
 7. **Are big decisions tested against the other side?**
+   - Ask when: a decision that is hard to undo was taken lately or is near.
    - His idea: [argue the opposite](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-28-ask-llm-to-argue-the-opposite.md):
      LLMs argue almost any side convincingly, so use them to test your opinion from several
      directions and watch for sycophancy.
@@ -221,6 +271,7 @@ read [corrections.md](corrections.md) first.
      fresh sessions, so the first does not bias the second, and measure the decisions that took
      that much work.
 8. **What may agents run and read?**
+   - Ask when: always.
    - His idea: [agent security](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-16-agent-security-is-the-wild-west.md):
      prompt injection is like early computer viruses; risk peaks with local agents and with chat
      connectors, and agents need narrow actions, not free bash. Also
@@ -235,12 +286,13 @@ read [corrections.md](corrections.md) first.
      access; text from outside reaches a model unchecked; no one reads the delete commands agents
      run.
    - Ask: Which agent has all three parts? Measure each agent's tools and permissions, subagents
-     included. Does untrusted text pass a step that strips or flags invisible code points? Measure
+     included. What can model output load or link to? A page that shows an image from model output
+     can send data out in the image's address: measure where output is rendered and what is
+     blocked. Does untrusted text pass a step that strips or flags invisible code points? Measure
      the step, and propose a test with text that holds variation selectors; run it only with the
-     owner's yes. Are delete commands read?
-     Measure the `rm` commands in the logs, any on a bare `~`, and whether `rm -rf` is
-     auto-approved. In an automatic permission mode, a classifier's approval is not a person
-     reading the command: measure both.
+     owner's yes. Are delete commands read? Measure the `rm` commands in the logs, any on a bare
+     `~`, and whether `rm -rf` is auto-approved. In an automatic permission mode, a classifier's
+     approval is not a person reading the command: measure both.
    - Trade-off / when not: he wants to adopt agents early, but the risk holds him back. His remedy
      is a few specific action types instead of any bash script, for example no shell for an agent
      that reads web pages. In his test, the hidden prompt worked only with explicit decoding hints.
@@ -256,6 +308,8 @@ read [corrections.md](corrections.md) first.
 ## C. The product
 
 1. **Can agents use it?**
+   - Ask when: people other than the owner use the product, or an agent had to stop at a step that
+     needs clicks.
    - His idea: [docs for LLMs](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-03-12-write-docs-for-llms.md):
      the main user of your product or docs is becoming an LLM agent, so ship markdown docs, a CLI
      or API, and skills, not only pages to click. Also
@@ -267,6 +321,7 @@ read [corrections.md](corrections.md) first.
      it stops; run it only with the owner's yes.
    - Trade-off / when not: he calls an agent that deploys a whole app only barely possible now.
 2. **Can users see and steer what the AI does?**
+   - Ask when: the product itself runs AI.
    - His idea: [agent command center](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-11-bigger-ide-agent-command-center.md):
      developers need a bigger IDE built around many supervised agents, not one file; headless
      loops lose the supervision that makes agent work trustworthy. Also
@@ -277,6 +332,7 @@ read [corrections.md](corrections.md) first.
      how much it does alone? Measure the screens or commands that do each.
    - Trade-off / when not: if the product runs no AI, this question does not apply.
 3. **Are AI outputs easy to check?**
+   - Ask when: a person has to read long AI output, and puts it off or skims it.
    - His idea: [make outputs easy to understand](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-10-02-make-model-outputs-easy-to-understand.md):
      to follow what LLMs produce, ask for controlled English, then diagrams, then HTML pages, then
      custom explainer videos, each easier to take in.
@@ -288,137 +344,148 @@ read [corrections.md](corrections.md) first.
 
 ## How to run this checklist
 
-This part is our procedure for using the collection, not an idea from Karpathy. The checklist
-guides; the project's owner decides. Every proposal is an option for the owner, and nothing is
-applied without their yes.
+This part is our procedure, not an idea from Karpathy. The project's owner decides: every proposal
+is an option, and nothing is applied without their yes.
 
-Run the review in a fresh session, not in the one that built the project: a builder's session
-fills gaps from memory and tends to find none. A long-lived session can instead send the
-research to fresh subagents and only merge their results. It saves each subagent's findings to a
-file as they arrive, before any choice or compaction: findings held only in context are lost at
-the next compaction (our reading of
-[context engineering](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-25-context-engineering.md)).
+**The project** is the repository the agent works in. For a setup without a single repository, it is
+the folder sessions start in plus the user-level files they load. Run the review in a fresh session:
+one that built the project fills gaps from memory. A long-lived session can send the measuring to
+fresh subagents; save each one's findings to a file as they arrive.
 
-The project is the code repository the agent works in. For an agent setup without a single
-repository (several repositories, a manager session and its workers), the project is the folder
-sessions start in plus the user-level files they load.
+**First look for the record:** `docs/karpathy-ideas.md`, or the file the last review named. No
+record: a first review, steps 1 to 8. A record: [a revisit](#on-a-revisit). Say in one line which
+one you do and why.
 
-1. Measure first, every question; do not judge from memory. Answer each "Ask" for the project
-   with a number: a size, a count, a log line. For an app that runs its own LLM roles, also read
-   its model-call logs (calls, tokens and model per role) for A3 and section C. Also count the
-   skill descriptions and the tool listings that plugins and MCP servers add (A1): with many
-   skills, the descriptions are often the largest part of the start. Count each file once
-   (synced copies of skills are easy to count twice).
-2. Mark each question "gap", "partial gap" or "no gap", with the measurement. List the questions
-   with no gap, one line each. Do not open their ideas and do not make proposals for them. Where
-   the record holds an owner's decision that differs from an idea (with its date and reason),
-   grade the question "owner's choice", not a gap, and propose it again only with new evidence.
-3. Open only the linked ideas for the gaps, and only when the item's summary is not enough to
-   write the proposal.
-4. Report each gap as a proposal, an option for the project's owner, in this report format.
-   Every proposal has every line, and its Idea line has the title and the full link, even when
-   another proposal names the same idea:
+1. **Ask the owner three questions**, once, in one message. Leave out what the request already
+   answers.
+   - What is this code for: throwaway, or code you care about? For throwaway code the review can
+     end here ([vibe coding](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-02-02-vibe-coding-for-throwaway-projects.md)).
+   - What has gone wrong, annoyed you or come back lately?
+   - What waits for your next prompt, or what would you do here if it were possible?
+
+   When there is no answer ("go on", or a run nobody attends), go on: take the code as cared for,
+   find the rest in the project's history, and say so in the report.
+2. **Read before you count.** Read two or three recent sessions whole, or the last changes where
+   there are no session logs
+   ([a few cases, not dashboards](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-07-14-study-a-few-cases-not-dashboards.md)).
+   Note where work went wrong, was done twice or waited for a person.
+3. **Measure** B2, B5 and B8, and each question whose "Ask when" fits an answer or something you
+   read. Ask all 17 when the owner wants them all. Answer with a number: a size, a count, a log
+   line. Do not judge from memory; write "not shown" where no number can be had.
+4. **Grade** each: gap, partial gap or no gap, by what happened in this project's own runs, not by
+   the distance from the idea. An owner's decision in the record that differs from an idea is
+   "owner's choice": propose it again only with new evidence. There are no size or count limits
+   here; a number is a gap when it grew without anyone choosing it, or came with worse work.
+5. **Weigh each gap before the owner reads it.** Open the linked idea when its summary is not
+   enough.
+   - "Do" needs a cost the gap already caused here (harm, rework, tokens, the owner's time). With no
+     cost seen, recommend later or skip, and name the cheap check that would show a fault nobody
+     sees ([silent failure](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2019-04-25-expect-silent-failure-and-build-up-in-steps.md)).
+   - Would you defend the reason if the owner pushed back? If not, drop it or make it later.
+   - Choose where the change lives. Prefer a step the project already has (a hook, a CI job, a
+     template) to a new one. A line in a file loaded at every start comes last: say why nothing
+     else fits.
+   - Run a new check once and time it, without changing the project, before you state its cost.
+6. **Report.** Open with the one gap that matters most, and why. Then the proposals, numbered, each
+   with every line:
 
    ```text
-   N. <short title> (<question>, gap or partial gap)
-      - Idea: [<idea title>](<link to the idea file>)
+   N. <short title> (<question, for example B2>, gap or partial gap)
+      - Idea: [<idea title>](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>)
       - Today: <what the project does, with the measurement>
-      - Change: <the change>
-      - Trade-off: <from the item's "Trade-off / when not">
-      - Cost: S, M or L
-      - Recommendation: do, later or skip, because:
-        - Prevents: <the cost this gap already caused in this project's own runs (harm, rework, tokens, the owner's time), with the measurement, or "no cost seen">
-        - Costs the owner: <what the change adds each week: prompts, clicks, waiting, tokens>
+      - Change: <the change>. Done when: <the check that proves it, with its measured time>
+      - Lives in: <a check, a template or brief line, a page read on demand, an always-loaded line, or a one-off>: <the existing file or step it joins>
+      - Costs you: <each week: prompts, clicks, waiting, tokens>. Trade-off: <from the item>
+      - Undo when: <the event that shows the change does not fit>
+      - Recommendation: do, later or skip (S, M or L), because <the cost already caused here, measured, or "no cost seen" and the check that would show one>
    ```
 
-   With no cost seen, recommend later or skip, even for a risk that looks large; name the event
-   that would make it "do". Our reading of
-   [verification, not generation, is the bottleneck](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-04-verification-not-generation-is-the-bottleneck.md):
-   the owner's time to check is the scarce resource, so grade the change by the cost it prevents
-   here, not by the distance from the idea.
-
-5. Give each applied change a check that will prove it. For a check on context size, measure
-   what the reads add after the first call, not the total: the fixed start (system prompt, tools,
-   user-level files) can be large on its own. A check that cannot be run yet is "not shown",
-   with the numbers you have.
-6. Before you change a user-level file (for example `~/.claude/CLAUDE.md` or global skills), show
-   the user the exact text and wait for their yes. A diff counts. For many or long changes, give
-   a short summary and the path to a file with the full text, not one long message. The user may
-   name an agent to review the text; the yes stays the user's unless they say otherwise. When
-   several projects share user-level files, apply their changes one project at a time, each from
-   the latest version of the files.
-7. Change nothing until the user chooses.
-8. When the user has chosen (README step 2), record each proposal and its outcome with the date
-   in the project's record file, `docs/karpathy-ideas.md` (or, without a repository, the record
-   file the review named): every proposal, later and skipped ones included, as applied, later,
-   skipped or retired. Mark each applied item "proven" or "waiting for first use", with the event that will
-   prove it. Name the newest `log.md` entry (date and title) the review covered and the
-   corrections it checked, with the outcome; a first review uses the corrected checklist, so it
-   names the newest entry in [corrections.md](corrections.md) as covered. A proposal the user did
-   not choose is skipped, unless they said "later"; a skipped or declined proposal is closed. An
-   owner's decision that differs from an idea goes under "Owner's choices" with the date, the
-   reason and the owner's words. Use this template; a revisit adds a new review section above
-   the older ones, and a record in another layout keeps its layout and gains these header lines:
+   Then "Worth a try": what the third question or the reading points to
+   ([what was impossible before](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-30-ask-what-was-impossible-before.md)),
+   one line each with its idea, never marked "do". Then one line for each question with no gap, and
+   one line that names the questions you did not ask. End with what the owner can say: "apply the
+   ones marked do", numbers, or "apply none".
+7. **Change nothing until the owner chooses.** Then work on a new branch or after a backup, one
+   proposal at a time: make the change, run its check, report the result.
+   - Stop at the first check that fails and leave the later proposals unapplied. When the check
+     itself is wrong, say why and let the owner decide: do not bend the project to satisfy it, and
+     do not change the check yourself.
+   - Before you change a file outside the project (user-level instructions, skills, settings), show
+     the exact text and wait for a yes. A diff counts.
+   - Before you cut or move text that every session loads, list each sentence that leaves, where it
+     goes, and the behaviour that shows it still holds. That behaviour is the check. A size goal
+     makes an agent drop lines that drive behaviour.
+8. **Write the record**, also when nothing is applied: `docs/karpathy-ideas.md`, or the file the
+   review named. A proposal the owner did not choose is skipped, unless they said "later"; skipped
+   is closed. A decision against an idea, with its reason, goes under "Owner's choices"; a plain
+   "no" does not. Put each item that waits for its first use where that event will be seen, such as
+   a line in the handoff or brief template, and let the session that sees it update the record. A
+   new review goes above the older ones; a record in another layout keeps it and gains these header
+   lines:
 
    ```text
    # Karpathy ideas: review record
 
    ## Review <N>: <YYYY-MM-DD HH:MM and time zone>, <first review or revisit>
    - Newest log.md entry covered: <date — title>
-   - Corrections checked: <each one: not affected / affected, repaired by proposals N-M / repaired by <project>, <date>>
+   - Corrections checked: <a first review: "covered by the corrected checklist, newest: <entry>"; a revisit, for each one: not affected / affected, repaired by proposals N-M / repaired by <project>, <date>>
    - Run by: <agent and model>, <fresh session, or subagents for the measuring>
 
-   | # | Question | Proposal | Cost | Recommendation | Outcome |
+   | # | Question | Proposal | Lives in | Recommendation | Outcome |
    |---|---|---|---|---|---|
-   | 1 | <question> | <title> | S, M or L | do, later or skip | <applied <date>, proven by <check> / waiting for first use: <event> / later / skipped <date>, closed / retired <date>: <why> / stopped: <failed check>> |
+   | 1 | <question> | <title> | <where> | do, later or skip | <applied <date>, proven by <check> / waiting for first use: <event> / later / skipped <date>, closed / retired <date>: <why> / stopped: <failed check>>; undo when <event> |
 
-   No gap: <questions, one line each>.
+   No gap: <questions, one line each>. Not asked: <questions>.
    Unchanged since <date>: <questions, with the reason> (a revisit only).
    Owner's choices: <question>: <decision>, <date>, "<owner's words>", <reason>.
    ```
 
-Measuring from session logs. A2, A3, B2, B5 and B8 often need the agent's session logs. Claude
-Code keeps one JSONL file per session in `~/.claude/projects/<folder>/<session-id>.jsonl`; the
-folder is named after the directory the session started in (a session started in the home folder
-is under the home folder's name), and subagents have their own files. Useful fields: the first
-and last `timestamp` and `isCompactSummary` (session length and compactions, A2); `message.usage`
-per reply (context at the first call and at the peak, A1 and step 5); `message.model` (A3); the
-tool calls and their inputs (B2, B5, B8). A reply with several content blocks is written as
-several lines with the same `message.id` and usage: count one API call per message id, or calls
-and tokens double. Count tool calls, not all text: a search over all text
-also matches the rules quoted in the loaded instructions.
+### On a revisit
 
-Other agents, as found in 2026-12; check your version. Codex keeps one JSONL file per session in
-`~/.codex/sessions/YYYY/MM/DD/` (or under `CODEX_HOME`), with older ones in `archived_sessions/`.
-Its `token_count` events hold the last and the total usage, and its newer usage records carry a
-`response_id`: count each one once
-([source](https://github.com/openai/codex/blob/main/codex-rs/protocol/src/protocol.rs)). For Cursor
-we found no official description of its chat files, and users report missing or zero token
-counts. Where an agent's logs do not hold a number, write "not shown" and do not estimate it.
+Worth it when a correction applies, a new idea fits, or an applied item failed; not on a schedule.
 
-Two counts that are easy to miss. For A2, count the messages that wake a long session, times the
-context each one re-reads: in one setup (the maintainer's own, 2026-11), 2,320 wake-ups in a week each re-read more than 300k
-tokens (the context at the first reply after each wake-up). For B2, count the "must", "never"
-and "always" rules in the instruction files against the rules a hook, test or linter enforces,
-and count hooks that were written but never wired. Count each distinct rule once across files,
-and match each tool call to its result (it ran, or a hook refused it) before you count a breach.
-Review a new check before you trust it: in one setup (the maintainer's own, 2026-11) a landing check read its scope from the
-worker's own copy. Before you rely on a guard hook, test it against heredocs and quoted text: a hook that matches
-command text can block harmless commands.
+1. Read [corrections.md](corrections.md) first. Check each correction the record does not list as
+   checked, and propose only what it says. Then read the `log.md` entries newer than the one the
+   record names; "Checklist impact" says which questions they touch.
+2. Re-check the items waiting for first use and the applied items that may have stopped holding.
+   A rule nobody followed is offered two ways, each with its trade-off: retire it, or apply it again
+   in a form that holds better. Our reading of
+   [code like bacteria](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-07-05-write-code-like-bacteria.md):
+   a rule nobody follows still costs every session that loads it.
+3. Then steps 1 to 8, but ask only what went wrong since the record, and re-measure only what a
+   correction or a log entry names, what that answer points to, and what may have moved: the files
+   it measures changed, or there are sessions since then. Every other question gets one line,
+   "unchanged since <date>", with the reason.
+4. Propose only what is new, earlier "later" items, and applied items that stopped holding. A
+   skipped proposal is closed: raise it again only for a new idea or a changed measurement, and say
+   which. When a correction applies, propose its repair, and give other gaps one line each with no
+   recommendation.
 
-No size or count limits. His ideas name no numbers, and this checklist gives none of ours (an
-earlier version did: [C1](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15)).
-Grade a gap against the project's own runs instead:
+### Measuring from session logs
 
-- a number that grew without anyone choosing it;
-- a number that came with worse work, such as rules missed, more retries, or a compaction forced
-  in the middle of a task.
+- **Claude Code:** one JSONL file per session in `~/.claude/projects/<folder>/<session-id>.jsonl`; the
+  folder is named after the directory the session started in, and subagents have their own files.
+  Useful fields: `timestamp` and `isCompactSummary` (A2), `message.usage` per reply (A1),
+  `message.model` (A3), the tool calls and their inputs (B2, B5, B8). Count one API call per
+  `message.id`: a reply with several content blocks is written as several lines with the same usage.
+- **Codex:** `~/.codex/sessions/YYYY/MM/DD/` (or under `CODEX_HOME`), older ones in
+  `archived_sessions/`. `token_count` events hold the usage; newer usage records carry a
+  `response_id`: count each once
+  ([source](https://github.com/openai/codex/blob/main/codex-rs/protocol/src/protocol.rs), 2026-12).
+- **Cursor:** we found no official description of its chat files, and users report missing or zero
+  token counts. Where a log does not hold a number, write "not shown".
+- **Where to look first:** your own angry messages mark the moments worth reading
+  ([an eval signal](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-06-count-your-frustration-as-an-eval-signal.md)).
+  Read what happened just before each one.
+- **Wake-ups (A2):** count every message that wakes a session, times the context it re-reads.
+  Messages from other sessions and tools can be marked as meta lines (`isMeta`); they count too.
+- **Breaches (B2):** count tool calls, not all text: a search over all text also finds the rules
+  quoted in the instructions. Match each call to its result (it ran, or a hook refused it). Count a
+  rule once across files.
+- **A guard hook:** test it against heredocs and quoted text before you rely on it: a hook that
+  matches command text can block harmless commands.
 
-Items that tell an agent to cut, move, delete or forbid fail when applied blindly. A size goal
-makes an agent drop lines that drive behaviour, and too little context hurts as much as too much
-([context engineering](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-25-context-engineering.md)).
-Before such a change, list each sentence that leaves the files loaded at every start, where it goes,
-and the behaviour that shows it still holds. That behaviour is the change's check in step 5.
+### Facts about Claude Code
 
 For Claude Code projects, Anthropic's documentation gives facts to measure with. They are the
 vendor's text, not his ideas, and none is a gap by itself:
@@ -429,45 +496,7 @@ vendor's text, not his ideas, and none is a gap by itself:
 - A2 and A5, what a compaction keeps: Claude Code re-attaches each invoked skill after the
   summary, "keeping the first 5,000 tokens of each", within "a combined budget of 25,000 tokens",
   most recent first, so older skills can be dropped
-  ([skills](https://code.claude.com/docs/en/skills#skill-content-lifecycle)). Measure which
-  invoked skills exceed what survives a compaction.
-- A2, the built-in meters and the cache: `/usage` breaks usage down by skill, subagent, plugin
-  and MCP server, and `/context` shows what a session holds; the prompt cache "lasts about an
-  hour on a subscription and five minutes on an API key", and on a long session "`/compact` is
-  itself a big request"
+  ([skills](https://code.claude.com/docs/en/skills#skill-content-lifecycle)).
+- A1 and A2, the built-in meters: `/usage` breaks usage down by skill, subagent, plugin and MCP
+  server, and `/context` shows what a session holds
   ([best practices](https://code.claude.com/docs/en/best-practices#keep-cost-and-context-down)).
-  Both meters work in the first hour, before any log parsing.
-
-On a revisit (the review prompt run on a project that has a record), read
-[corrections.md](corrections.md) first: check each correction the record does not list as
-checked, as the correction says, and propose only what it says, as options; the record then
-names the ones you checked (step 8). Then read only
-the `log.md` entries newer than the one the record names; if it names none, those newer than the
-record's date. First re-check the recorded items waiting for first use and the applied items that
-may have stopped holding. An applied rule that nobody followed is offered two ways, each with its
-trade-off: retire it, or apply it again. Our reading of
-[system prompt learning](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-05-10-system-prompt-learning.md)
-(lessons distilled to avoid bloat) and
-[code like bacteria](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-07-05-write-code-like-bacteria.md)
-(software bloats because a line costs nothing to add): a rule nobody follows may not fit the
-project, and it still costs every session that loads it. Then run steps 1 to 7, but re-measure only:
-
-- what a correction or a newer `log.md` entry's "Checklist impact" names;
-- the items waiting for first use and the applied items that may have stopped holding;
-- the questions whose measurement may have moved: the files they measure changed since the
-  record's date, or the logs hold sessions since then.
-
-Every other question gets one line, "unchanged since <date>", with the reason. Report a gap in
-any question, but open and propose only ideas new since the last review, earlier "later" items,
-and applied items that stopped holding. A skipped or declined proposal is closed: raise it again
-only for a new idea or a changed measurement, and say which. Report a gap that a waiting item
-already covers under that item, not as a new proposal. Do not reopen ideas the record already
-summarises. When a correction applies, propose its repair; other gaps get one line each, as the
-correction's "What to propose" says. Each `log.md` entry's "Checklist impact" part maps its new
-ideas to the questions.
-
-Our own practices that go with A2 and A4 (not from the ideas): measure a session's context with
-`/context` (Claude Code) or the status line. Before a compaction or a new session, write the
-decisions, the state and the open items to a handoff file, so neither depends on the old
-history. Which of the two a project uses is the owner's choice, made with the measured cost of
-each. How much a new session does before the user answers is set under B4.
