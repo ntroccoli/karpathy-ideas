@@ -28,8 +28,8 @@ Read the files from disk, not through a web-fetch tool, which may hand you a sma
 4. When nothing is left, say "none fits" and stop. That is a good answer: do not stretch an idea.
 5. Otherwise show each idea that fits: its title with a link
    (`https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>`), the exact text to add or
-   change and where, and what speaks against it here. Name only ideas that have a file, and mark what
-   goes further than the idea as yours.
+   change and where, and what speaks against it here. Name only ideas that have a file. Say which
+   parts of each text are yours and not from the idea, down to a single sentence or number.
 6. Change nothing until the user says yes. Then write the chosen texts into that plan, brief, prompt
    or review, and nowhere else; without a file, give the text to paste. Write no record, and do not
    audit the rest of the project.

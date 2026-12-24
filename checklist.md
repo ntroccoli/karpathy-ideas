@@ -387,7 +387,7 @@ one you do and why.
      else fits.
    - Run a new check once and time it, without changing the project, before you state its cost.
 6. **Report.** Open with the one gap that matters most, and why. Then the proposals, numbered, each
-   with every line:
+   with every line, and with the full idea link also when another proposal names the same idea:
 
    ```text
    N. <short title> (<question, for example B2>, gap or partial gap)
