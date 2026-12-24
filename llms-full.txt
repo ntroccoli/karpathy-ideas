@@ -539,7 +539,7 @@ articles and files has no classical version, because no program could compute ov
 
 ## Context
 
-- Post of 2026-04-30, written by him. The blog text of the same day is an LLM-made summary of the talk that he checked.
+- Post of 2026-04-30, written by him. His blog has an LLM-written summary and a cleaned transcript of the talk; he read both.
 - Each example has its own idea: [Some apps should disappear into the model](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-30-some-apps-should-disappear.md),
   [Software 3.0](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-17-software-3-0-english-as-programs.md) (installers as text) and
   [Let an LLM compile and maintain your knowledge base](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-llm-knowledge-bases.md).
@@ -584,12 +584,12 @@ Date: 2026-04-30 · Kind: practice · Source: https://karpathy.bearblog.dev/sequ
 
 # Find valuable domains that are verifiable and undertrained
 
-Karpathy gives founders one concrete angle. Look for a field that is worth a lot, easy to check and
-little trained on by frontier labs. If you can build an environment where a model tries actions and
-gets a reliable reward, you may improve it by finetuning or reinforcement learning even when
-the base model is weak there. Coding and maths are already heavily targeted. Many economically
-important fields may have verifiable structure that nobody has used yet. He calls this a
-startup wedge.
+Asked what founders should do while the labs race ahead in coding and maths, Karpathy gives one
+angle. A task that can be checked is tractable, because reinforcement learning can train on it at
+length. That holds even when the labs do not focus on it. If you can build such an environment, or
+diverse examples, you can finetune a model yourself, with good results. He says
+that there are valuable environments that are not in the mix of the frontier labs, and he keeps his
+own examples to himself. The LLM-written summary of the talk calls this a startup wedge.
 
 ## Apply
 
@@ -603,8 +603,8 @@ startup wedge.
 - Builds on [Jagged intelligence follows verifiability and training focus](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-jagged-intelligence-follows-verifiability.md) and
   [Software 2.0 automates what you can verify](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-17-software-2-automates-what-you-can-verify.md).
 - Our reading: this is a founder hypothesis from a talk, not a tested result.
-- Source: his blog post of 2026-04-30, an LLM-made summary of his Sequoia Ascent 2026 talk that
-  he checked and published, with the video linked.
+- Source: the transcript of his Sequoia Ascent 2026 talk, cleaned by an LLM. He published it on his blog on
+  2026-04-30 after an LLM-written summary, and read both.
 
 ---
 
@@ -615,15 +615,15 @@ Date: 2026-04-30 · Kind: practice · Source: https://karpathy.bearblog.dev/sequ
 If agentic engineering is the new core skill, interviews should test it. Karpathy finds coding
 puzzles a poor match now. He suggests a different task: for example, build a copy of Twitter
 that agents use, get it to a high and safe standard, and let agents simulate activity on it. Then ten Codex agents try to
-break it, and they should fail. This tests
-whether the candidate can split work for agents, write useful specs, keep quality while moving
-fast, review generated work, harden a system, and use agents as leverage instead of producing
-slop. He expects the "10x engineer" gap to widen for people who master these workflows.
+break it, and they should fail. He would watch
+people build a bigger project with the tools they use. The LLM-written summary of the talk lists what this
+tests: splitting work for agents, useful specs, quality at speed, review of generated work, and
+hardening a system. He expects the "10x engineer" gap to widen for people who are very good at this.
 
 ## Apply
 
 - Our reading: give candidates a multi-hour project, a free choice of agent tools, and a deployment target.
-- Score the spec, the review notes, the tests and the security result, not only the final app.
+- Our reading: score the spec, the review notes, the tests and the security result, not only the final app.
 - Run a red-team agent against the result and ask the candidate to fix what it finds.
 - Our reading: ask them to explain a design choice the agent made and why they kept or changed it.
 
@@ -631,8 +631,8 @@ slop. He expects the "10x engineer" gap to widen for people who master these wor
 
 - It follows from
   [Vibe coding raises the floor; agentic engineering raises the ceiling](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-04-agentic-engineering-vs-vibe-coding.md).
-- Source: his blog post of 2026-04-30, an LLM-made summary of his Sequoia Ascent 2026 talk that
-  he checked and published, with the video linked.
+- Source: the transcript of his Sequoia Ascent 2026 talk, cleaned by an LLM. He published it on his blog on
+  2026-04-30 after an LLM-written summary, and read both.
 
 ---
 
@@ -643,9 +643,9 @@ Date: 2026-04-30 · Kind: practice · Source: https://karpathy.bearblog.dev/sequ
 Karpathy built MenuGen as a normal web app: OCR the menu, generate a picture for each dish,
 show the page. It needed a front end, APIs, deployment, auth and payments. He later saw a
 version where you photograph the menu and a multimodal model draws the dishes straight onto the
-image. Most of the app is gone, and the network turns input media into output media. His
-lesson for founders: AI is not only a faster way to build old apps. Some apps should stop
-being apps. The old stack wrapped code around a conversion that the model can do directly.
+image. Most of the app is gone, and the network turns input media into output media. His lesson:
+do not see AI only as a faster way to do what exists. That app should not exist, because the network
+now does the work that all the code in between did.
 
 ## Apply
 
@@ -658,9 +658,11 @@ being apps. The old stack wrapped code around a conversion that the model can do
 ## Context
 
 - In the 2025 MenuGen post he already asked whether the app could be just a prompt, like a
-  custom GPT or an artifact. The 2026 summary gives the answer. See
+  custom GPT or an artifact. The 2026 talk gives the answer. See
   [Vibe coding a real app is easy locally and hard to ship](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-04-27-vibe-coding-real-app-lessons.md).
-- The text is an LLM-made summary of his Sequoia talk that he published on his blog.
+- Source: the transcript of his Sequoia 2026 talk on his blog, and his own X post of 2026-04-30. The wider
+  claim, that some apps should stop being apps, is worded that way only in the LLM-written summary; in his
+  post he says that they "perhaps" should not exist.
 - First raised on 2025-11-23: when a user had an image model add a photo of each dish to a menu, he called it a
   fully neural MenuGen.
 - The wider question: [Look past speedups](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-30-ask-what-was-impossible-before.md).
@@ -954,7 +956,7 @@ picks sources and asks questions; the LLM does the bookkeeping that makes people
 - How to structure it: [An LLM wiki has three layers and three operations](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-04-llm-wiki-layers-and-operations.md).
   Ownership: [Personal AI memory should be explicit files](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-04-explicit-personal-memory-as-files.md).
   Inputs: [Convert books and PDFs with an agent](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-convert-documents-with-an-agent.md).
-- At Sequoia 2026 he called this his clearest example of information work that no classical
+- At Sequoia 2026 he gave this as an example of information work that no classical
   program could do: see [understanding is the bottleneck](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-31-understanding-is-the-bottleneck.md).
 
 ---
@@ -966,10 +968,10 @@ Date: 2026-03-31 · Kind: practice · Source: https://x.com/karpathy/status/2038
 The line in the title is by @yacineMTB (2026-02-04), and Karpathy cites it often. He said he
 thinks about this often, because he feels it become the bottleneck. What is in his head is private
 to the LLM. It does not know what he knows, and he does not know what he does not know, so the
-"mind meld" works only moderately well. He returned to the line at Sequoia Ascent 2026. Even if
-agents do more of the work, a human must know what is worth building, which question matters,
-which result looks wrong and which trade-off is fine. This is why he likes LLM knowledge bases:
-they turn information into understanding, not only answers. A reply on his wiki workflow makes
+"mind meld" works only moderately well. He returned to the line at Sequoia Ascent 2026. The
+agents still need someone to direct them. That person must know the goal, the reason for it and what to
+ask for, and without understanding they direct badly. This is one reason why he likes
+LLM knowledge bases: each new view of the same information gives him insight. A reply on his wiki workflow makes
 the same point: LLM tools let you skip writing, but not reading and thinking.
 
 ## In his words
@@ -990,7 +992,7 @@ the same point: LLM tools let you skip writing, but not reading and thinking.
 ## Context
 
 - X reply of 2026-03-31; Sequoia Ascent 2026 fireside chat, published on his blog on 2026-04-30.
-  The blog text is an LLM-made summary that he checked and posted.
+  The points here are in its transcript.
 - Related: [LLM knowledge bases](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-02-llm-knowledge-bases.md),
   [Explain things to agents](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-explain-to-agents-not-people.md) and
   [Work rises into oversight](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-10-02-oversight-and-discardable-software.md).
@@ -1393,10 +1395,8 @@ explanation is a guess: labs train with reinforcement learning, which works best
 can be checked, such as code that passes tests. Softer skills improve less: grasping what you
 meant, knowing when to ask a clarifying question, humour. Models still tell the same old joke about
 atoms that "make everything up", yet work for hours on a coding task. At Sequoia Ascent 2026 he
-added a second axis. Skill also depends on what labs chose to emphasise in pretraining data,
-post-training and RL. GPT-4's gain at chess may have come from more chess data in the mix.
-Models come with no manual, so the practical question is whether your task is "on the model's
-rails". If not, it may fail in basic ways.
+added a second axis. Skill also depends on what labs care about: what they put into the training data and the RL environments. GPT-4's gain at chess may have come from more chess data in the mix.
+Models come with no manual, so you must find out whether your task is "on the rails" of that training. If not, the model struggles.
 
 ## Apply
 
@@ -1405,12 +1405,13 @@ rails". If not, it may fail in basic ways.
   review by hand.
 - Our reading: tell the agent to ask a question when the request is unclear. It will not always do it alone.
 - Do not infer skill in one area from skill in another. Test on your own task.
-- When your task is off the rails, add context, tools, your own evals or finetuning.
+- When your task is off the rails, look at finetuning or do some of the work yourself. The LLM-written
+  summary of the talk adds better context, tools and your own evals.
 
 ## Context
 
-- From the No Priors episode of 2026-03-20; the second axis is from the Sequoia Ascent 2026 talk,
-  published on his blog on 2026-04-30 as an LLM-made summary that he checked. The cause is his
+- From the No Priors episode of 2026-03-20; the second axis is from the Sequoia Ascent 2026 talk
+  (transcript on his blog, 2026-04-30). The cause is his
   hypothesis, not a measured result, and he is not fully satisfied with it. In his own notes on the talk he
   adds money: expected revenue decides what labs put into RL training.
 - Builds on [Software 2.0 automates what you can verify](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-11-17-software-2-automates-what-you-can-verify.md)
@@ -2178,7 +2179,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
 ## Apply
 
 - Use vibe coding (accept output unchecked) only for throwaway work.
-- For real software, do the whole job as he lists it: design the spec, supervise the plan, read the diffs, write tests, build evaluation loops, manage permissions, and give each agent its own worktree.
+- For real software, do the whole job, as the LLM-written summary of his 2026 talk lists it (he read and published it): design the spec, supervise the plan, read the diffs, write tests, build evaluation loops, manage permissions, and give each agent its own worktree.
 - Our reading: treat agent use as a skill: write down what works, and share it with the team.
 
 ## Context
@@ -2187,7 +2188,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
   does not replace that idea: he still calls vibe coding fine for throwaway work and prototypes,
   and adds a professional mode beside it.
 - Related: [Coding agents make subtle conceptual mistakes, so watch them](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-coding-agents-make-subtle-conceptual-mistakes.md) and [Expertise may matter more with agents, not less](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-expertise-multiplier-generalists-and-10x.md).
-- Sequoia 2026 summary (blog): vibe coding raises the floor, agentic engineering raises the
+- At Sequoia 2026 (transcript on his blog): vibe coding raises the floor, agentic engineering raises the
   ceiling. His example of why a human must review: in MenuGen the agent matched Stripe payments
   to users by email, which can differ from the login email. He insisted on persistent user IDs.
   See [Vibe coding a real app](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-04-27-vibe-coding-real-app-lessons.md).
@@ -2444,9 +2445,8 @@ Karpathy reports a fast change in his own work. In November 2025 about 80% of hi
 manual with autocomplete. In December about 80% was agent coding with edits on top. He calls it
 the biggest change in his workflow in about 20 years, and it took a few weeks. He thinks agents
 (Claude and Codex in particular) crossed a threshold of coherence: generated chunks became larger
-and more reliable. At Sequoia Ascent 2026 he described the new unit of work as a "macro action":
-implement a feature, refactor a subsystem, research a library, set up a service, write tests and
-fix failures, compare approaches. The programmer becomes an orchestrator of agents. He guesses that
+and more reliable. In March 2026 he called the new
+unit of work a "macro action", such as a whole feature handed to one agent. He guesses that
 a double-digit share of engineers already work this way, while public awareness is in the low
 single digits. Writing code by prompt feels odd, a little like cheating.
 
@@ -2470,8 +2470,9 @@ single digits. Writing code by prompt feels odd, a little like cheating.
   and [Coding agents make subtle conceptual mistakes](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-coding-agents-make-subtle-conceptual-mistakes.md).
   On 2026-02-25 he repeated that agents mostly failed before December; see
   [Delegate long tasks](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-02-25-delegate-long-tasks-decompose-well.md).
-- The Sequoia text (blog, 2026-04-30) is an LLM-made summary of the talk that he checked and
-  posted.
+- At Sequoia Ascent 2026 he told it again: since December the chunks came out fine, and he could not remember
+  the last correction. The LLM-written summary of that talk adds a list of macro actions: implement a feature,
+  refactor a subsystem, research a library, set up a service, write tests and fix failures, compare approaches.
 - This replaces his earlier tool mix. It supersedes
   [Coding agents are weak on novel code](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-10-17-coding-agents-weak-on-novel-code.md)
   (October 2025: he found autocomplete the best fit for him) and
@@ -2527,13 +2528,13 @@ optimize it while it keeps the output correct.
   every change.
 - Give the agent the tool it needs to see the result (browser, logs, benchmark), so it can
   loop without you.
-- For a small utility, try a spec, tests as input and output pairs, and one line: "Implement this until all
-  tests pass."
+- Our reading, after Drew Breunig's whenwords (see Context): for a small utility, try a spec, tests as input
+  and output pairs, and a prompt that tells the agent to work until all tests pass.
 
 ## Context
 
-- In a reply the same day he called spec-driven development the limit of the move from imperative to declarative: being declarative entirely. He named an example that impressed him,
-  [whenwords](https://www.dbreunig.com/2026/01/08/a-software-library-with-no-code.html) by Drew Breunig: a library with
+- In a reply the same day he called spec-driven development the limit of the move from imperative to declarative: being declarative entirely. He linked an example that he called
+  extreme and early, but inspiring: [whenwords](https://www.dbreunig.com/2026/01/08/a-software-library-with-no-code.html) by Drew Breunig: a library with
   no code. It holds a spec and test cases, and your agent writes the code in your language.
 - From a long post of notes after weeks of coding mostly with Claude Code, written after models
   reached a new level of coherence in December 2025.
@@ -3142,8 +3143,8 @@ Karpathy asked for a measurable definition of "slop". He feels he can judge a sl
 
 - Post and replies of 2025-11-22. He suggested using small series of LLMs and thinking-token budgets as ways to measure it.
 - Related: [The slopacolypse of 2026](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-slopacolypse-2026.md) and [Self-distillation: slop leaks](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-05-01-self-distillation-slop-leaks.md).
-- In December 2025 he described the opposite, "food for thought": a text that makes your own
-  thinking after it rewarding. He says that LLMs have no equivalent of this.
+- In December 2025 he described "food for thought": a text that makes your own thinking after it rewarding.
+  He says that LLMs have no equivalent of this. Our reading: it is the opposite of slop.
 
 ---
 
@@ -4706,9 +4707,8 @@ weights of a neural network, which you shape with data and an optimizer instead 
 Software 3.0 starts when an LLM becomes programmable: your prompt, in plain English, is the
 program. He shows a sentiment classifier that can be Python, a trained network or one prompt.
 At Tesla he saw neural networks take over work from C++ code, and he expects the same flow now
-toward prompts. At Sequoia Ascent 2026 he widened the frame: the program is the whole context
-window (prompts, examples, tools, memory, instructions), and the LLM interprets it. An installer
-can be text that an agent reads and adapts to each machine: less precise, more adaptive. His
+toward prompts. At Sequoia Ascent 2026 he widened the frame: what is in the context window is your lever, and the LLM is the interpreter. An installer can be
+text that an agent reads and fits to each machine. His
 advice to new engineers: be fluent in all three, because each has strengths.
 
 ## Apply
@@ -4729,8 +4729,8 @@ advice to new engineers: be fluent in all three, because each has strengths.
 - Talk at YC AI Startup School, 2025-06-17. He first described Software 2.0 in 2017: [In Software 2.0 the dataset is the source code](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2017-11-11-the-dataset-is-the-source-code.md).
 - Later talks reuse the frame: see [Some apps should disappear into the model](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-04-30-some-apps-should-disappear.md).
 - The same talk compares LLMs to operating systems: [LLMs are like 1960s operating systems](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-17-llms-are-1960s-operating-systems.md).
-- The Sequoia text (blog, 2026-04-30) is an LLM-made summary of the talk that he checked and
-  posted. He gives the same points in his own words in a [post of the same day](https://x.com/karpathy/status/2049903821095354523). Related: [Context engineering](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-25-context-engineering.md) and
+- The Sequoia points are in the transcript on his blog (2026-04-30) and, in his own words, in a
+  [post of the same day](https://x.com/karpathy/status/2049903821095354523). Related: [Context engineering](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-06-25-context-engineering.md) and
   [The LLM OS](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2023-09-28-llm-as-operating-system-kernel.md).
 
 ---
@@ -5086,8 +5086,8 @@ Hacker News.
 - Related: [HackerTube](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-11-01-hackertube-weekend-app.md) shows the same urge to rebuild your
   own feed.
 - In December 2026 he said why X no longer works for him: engagement farming, pile-ons, extreme
-  views, spam and bots. A small part of high quality still brings him back, but he often regrets the
-  attention.
+  views, spam and bots. A small part of high quality still brings him back, but overall he
+  feels malaise and regretted attention.
 
 ---
 
@@ -5400,8 +5400,8 @@ CLI let Claude build a terminal dashboard in about three minutes.
   model would wrongly assume, such as what the library does not work with, and then gives each link
   one line.
 - Offer every important action as a CLI command or API call with clear help and machine-readable
-  output. His 2026 list adds structured logs, setup without a screen, limited permissions and a
-  record of each action.
+  output. The LLM-written summary of his 2026 talk, which he read and
+  published, adds structured logs, setup without a screen, limited permissions and a record of each action.
 - Search your docs for the word "click" and put a command beside each one. He showed Vercel doing
   this with cURL. Our reading: test by asking an agent to do the setup, and count the steps that
   need an account or a browser.
@@ -5412,8 +5412,8 @@ CLI let Claude build a terminal dashboard in about three minutes.
 
 - Posts of 2025-03-12, 2025-04-21 and 2025-07-10 (what would a paper for an LLM look like?), the
   YC talk of 2025-06-17, and the "Build. For. Agents." post of 2026-02-24. At Sequoia 2026 he
-  listed the same surfaces: markdown docs, CLIs, APIs, MCP servers, schemas and copy-paste agent
-  instructions.
+  asked again for docs made for agents, with a text to paste into his own. The longer list of surfaces
+  (APIs, MCP servers, schemas, logs) is only in the LLM-written summary of that talk.
 - Related facets: [Make the whole DevOps lifecycle agent-native](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-26-devops-as-code-for-agents.md),
   [Apps should be APIs](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-apps-become-apis-agents-are-glue.md),
   [Explain things to agents](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-03-20-explain-to-agents-not-people.md) and
@@ -5476,7 +5476,7 @@ surprising; he guessed at taste, a small sample, or weak examples, and waited fo
 ## Apply
 
 - Compare a new large model with the older one on creative and open tasks, not only on math or code.
-- Compare two models blind, as he did: one prompt, two answers side by side labelled only A and B,
+- Compare two models blind, as readers did in his poll: one prompt, two answers side by side labelled only A and B,
   the new model not always on the same side. Choose first, reveal after.
 - Judge with careful side-by-side reading; a quick poll mixes taste levels and small samples.
 - Look for the odd phrases, tropes and formulaic parts in the older answer, which a careful reader
