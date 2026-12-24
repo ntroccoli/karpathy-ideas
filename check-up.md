@@ -46,7 +46,15 @@ Then end your turn and wait for the answer.
 
 Note what went wrong, was done twice, waited for a person or cost much, each with its evidence: a count,
 a file, a date. To count from session logs, read "Measuring from session logs" in `checklist.md`. Write
-"not shown" where no number can be had.
+"not shown" where no number can be had. Give times in the person's own clock.
+
+Two things before you match anything:
+
+- **List what the person complained about** in the recent sessions and in their answer, in their own
+  words. Each complaint gets an answer in the report.
+- **Take the problem that cost most and follow it to its cause.** Run the thing, count how often it
+  happens, and look for others of the same kind. A problem that is half understood gets an idea hung on
+  its first fact, and the real fault stays.
 
 ## 4. Match, both ways
 
@@ -72,24 +80,36 @@ ideas speaks to stays in the report as yours.
 
 ## 6. Report, short enough to read at once
 
-Open with the one thing that matters most, and why. Then two parts. **Fixes:** it has already cost
-something here. **Worth trying:** he does it, this project does not, and this is what it would look like
-here; never marked "do". Each entry has every line:
+Open with the one thing that matters most, and why. Then two parts.
+
+- **Fixes:** it has already cost something here.
+- **Worth trying:** what he brings. A way of working that this person would not have thought of, tied to
+  something they do every week, and what it would look like here; never marked "do". Leave out a general
+  precaution with nothing seen here. An empty part is a good answer.
+
+Each entry has every line:
 
 ```text
 N. <short title>
-   - He said (<date>): <his idea in one or two sentences, in your own words>. [<idea title>](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>). <"It fits directly." or "Our reading: he said it about <what>.">
+   - He said (<date>): <what the summary part of the idea file says he said, in one or two sentences of your own>. [<idea title>](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/<file name>). <"It fits directly." or "Our reading: he said it about <what>; <what we add to it>.">
    - Here: <what this project does today, with the evidence>
    - Change: <the change, and where it lives>. Done when: <the check that proves it>
    - Costs you: <prompts, clicks, waiting, tokens>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
 ```
 
-Name no idea that you did not open. Quote no more than the quote in its file, and say "Anthropic period"
-where the idea is marked so.
+"He said" holds only what the summary part of the file, the text under its title, says he said. The Apply
+steps of a file are ours: what comes from them goes after "Our reading:". Name no idea that you did not
+open. Quote no more than the quote in its file, and say "Anthropic period" where the idea is marked so.
 
-Then "Found, but not from his ideas": one line each, with the evidence. Then one line on what is fine as
-it is. End with what the person can say: "apply the ones marked do", numbers, or "apply none".
+Then:
+
+- "What you said": each complaint from step 3 in the person's words, with its answer: the number of a
+  proposal, "fixed, seen by <what>", or "nothing I would defend".
+- "Found, but not from his ideas": one line each, with the evidence.
+- One line on what is fine as it is.
+
+End with what the person can say: "apply the ones marked do", numbers, or "apply none".
 
 ## 7. Apply what they chose
 
