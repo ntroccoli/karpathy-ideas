@@ -32,7 +32,8 @@ What to know about an idea file:
 
 ## Idea file format
 
-File name: `ideas/YYYY-MM-DD-short-slug.md` (date of the source, lowercase slug, hyphens).
+File name: `ideas/YYYY-MM-DD-short-slug.md` (date of the source, lowercase slug, hyphens). A post's
+date may be his local date or the UTC date; do not rename a file for that.
 
 ```markdown
 ---
@@ -146,8 +147,9 @@ Field rules:
 5. The steps of the three ways live in `skills/`; `build.mjs` copies them into `llms.txt`. Change them
    there. The prompts are in `README.md` and `docs/review.md`, each under a `<!-- prompt: ... -->`
    line that the maintainer's checks read.
-6. For a release, set `version` in `.claude-plugin/plugin.json` to the release tag with three parts
-   (`2026.12.1`, `2027.1.0`): people with the plugin get an update only when it changes.
+6. The `version` in `.claude-plugin/plugin.json` follows the release tag, in three parts (`2026.12.1`,
+   `2027.1.0`): installed copies update only when it changes. Name the release in the heading of its
+   `log.md` entry, "(release 2026.12.1)"; `validate.mjs` compares the two.
 7. Commit with Conventional Commits (below). One logical change per commit.
 
 ## Commit messages
@@ -168,4 +170,6 @@ and three Apply steps.
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 ```
 
-Commits made with an AI assistant keep the `Co-Authored-By` trailer. A human reviews every claim.
+Commits made with an AI assistant keep the `Co-Authored-By` trailer. An agent that did not write a
+new idea checks it against its source; scripts check quotes and links; the maintainer decides what
+the project does.

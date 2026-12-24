@@ -101,6 +101,19 @@ for (const { file, meta, body, error } of ideas) {
   }
 }
 
+// Installed plugins update by the version, so it follows the newest release named in a log.md heading.
+{
+  const { readFileSync } = await import('node:fs');
+  const text = (f) => readFileSync(join(IDEAS_DIR, '..', f), 'utf8');
+  const release = text('log.md').match(/^## .*\(release (\d+)\.(\d+)(?:\.(\d+))?\)/m);
+  const { version } = JSON.parse(text('.claude-plugin/plugin.json'));
+  if (!release) err('log.md', 'no heading names a release, such as "(release 2026.12.1)"');
+  else {
+    const want = [release[1], release[2], release[3] || '0'].map(Number).join('.');
+    if (version !== want) err('.claude-plugin/plugin.json', `version is ${version}, the newest release in log.md is ${want}`);
+  }
+}
+
 if (errors.length) {
   console.error(`${errors.length} problem(s):\n` + errors.map(e => '  ' + e).join('\n'));
   process.exit(1);

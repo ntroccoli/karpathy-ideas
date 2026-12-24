@@ -89,10 +89,10 @@ An LLM that cannot browse can take [llms-full.txt](llms-full.txt), every idea in
 
 ## How it is maintained
 
-By its author with [Claude Code](https://claude.com/claude-code), about once a month: new public
-posts are collected, ideas are written or revised, and a human reviews the result before it is
-published. Corrections are welcome: a wrong date, a broken link, a summary that misreads the source.
-See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+With [Claude Code](https://claude.com/claude-code), about once a month. An agent collects new public
+posts and writes or revises the ideas; a second agent that did not write them checks the new ones
+against their sources; scripts check quotes and links; the maintainer decides what the project does.
+Corrections are welcome: a wrong date, a broken link, a summary that misreads the source. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Legal
 

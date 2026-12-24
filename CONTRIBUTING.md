@@ -39,7 +39,8 @@ fix(idea): correct the source date of the autoresearch note
 ## AI assistance
 
 This repository is maintained with Claude Code. AI-assisted commits keep a `Co-Authored-By`
-trailer, and a human reviews every change. If you use AI tools for a contribution, say so.
+trailer. A second agent checks new ideas against their sources, scripts check quotes and links, and
+the maintainer decides what the project does. If you use AI tools for a contribution, say so.
 
 ## Conduct
 
