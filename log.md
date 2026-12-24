@@ -3,6 +3,32 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — the check-up starts from his ideas (release 2026.12.5)
+
+- **What changed for you:** the check-up now reads the list of all his ideas before it looks at your project,
+  and every proposal comes from one of them: what he said, with the date and the link, what happens in your
+  project, the change and its cost. The prompt in the [README](README.md) is the same.
+  - **You ran the check-up before:** there is no need to run it again. If you do, the report is new: it
+    names ideas that the checklist did not link, and it answers what you complained about, in your words.
+  - **You have a record:** it is read as your own decisions. What you declined stays closed.
+  - **You saved an older prompt:** it still works, and leads to the new steps. Add "Ask all 17." to have
+    the 17 questions measured as well.
+  - **You have the plugin:** update it; `review` follows the new steps.
+- **Why:** the purpose is to bring his ideas into your project, not to fix it in general. The check-up of
+  2026.12.4 could reach the 50 ideas that the checklist links, out of 240, and in our runs it named an idea
+  by its title and link without opening it.
+- **Changed:**
+  - New file [check-up.md](check-up.md): the steps your agent follows. It asks two questions, not three.
+  - The agent opens every idea file before it names the idea, and says in "He said" only what he said. What
+    is ours is marked "Our reading".
+  - A fault that none of his ideas speaks to gets one line and no proposal.
+  - Every idea file ends the line under its title with its own address. The agent copies a link from there,
+    and asks each link once before it sends the report.
+  - The download is deleted before the report is sent.
+  - [checklist.md](checklist.md) keeps its 17 questions, the record's layout and how to count from session
+    logs. Its procedure is used when you ask for all 17.
+- **Checklist impact:** none; the questions are the same.
+
 ## 2026-12-24 — the check-up with Karpathy's ideas is back (release 2026.12.4)
 
 - **What changed for you:** the check-up of 2026.12.2 is the check-up again. The two short texts of 2026.12.3

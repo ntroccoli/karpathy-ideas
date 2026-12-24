@@ -21,7 +21,8 @@ steps. Not affiliated with or endorsed by Andrej Karpathy.
 Three ways, the same in `README.md`, `llms.txt`, `checklist.md` and the skills:
 
 1. **A one-time check-up:** the user wants to know what to change in how they work with coding
-   agents. Read `checklist.md` in full; its last part is the procedure.
+   agents. Read `check-up.md` in full: it is the procedure. `checklist.md` holds 17 questions for
+   whoever asks for all of them, the record's layout and how to count from session logs.
 2. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`.
 3. **A task at hand:** the user is about to do something. Follow the steps in
    `skills/ideas/SKILL.md`, "A task at hand".
@@ -137,9 +138,12 @@ Field rules:
   a procedure section, not in an idea file.
 - Leave nothing of ours behind: the check-up writes a record only when the user asks for one or the
   project already has one, and both skills run only when the user calls them.
-- Our own practices (how to run the checklist, record files, report formats) go only in clearly
-  labelled procedure sections, such as "How to run this checklist", and in the skills. Never
-  present them as his ideas.
+- Our own practices (how to run the check-up, record files, report formats) go only in clearly
+  labelled procedure files and sections, such as `check-up.md` and "How to run this checklist", and
+  in the skills. Never present them as his ideas.
+- The check-up proposes only what an idea of his brings. A report line "He said" holds only what the
+  summary part of an idea file says he said; a fault that none of his ideas speaks to gets one line
+  and no proposal.
 
 ## Writing style
 

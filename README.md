@@ -1,8 +1,8 @@
 # Karpathy Ideas
 
-Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that measures
-how you work with them against his ideas. Paste one prompt, answer three questions, pick changes, and
-you are finished.
+Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that holds how
+you work with them against his ideas. Paste one prompt, answer two questions, pick changes, and you are
+finished.
 
 **Unofficial.** Karpathy did not write, review or endorse this. The summaries are in our own words
 and link to his; the steps are ours.
@@ -15,10 +15,14 @@ and link to his; the steps are ours.
 
 <a id="2-a-project-review"></a><a id="step-1-review-first-time-or-again"></a><a id="step-3-revisit-later"></a>
 
-- **What it looks at:** how you work with coding agents, in the project you run it in and in your
-  user-level agent files (instructions, settings, skills). Do tools enforce your rules? Does a person
-  still review the code? What may agents run and read? And what your answers and recent sessions point
-  to, such as long sessions, vague requests or the wrong model for the work.
+- **What it does:** your agent first reads the list of his ideas, one line each. Then it reads how you
+  work with coding agents: the project you run it in, your user-level agent files (instructions,
+  settings, skills) and two or three recent sessions. It matches your problems with his ideas, and his
+  ideas with your project, and opens every idea before it writes about it.
+- **What you get:** proposals that each come from an idea of his: what he said, with the date and the
+  link, what happens in your project, the change and what it costs you. It also answers what you
+  complained about, in your own words. A fault that none of his ideas speaks to gets one line and no
+  proposal: the purpose is to bring his ideas into your project, not to fix it in general.
 - **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
   record, no plugin, no line that names this project.
 - **What it does not promise:** fewer tokens.
@@ -31,16 +35,17 @@ Open your agent in the project, best in a fresh session, and paste this as it is
 Do a one-time check-up of how I work with coding agents, in this project and in my user-level agent files. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete the downloaded files when we are done.
 ```
 
-You get numbered proposals, each with the idea of his that it comes from and the link, what it costs
-you and a recommendation. Say "apply the ones marked do", "apply 1 and 3" or "apply none". Nothing
-changes before that.
+It asks you two things and waits: what the project is for, and what has gone wrong or annoyed you
+lately. Then you get numbered proposals. Say "apply the ones marked do", "apply 1 and 3" or "apply
+none". Nothing changes before that.
 
-![The check-up: paste one prompt, answer three questions, pick changes, finished. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
+![The check-up: paste one prompt, answer two questions, pick changes, finished. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
 
 - **It reads private files:** [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
 - **Will you run it again?** Ask the agent to keep a record ([details](docs/review.md)).
-- **All 17 questions:** it always measures three and asks the others when something points to them. To
-  have every one measured, add "Ask all 17." after the prompt ([details](docs/review.md#all-17-questions)).
+- **All 17 questions:** the check-up starts from his ideas, not from a list of questions. To have the 17
+  questions of the [checklist](checklist.md) measured as well, add "Ask all 17." after the prompt
+  ([details](docs/review.md#all-17-questions)).
 
 Reviewed between 2026-11-09 and 2026-11-15? Run it again: it repairs what
 [size limits of ours](corrections.md#c1-size-limits-of-ours-2026-11-09-to-2026-11-15) cut.
@@ -150,7 +155,8 @@ To remove it: `/plugin uninstall karpathy-ideas@karpathy-ideas`, then
 - **His newest view:** when he changes his mind, the older idea links to the newer one. Ideas marked
   *(Anthropic period)* are about Claude or Anthropic and date from after he
   [joined the company](https://en.wikipedia.org/wiki/Andrej_Karpathy) on 2026-05-19.
-- **[The checklist](checklist.md)** behind the check-up: 17 questions, each with its ideas.
+- **[check-up.md](check-up.md):** the steps your agent follows in the check-up. **[The
+  checklist](checklist.md):** 17 questions, each with its ideas, measured when you ask for them.
 - **[log.md](log.md)** says what each update added and what it changes for you, and
   **[corrections.md](corrections.md)** what we got wrong and how to repair it.
 

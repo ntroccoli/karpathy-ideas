@@ -1,7 +1,7 @@
 # The check-up, in more detail
 
 Our procedure, not Karpathy's ideas. The [README](../README.md#1-a-one-time-check-up) has the prompt;
-the [checklist](../checklist.md#how-to-run-this-checklist) has the steps the agent follows.
+[check-up.md](../check-up.md) has the steps the agent follows.
 
 ## What the agent can see
 
@@ -12,7 +12,7 @@ from somebody else and a way to send data out are the three parts of the "lethal
 [Karpathy shared](../ideas/2025-06-16-agent-security-is-the-wild-west.md). To lower the risk:
 
 - **Read our files first.** They are plain text: [llms.txt](../llms.txt),
-  [checklist.md](../checklist.md), [corrections.md](../corrections.md) and
+  [check-up.md](../check-up.md), [corrections.md](../corrections.md) and
   [the two skills](../skills/).
 - **Use a copy that does not change.** The Claude Code plugin is a set of files on your disk, with a
   version. It updates when you ask, unless you turn on automatic updates. To pin it, add the
@@ -32,7 +32,7 @@ In a new session, paste the report and this prompt:
 <!-- prompt: apply -->
 
 ```text
-Apply the proposals marked "do" in this review. Follow steps 7 and 8 of "How to run this checklist" in https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/checklist.md (download it with curl into a temporary folder outside this project and read it from disk): a new branch or a backup first, one proposal at a time, stop at the first check that fails and leave the later ones unapplied. Before you change a file outside this project, show me the exact text and wait for my yes. Report each check: pass or fail, and the result. Delete the downloaded files when you are done.
+Apply the proposals marked "do" in this review. Follow steps 7 and 8 of https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/check-up.md (download it with curl into a temporary folder outside this project and read it from disk): a new branch or a backup first, one proposal at a time, stop at the first check that fails and leave the later ones unapplied. Before you change a file outside this project, show me the exact text and wait for my yes. Report each check: pass or fail, and the result. Delete the downloaded files when you are done.
 ```
 
 When it is done, only your changes stay, on the branch or beside the backup the agent names.
@@ -42,18 +42,21 @@ When it is done, only your changes stay, on the branch or beside the backup the 
 Say "keep a record", and the agent writes `docs/karpathy-ideas.md`. The trade-off: without a record, a
 second run starts from zero and may propose again what you declined.
 
-With one, the same prompt does a revisit: corrections first, then the new [log](../log.md) entries and
-what has moved since. A proposal you skipped comes back only for a new idea or a changed measurement.
-A revisit is worth it when a correction applies to you, a new idea fits, or an applied change failed;
-each log entry says so in "What changed for you". To stop, delete the record.
+With one, the agent reads it as your own decisions. A proposal you declined stays closed, unless a new
+idea or a changed count speaks for it, and a [correction](../corrections.md) that applies to you comes
+first in the report. Running it again is worth it when a correction applies to you, a new idea fits, or
+an applied change failed; each [log](../log.md) entry says so in "What changed for you". To stop,
+delete the record.
 
 With the plugin, update it first: `claude plugin update karpathy-ideas@karpathy-ideas`.
 
 ## All 17 questions
 
-The check-up always measures three questions: are rules enforced by tools or only written down, does a
-person still review and understand the code, and what may agents run and read? The others are asked
-when something in the project points to them. Say "ask all 17" to have every one measured.
+The check-up starts from his ideas, not from a list of questions. It always looks at three things: are
+rules enforced by tools or only written down, who besides its author reads a change, and what may
+agents run and read? The [checklist](../checklist.md) holds 17 questions, each with his ideas and what
+to measure. Say "ask all 17" to have every one measured as well; what the agent proposes still comes
+from his ideas.
 
 ## Share what you learned (optional)
 
