@@ -3,6 +3,33 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — the check-up looks at the whole project and asks nothing (release 2026.12.6)
+
+- **What changed for you:** the check-up now goes through your project part by part, not only through the
+  way you work with coding agents, and it asks you nothing. There are two texts to paste: the first
+  reports, the second applies the proposals marked "do".
+  - **You saved the older prompt:** it still works, and gets the new steps. It is told to ask nothing.
+  - **You ran the check-up before:** run it again if you want his ideas on the project itself: its code,
+    its failures and data, its dependencies, its tests, its docs, the AI inside it.
+  - **You have the plugin:** update it; `review` follows the new steps.
+- **Why:** his ideas speak to every part of a project. In our reports whole themes stayed silent, such
+  as software for agents and learning, because the check-up read only the instruction files and the
+  sessions.
+- **Changed:**
+  - [check-up.md](check-up.md), step 4: for each part the agent opens every idea that may speak to it,
+    reads it whole, and shows the place where it shows: a file and a line, a command and its output, a
+    count. The limit of twelve ideas is gone.
+  - Step 2: no questions. The report opens with what the agent assumed and where it took your complaints
+    from. You may add a line of your own after the prompt.
+  - A "do" has already cost something in your project and never goes against a rule you wrote, because
+    one sentence applies them all.
+  - Before the report the agent runs only what you will not see, hear or lose by: no window, no sound,
+    and none of your own data copied or changed.
+  - The report ends with its reach: for each part, the ideas opened, proposed, already followed, and
+    read and not fitting with the reason; then the tool and the model that ran it.
+  - Without a part named you get a first look at every part; add "Go deep in: ..." to choose.
+- **Checklist impact:** none; the questions are the same.
+
 ## 2026-12-24 — the check-up starts from his ideas (release 2026.12.5)
 
 - **What changed for you:** the check-up now reads the list of all his ideas before it looks at your project,

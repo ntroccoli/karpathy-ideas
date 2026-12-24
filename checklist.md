@@ -353,8 +353,8 @@ is an option, and nothing is applied without their yes.
 **Since 2026.12.5 the check-up follows [check-up.md](check-up.md).** This part serves a run in which the
 person asked for all 17 questions, and it holds [the record](#the-record) and
 [how to count from session logs](#measuring-from-session-logs). Where the two differ, `check-up.md`
-wins: every proposal comes from an idea of his, with what he said, and a gap that none of his ideas
-speaks to gets one line and no proposal.
+wins: it asks the person nothing, every proposal comes from an idea of his, with what he said, and a gap
+that none of his ideas speaks to gets one line and no proposal.
 
 **The check-up** (a "review" below) covers the repository the agent works in, or the folder sessions
 start in, and the user-level files those sessions load. Run it in a fresh session: one that built the

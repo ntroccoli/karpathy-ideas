@@ -1,7 +1,7 @@
 {
   "name": "karpathy-ideas",
   "displayName": "Karpathy Ideas (unofficial)",
-  "version": "2026.12.5",
+  "version": "2026.12.6",
   "description": "Unofficial notes on Andrej Karpathy's public ideas about LLMs and agents, for a check-up of how you work with coding agents, a question, a task or something you could have. Not affiliated with or endorsed by him.",
   "author": { "name": "Nelson Troccoli Jr", "url": "https://github.com/ntroccoli" },
   "homepage": "https://github.com/ntroccoli/karpathy-ideas",

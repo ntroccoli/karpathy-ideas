@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="t d">
   <title id="t">A one-time check-up with Karpathy Ideas, and two more ways to use them</title>
-  <desc id="d">The check-up in four steps: paste one prompt; answer two questions, then the agent reads your project and holds his ideas against it; pick from the proposals; finished, with the changes you chose and nothing of ours left behind. Two more ways: browse or ask, answered with date and source; a task at hand, where the ideas that fit go into your plan. Nothing changes without your yes.</desc>
+  <desc id="d">The check-up in four steps: paste one prompt; the agent reads your project part by part with his ideas in hand and asks nothing; pick from the proposals, and a second paste applies the ones marked do; finished, with the changes you chose and nothing of ours left behind. Two more ways: browse or ask, answered with date and source; a task at hand, where the ideas that fit go into your plan. Nothing changes without your yes.</desc>
   <!-- Our own drawing (MIT). It has its own background, so it reads the same on a light and a dark page. -->
   <style>
     text { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #e6edf3; }
@@ -27,15 +27,15 @@
   <path class="line" d="M230 118H256" marker-end="url(#a)"/>
 
   <rect class="card" x="261" y="62" width="201" height="112" rx="10"/>
-  <text class="step" x="279" y="95">Answer questions</text>
-  <text class="say" x="279" y="123">Two. The agent then holds</text>
-  <text class="say" x="279" y="144">his ideas against it.</text>
+  <text class="step" x="279" y="95">It reads the project</text>
+  <text class="say" x="279" y="123">Part by part, with his</text>
+  <text class="say" x="279" y="144">ideas. It asks nothing.</text>
   <path class="line" d="M467 118H493" marker-end="url(#a)"/>
 
   <rect class="gate" x="498" y="62" width="201" height="112" rx="10"/>
   <text class="step" x="516" y="95">Pick changes</text>
   <text class="say" x="516" y="123">Each from an idea of his.</text>
-  <text class="say" x="516" y="144">"None" is fine too.</text>
+  <text class="say" x="516" y="144">A second paste applies.</text>
   <path class="line" d="M704 118H730" marker-end="url(#a)"/>
 
   <rect class="card" x="735" y="62" width="201" height="112" rx="10"/>

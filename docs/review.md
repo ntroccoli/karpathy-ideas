@@ -20,13 +20,20 @@ from somebody else and a way to send data out are the three parts of the "lethal
   prompts, clone the repository at a commit and give the agent the folder instead of the link.
 - **Take away what the check-up does not need.** With the plugin or a clone it needs no web access. It
   changes nothing before you choose, so your agent's read-only or plan mode is enough.
+- **What it may run before its report:** only what you will not see, hear or lose by. No window, no
+  sound, nothing that takes the keyboard, no write outside a scratch folder of its own, and none of
+  your own data copied or changed. A check that needs more is named in the report as not run.
 - **Keep the logs out if you prefer.** Say "do not read session logs". The agent then reads recent
   changes, and writes "not shown" where a number needs the logs.
 
 ## Apply
 
-In the same session, say "apply the ones marked do", "apply 1 and 3" or "apply none". The agent works
-on a new branch or after a backup, one proposal at a time, and stops at the first check that fails.
+In the same session, paste the second text of the [README](../README.md#step-2-make-the-changes): it
+applies the ones marked "do". Or say "apply 1 and 3", or nothing at all: until you say something,
+nothing changes. The agent works on a new branch or after a backup, one proposal at a time, and stops at
+the first check that fails. A "do" has already cost you something in this project and never goes against
+a rule you wrote, because that one sentence applies them all.
+
 In a new session, paste the report and this prompt:
 
 <!-- prompt: apply -->

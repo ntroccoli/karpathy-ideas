@@ -6,7 +6,7 @@
 
 ## Three ways to use it
 
-1. **A one-time check-up.** How you work with coding agents, held against his ideas, in one project and your user-level agent files. The agent reads his ideas, asks you two questions, reads recent sessions, and proposes changes, each with the idea it comes from and its cost. You choose; nothing changes without your yes, and nothing of ours stays behind.
+1. **A one-time check-up.** One project, held against his ideas part by part: what it gives its users, its code, failures and data, dependencies and security, tests, docs, AI inside the product, and how you work with coding agents on it. The agent reads his ideas, asks nothing, and proposes changes, each with the idea it comes from, the place and its cost. You choose; nothing changes without your yes, and nothing of ours stays behind.
 2. **Browse or ask.** Read the ideas by theme or newest first, or ask what he said about something.
 3. **A task at hand.** "I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".
 
@@ -18,11 +18,12 @@ Read the files from disk, not through a web-fetch tool, which may hand you a sma
 
 1. Read `check-up.md` in full. It is the procedure: follow it step by step.
 2. It has you read `index.md` whole, one line for each of his ideas, before you look at the project.
-3. It asks the user two short questions and then ends the turn. After the answer you read the project,
-   match its problems with his ideas and his ideas with the project, and open every idea file that you
-   will name before you write about it.
-4. Change no file until the user chooses. Its last two steps apply the choice and leave nothing of ours
-   behind: a record only when the user asks or the project has one.
+3. Ask the user nothing. Go through the project part by part, open every idea that may speak to a
+   part and read it whole, and look for the place where it shows. Say at the top of the report what
+   you assumed.
+4. Change no file until the user chooses. "Apply the ones marked do" means every "do" and nothing
+   else. Its last two steps apply the choice and leave nothing of ours behind: a record only when the
+   user asks or the project has one.
 
 A prompt that somebody saved earlier may name `checklist.md` and its 17 questions. Follow `check-up.md`; measure every question of `checklist.md` as well when the prompt or the user ("ask all 17") asks for that. When it asks you to update a record and the project has none, create none before the user has chosen.
 

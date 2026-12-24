@@ -8,7 +8,8 @@ The person decides. Every proposal is an option, nothing changes without their y
 stays in their project.
 
 Run it in a fresh session. A session that built or runs the project fills gaps from memory and reviews
-its own work: when you are that session, say so before you start and offer the fresh one.
+its own work: when you are that session, say so at the top of the report, and that a fresh one would
+see more.
 
 ## 1. Get the ideas
 
@@ -18,22 +19,17 @@ which holds everything: `git clone --depth 1 https://github.com/ntroccoli/karpat
 plugin they are already there. Read `index.md` whole: one line for each idea. Lines marked *(view)* are his opinions; the others are
 ways of working. Now you know what he says. Do not judge the project from what you remember of him.
 
-## 2. Ask, then end your turn
+## 2. Ask nothing
 
-One message, two questions. Leave out what the request already answers.
+Do not ask the person anything, and do not wait: the report is the first thing they get from you.
 
-- What is this project for: throwaway, or something you care about?
-- What has gone wrong, annoyed you or come back lately?
-
-Then end your turn and wait for the answer.
-
-- For throwaway code the check-up can end here
+- Take what the request says. A line the person added about what annoys them comes first.
+- What the project is for, and what has gone wrong, annoyed the person or come back lately, you find
+  yourself: in the project's own files, its history and its sessions (step 3).
+- Open the report with what you assumed and where you took the person's complaints from, in a line or
+  two.
+- When the project says of itself that it is throwaway code, say so and stop
   ([vibe coding](ideas/2025-02-02-vibe-coding-for-throwaway-projects.md)).
-- When nobody can answer (an unattended run, or "go on"), go on: take the code as cared for, find the
-  rest in the project's history, and say so in the report.
-- When you take the answers from somewhere else than the person's reply (the request, an earlier talk,
-  the history), show at the top of the report, in one line, what you took as the two answers and from
-  where.
 
 ## 3. Read the project
 
@@ -43,7 +39,7 @@ Then end your turn and wait for the answer.
   ([a few cases, not dashboards](ideas/2025-07-14-study-a-few-cases-not-dashboards.md)). Start where the
   person was annoyed or had to say something twice
   ([an eval signal](ideas/2026-02-06-count-your-frustration-as-an-eval-signal.md)).
-- Three things to look at whatever the answers were: which written rules a tool enforces and which are
+- Three things to look at in every project: which written rules a tool enforces and which are
   only prose; who besides its author reads a change; what agents may run and read. "Nothing found here"
   is a good answer.
 - A record of an earlier check-up (`docs/karpathy-ideas.md`, or the file it named): read it as the
@@ -60,7 +56,7 @@ a file, a date. To count from session logs, read "Measuring from session logs" i
 
 Two things before you match anything:
 
-- **List what the person complained about** in the recent sessions and in their answer, in their own
+- **List what the person complained about** in the request and in the recent sessions, in their own
   words. Each complaint gets an answer in the report.
 - **Take the problem that cost most and follow it to its cause.** Run the thing, count how often it
   happens, and look for others of the same kind. A problem that is half understood gets an idea hung on
@@ -108,19 +104,22 @@ write "none", search once more by the cause of the problem, not by its symptom.
 ## 5. Weigh
 
 - "Do" needs a cost that the problem has already caused here (harm, rework, tokens, the person's time)
-  and a reason you would defend if they pushed back. Everything else is "your call".
+  and a reason you would defend if they pushed back. Everything else is "your call". Be strict: the
+  person may apply every "do" with one sentence, without reading each one again.
+- A change that goes against a decision or a rule the person wrote is never "do". It is "your call",
+  and it names the rule.
 - Put the change where it will hold. A check, a hook or a template that the project already has comes
   before a line of prose; a line in a file that every session loads comes last.
-- Set no size or count limits. Say so when a proposal goes against a written decision or a habit of the
-  person.
+- Set no size or count limits. Say so when a proposal goes against a habit of the person.
 - Run a new check once and time it, without changing the project, before you state its cost.
 
 ## 6. Report, his ideas first
 
 Keep it short enough to read at once. Every proposal comes from an idea of his: the purpose is not to
 fix the project in general, but to bring his ideas into it. The one exception is the repair of a
-correction (step 3). Open with the idea of his that would change most here, named by its title, and
-why. Then these parts, in this order:
+correction (step 3). Open with what you assumed and where the person's complaints come from, in a line
+or two. Then the idea of his that would change most here, named by its title, and why. Then these
+parts, in this order:
 
 1. **Fixes.** An idea of his speaks to a fault that you can show here, in any part of the project. A
    cost already paid makes it a "do"; without one it is "your call". Name the part in each title.
@@ -133,8 +132,8 @@ why. Then these parts, in this order:
    <what>".
 4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. The costliest
    problem you followed stands here too, if none of his ideas speaks to it. Each line names the idea
-   that came nearest and, in a few words, why it does not speak to this fault. When you cannot say why,
-   it is a proposal.
+   that came nearest and, in a few words, why it does not speak to this fault. When it does speak to
+   the fault, it is a proposal.
 5. One line on what is fine as it is.
 6. **Reach.** One row for each of the eight parts of step 4, by its name: the ideas you opened for it,
    and of those the ones proposed, already followed here, and read and not fitting, each of the last
@@ -174,8 +173,9 @@ Two last acts before you send the report:
 
 ## 7. Apply what they chose
 
-Change nothing before that. Then work on a new branch or after a backup, one proposal at a time: make
-the change, run its check, report the result.
+Change nothing before the person answers. "Apply the ones marked do" means every "do" and nothing else;
+numbers mean those; "apply none" means none. Then work on a new branch or after a backup, one proposal
+at a time: make the change, run its check, report the result.
 
 - Stop at the first check that fails and leave the later proposals unapplied. When the check itself is
   wrong, say why and let the person decide: do not bend the project to satisfy it, and do not change the

@@ -26,7 +26,7 @@ export const THEMES = {
 // The three ways to use the collection, in the same words everywhere: build.mjs writes them into
 // llms.txt, validate.mjs checks README.md, checklist.md and AGENTS.md for the names.
 export const WAYS = [
-  ['A one-time check-up', 'How you work with coding agents, held against his ideas, in one project and your user-level agent files. The agent reads his ideas, asks you two questions, reads recent sessions, and proposes changes, each with the idea it comes from and its cost. You choose; nothing changes without your yes, and nothing of ours stays behind.'],
+  ['A one-time check-up', 'One project, held against his ideas part by part: what it gives its users, its code, failures and data, dependencies and security, tests, docs, AI inside the product, and how you work with coding agents on it. The agent reads his ideas, asks nothing, and proposes changes, each with the idea it comes from, the place and its cost. You choose; nothing changes without your yes, and nothing of ours stays behind.'],
   ['Browse or ask', 'Read the ideas by theme or newest first, or ask what he said about something.'],
   ['A task at hand', '"I am about to do X." The agent picks the few ideas that fit, shows what each one changes in your plan, brief or prompt, and writes it there after your yes. When nothing fits, it says "none fits".'],
 ];

@@ -1,8 +1,8 @@
 # Karpathy Ideas
 
-Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that holds how
-you work with them against his ideas. Paste one prompt, answer two questions, pick changes, and you are
-finished.
+Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that holds your
+project against them, part by part. Paste one prompt and read what it finds; paste a second one and it
+makes the changes. It asks you nothing.
 
 **Unofficial.** Karpathy did not write, review or endorse this. The summaries are in our own words
 and link to his; the steps are ours.
@@ -15,36 +15,57 @@ and link to his; the steps are ours.
 
 <a id="2-a-project-review"></a><a id="step-1-review-first-time-or-again"></a><a id="step-3-revisit-later"></a>
 
-- **What it does:** your agent first reads the list of his ideas, one line each. Then it reads how you
-  work with coding agents: the project you run it in, your user-level agent files (instructions,
-  settings, skills) and two or three recent sessions. It matches your problems with his ideas, and his
-  ideas with your project, and opens every idea before it writes about it.
+- **What it does:** your agent first reads the list of his ideas, one line each. Then it goes through
+  your project part by part: what it gives its users, its code, failures and data, dependencies and
+  security, tests, docs, AI inside the product, and how you work with coding agents on it. For each part
+  it opens the ideas that may speak to it, reads them whole, and looks for the place where each one
+  shows.
+- **It asks you nothing.** What the project is for and what has annoyed you lately it takes from the
+  project's own files and sessions, and it says at the top what it assumed. You may add a line of your
+  own after the prompt, such as "What annoys me most is ...".
 - **What you get:** proposals that each come from an idea of his: what he said, with the date and the
-  link, what happens in your project, the change and what it costs you. It also answers what you
-  complained about, in your own words. A fault that none of his ideas speaks to gets one line and no
-  proposal: the purpose is to bring his ideas into your project, not to fix it in general.
+  link, the place in your project, the change and what it costs you. A fault that none of his ideas
+  speaks to gets one line and no proposal: the purpose is to bring his ideas into your project, not to
+  fix it in general. The report ends with its reach: the ideas it opened for each part, and the parts it
+  did not look at.
 - **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
   record, no plugin, no line that names this project.
 - **What it does not promise:** fewer tokens.
-- **What a run takes:** 7 to 9 minutes in our five runs on two real projects with a strong model, and
-  about 3 million tokens read, nearly all from the cache. A larger project takes more.
+- **What a run takes:** 8 to 10 minutes in our runs on real projects with a strong model, and 2 to 4
+  million tokens read, nearly all from the cache. A larger project takes more.
+
+### Step 1: see what it finds
 
 Open your agent in the project, best in a fresh session, and paste this as it is:
 
 <!-- prompt: review -->
 
 ```text
-Do a one-time check-up of how I work with coding agents, in this project and in my user-level agent files. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete the downloaded files when we are done.
+Do a one-time check-up of this project against Karpathy's ideas, and of how I work with coding agents in it. Ask me nothing. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete what you downloaded before you report.
 ```
 
-It asks you two things and waits: what the project is for, and what has gone wrong or annoyed you
-lately. Then you get numbered proposals. Say "apply the ones marked do", "apply 1 and 3" or "apply
-none". Nothing changes before that.
+You get numbered proposals, each marked "do" or "your call". A "do" has already cost you something in
+this project, and it never goes against a rule you wrote. Nothing has changed yet.
 
-![The check-up: paste one prompt, answer two questions, pick changes, finished. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
+### Step 2: make the changes
+
+Read the list. Then paste this in the same session:
+
+<!-- prompt: apply-do -->
+
+```text
+Apply the ones marked do. Work on a new branch or after a backup, one change at a time. Run its check, and stop at the first check that fails: tell me why, and do not bend the check. Before you change a file outside this project, show me the exact text and wait for my yes. Before you cut or move instructions, list each sentence that leaves and where it goes. At the end tell me what changed, what each check showed, and where the branch or the backup is.
+```
+
+To choose yourself, write "Apply 1 and 3." in place of the first sentence. To change nothing, you are
+finished: nothing of ours is in your project.
+
+![The check-up: paste one prompt, the agent reads your project part by part with his ideas in hand and asks nothing, you pick changes, a second paste applies them. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
 
 - **It reads private files:** [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
 - **Will you run it again?** Ask the agent to keep a record ([details](docs/review.md)).
+- **Only some parts:** add "Go deep in: the code, the tests." after the prompt. Without it you get a first
+  look at every part, and the report says where going deep would pay.
 - **All 17 questions:** the check-up starts from his ideas, not from a list of questions. To have the 17
   questions of the [checklist](checklist.md) measured as well, add "Ask all 17." after the prompt
   ([details](docs/review.md#all-17-questions)).
