@@ -135,11 +135,13 @@ parts, in this order:
    that came nearest and, in a few words, why it does not speak to this fault. When it does speak to
    the fault, it is a proposal.
 5. One line on what is fine as it is.
-6. **Reach.** One row for each of the eight parts of step 4, by its name: the ideas you opened for it,
-   and of those the ones proposed, already followed here, and read and not fitting, each of the last
-   with its reason in a few words. A part you did not look at keeps its row, with the reason. Then one
-   line: the tool and the model that ran this check-up, as far as you know them. And, when you took a
-   first look only, the parts worth going deep in.
+6. **Your choice.** What the person can say: "apply the ones marked do", numbers, or "apply none". The
+   person may stop reading here.
+7. **Reach,** for whoever reads on. One row for each of the eight parts of step 4, by its name: the
+   ideas you opened for it, and of those the ones proposed, already followed here, and read and not
+   fitting, each of the last with its reason in a few words. A part you did not look at keeps its row,
+   with the reason. Then one line: the tool and the model that ran this check-up, as far as you know
+   them. And, when you took a first look only, the parts worth going deep in.
 
 Each entry has every line:
 
@@ -160,8 +162,6 @@ N. <short title>
 - **Copy the address of an idea from its file**, the line under its title; never type it. Name no idea
   that you did not open. Quote no more than the quote in its file, and say "Anthropic period" where the
   idea is marked so.
-
-End with what the person can say: "apply the ones marked do", numbers, or "apply none".
 
 Two last acts before you send the report:
 
