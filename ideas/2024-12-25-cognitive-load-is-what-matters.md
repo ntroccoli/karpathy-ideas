@@ -14,7 +14,7 @@ kind: practice
 
 # Cognitive load is what matters in software engineering
 
-Karpathy endorsed an essay titled Cognitive load is what matters. He called it the most true, and least practiced, viewpoint of software engineering. The idea: good code is code that a person can hold in their head. Our reading: this matters more as agents write more code, because people must still review it.
+Karpathy endorsed an essay titled Cognitive load is what matters. He called it the most true, and least practiced, viewpoint of software engineering. The idea: good code is code that a person can hold in their head. The picture he shared shows two heads. In the good one the task fills nearly all the space. In the bad one the quirks of a clever developer fill it, and little is left for the task. Our reading: this matters more as agents write more code, because people must still review it.
 
 ## Apply
 
@@ -25,3 +25,4 @@ Karpathy endorsed an essay titled Cognitive load is what matters. He called it t
 ## Context
 
 - Posted 2024-12-25. This entry only records his endorsement. Read the essay for its argument.
+- Related: [Cut options until a reader can tell which code runs](2024-07-10-if-then-else-monster.md).

@@ -3,7 +3,7 @@ title: A small cognitive core that reasons and looks facts up
 date: 2025-06-27
 source: x
 url: https://x.com/karpathy/status/1938626382248149433
-also: [https://www.dwarkesh.com/p/andrej-karpathy]
+also: [https://www.dwarkesh.com/p/andrej-karpathy, https://www.youtube.com/watch?v=hM_h0UA7upI, https://x.com/karpathy/status/1966896849929073106]
 themes: [ai-progress, research-and-training]
 summary: A model of about a billion to a few billion parameters could keep the reasoning skills, drop most memorised facts, look things up, and run on every device.
 status: current
@@ -44,3 +44,9 @@ because internet data is poor.
 - His 2025 review frames it as the "microcontroller" of LLM computing.
 - Related: [Weights are hazy memory, context is working memory](2025-10-17-weights-hazy-memory-context-working-memory.md)
   and [Fast, no-thinking LLMs fill a niche](2026-09-21-low-latency-single-token-llm-niche.md).
+- First raised on [No Priors, 2024-09-05](https://www.youtube.com/watch?v=hM_h0UA7upI): models waste
+  capacity on facts such as hashes, and even one billion parameters may be too many. He expected a
+  "company" of models: cheap workers, a strong model on top, and hard problems passed upward.
+- In September 2025, when someone noted that models under 1B parameters now beat the 175B GPT-3, he
+  recalled a 2021 paper. By a simple trend line, it estimated that 80% on grade-school maths would
+  need 10^16 parameters. Our reading: a trend along one axis misses changes in method.

@@ -24,3 +24,6 @@ Reacting to a benchmark that asks coding agents to re-create the speed-ups peopl
 ## Context
 
 - June 2025. Related: [autoresearch loop](2026-03-07-autoresearch-loop.md) and [GPT-2 training cost is falling](2026-01-31-gpt2-training-cost-falling.md).
+- The figure in the quoted paper shows what happens when an agent builds on its own earlier result:
+  it recovered about 61% of the human speed-up at the first step, 23% at the second and nothing at
+  the third. Our reading: check each step of a long chain, because errors add up.

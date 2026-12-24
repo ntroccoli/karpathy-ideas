@@ -39,4 +39,4 @@ name-dropping to win favour, and calls it a possible "uncanny valley" of emotion
 
 - These are guesses, labelled as such by him. Related:
   [memory as RL tools](2026-03-05-memory-as-rl-tools.md).
-- First raised on [2025-04-10](https://x.com/karpathy/status/1910411355300954539): he asked whether a model he uses for work needs to remember a beginner bash question.
+- A year earlier he was milder. In [February 2025](https://www.youtube.com/watch?v=EWvNQjAaOHw) he was coming round to ChatGPT's memory and liked that he could edit its entries. On [2025-04-10](https://x.com/karpathy/status/1910411355300954539) he joked that GPT might think worse of him for a beginner bash question he had asked seven months before.

@@ -41,3 +41,4 @@ code is cheap, so dependencies pile up into a brittle mess.
 - Posted 2025-07-05, with a follow-up reply and a related reply on 2025-07-06 about dependency
   bloat. The post argues from analogy; the Apply steps are our own use of it.
 - Related: [Point an agent at a library and rip out only the part you need](2026-02-11-rip-out-functionality-with-agents.md).
+- Related: [Delete features on purpose](2026-07-03-delete-features-code-is-nearly-free.md).

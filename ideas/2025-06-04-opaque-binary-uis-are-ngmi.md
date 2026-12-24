@@ -14,13 +14,15 @@ kind: practice
 
 # Opaque, binary-format tools do not fit human and AI work
 
-Karpathy argues that products with rich visual UIs, no scripting and opaque binary file formats will do badly in human-and-AI collaboration. The model must be able to read and script the tool. He names tools with a text base as lower risk, such as VS Code, Figma, Jupyter and Obsidian. The point is practical: if the agent cannot read a file or call an action, it cannot help.
+Karpathy argues that products with rich visual UIs, no scripting and opaque binary file formats will do badly in human-and-AI collaboration. The model must be able to read and script the tool. He ranks the risk. High: Adobe products, audio workstations, CAD and 3D. Medium: Blender and Unity, already partly scriptable, then Excel. Low: tools that are text already, such as VS Code, Figma, Jupyter and Obsidian. The point is practical: if the agent cannot read a file or call an action, it cannot help.
 
 ## Apply
 
 - Prefer tools and formats with a text form: markdown, JSON, code-based diagrams, scriptable CLIs.
 - When you pick a tool, check for a CLI or an export to text first.
 - Our reading: keep source files in text. Treat binary exports as build outputs.
+- If you make such a tool, do not wait for AI that clicks well: add a text format and scripting now.
+  He expects products that only wait to have a hard time.
 
 ## Context
 

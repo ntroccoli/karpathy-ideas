@@ -19,7 +19,7 @@ HackerTube: a YouTube-style site limited to 6,454 videos that people recommended
 comments over twenty years. He did everything by talking to Claude. By hand he only made a
 YouTube API key, started a server, and bought the domain. He then gave Claude the server address
 and asked it to update, secure, harden, deploy and optimize. The cost split matters. Claude first
-removed spam and links with scripts and regexes. A Claude Code workflow then sent the remaining
+filtered the comments by their links, with regexes, and dropped spam. A Claude Code workflow then sent the remaining
 comments to Sonnet for labeling. He reports over 90% of the tokens went there; the app work took
 about one million Opus tokens. He also published the data so others can rebuild.
 

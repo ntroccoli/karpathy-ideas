@@ -28,6 +28,8 @@ organisation that puts someone in charge of the topic.
   shared progress. Keep it concrete, with short example phrasings.
 - Review transcripts for flat or defensive wording and edit the persona file after each review.
 - Name one owner for the voice of your AI product.
+- Tune praise so that it means something. On the podcast he liked an agent that reacts calmly to his half-baked ideas
+  and more warmly to the good ones.
 
 ## Context
 

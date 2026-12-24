@@ -43,9 +43,9 @@ one purpose and deleted after one run.
 
 - From his 2025 review, a year after he coined "vibe coding". The fitness dashboard posts are from
   2026-02-19.
-- To a reply that a grandmother will not build an app, he answered that her agent should know
-  about apps, she should not. He called the objection a "scarcity mindset" and expects a mixed,
-  gradual change.
+- To a reply that a grandmother will not build an app, he answered that her agent should know about apps,
+  she should not. Another reader said that a food machine does not make everyone a chef. He called such
+  objections a "scarcity mindset", and expects a mixed, gradual change.
 - The same posts say products must become sensors and actuators with agent-friendly interfaces:
   see [Apps should be APIs](2026-03-20-apps-become-apis-agents-are-glue.md).
 - Earlier chat-based form: [Ask the model to write a small app just for you](2025-02-27-one-off-apps-on-demand.md).

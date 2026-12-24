@@ -3,7 +3,7 @@ title: Model outputs are silently collapsed, so synthetic data needs entropy
 date: 2025-10-17
 source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
-also: []
+also: [https://www.youtube.com/watch?v=hM_h0UA7upI]
 themes: [research-and-training, llm-psychology]
 summary: Each sample from a model looks fine but the set is narrow; training on your own output makes models worse, so seek outside variety.
 status: current
@@ -30,11 +30,15 @@ prompts for you to think with, which LLM pre-training does not do.
 ## Apply
 
 - Do not train or fine-tune on a pile of your own model's output without checking its variety.
-- Our reading: for brainstorming, make the model produce differently shaped answers (other personas, other
-  constraints) and compare them. Do not ask ten times with one prompt.
+- Force variety with a different persona in each prompt. For synthetic data he points to a set of a billion
+  short invented backgrounds: ask for the answer as told to this person, then to that one. Our reading: do
+  the same for brainstorming, and do not ask ten times with one prompt.
 - Bring human or external input into agent notes, so they do not become a loop of the same views.
 
 ## Context
 
 - Dwarkesh Patel interview, 2025-10-17. The reading-as-prompts point links to his later
   interest in LLM-written knowledge bases (see [Outsource thinking, not understanding](2026-03-31-understanding-is-the-bottleneck.md)).
+- First raised on [No Priors](https://www.youtube.com/watch?v=hM_h0UA7upI) (2024-09-05). There he
+  was more hopeful: synthetic data is the future, if you keep its variety. In the 2025 interview he
+  warns writers of the same effect: a model silently gives everyone the same text.

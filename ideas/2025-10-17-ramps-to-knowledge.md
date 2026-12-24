@@ -3,7 +3,7 @@ title: Teach by building ramps to knowledge
 date: 2025-10-17
 source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
-also: [https://x.com/karpathy/status/1937733819207151727]
+also: [https://x.com/karpathy/status/1937733819207151727, https://karpathy.github.io/2026/02/12/microgpt/]
 themes: [learning-and-education]
 summary: Find the first-order core, show it in the smallest working code, and order material so each step needs only the one before; show the pain before the fix.
 status: current
@@ -28,6 +28,9 @@ lets the student try first, so the answer is valued. His goal is many "eurekas p
 - State the problem and let the reader guess before you give the fix.
 - Ask an agent to produce a reading order where each step uses only earlier steps, and check it.
 - Ask yourself: what is the first-order part, and what is only efficiency?
+- Publish the build-up, not only the end. For
+  [microgpt](https://karpathy.github.io/2026/02/12/microgpt/) he saved six versions of one file as
+  revisions, from a table of letter pairs to the full GPT, so that each diff shows one new part.
 
 ## Context
 

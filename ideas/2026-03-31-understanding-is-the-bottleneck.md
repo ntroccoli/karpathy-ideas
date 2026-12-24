@@ -3,7 +3,7 @@ title: You can outsource thinking, but not understanding
 date: 2026-03-31
 source: x
 url: https://x.com/karpathy/status/2038791421050880489
-also: [https://x.com/karpathy/status/2041162213160091996, https://karpathy.bearblog.dev/sequoia-ascent-2026/]
+also: [https://x.com/karpathy/status/2041162213160091996, https://karpathy.bearblog.dev/sequoia-ascent-2026/, https://x.com/karpathy/status/2049907410303865030]
 themes: [learning-and-education, llm-psychology]
 summary: Agents can do the work, but your own understanding sets the limit on directing them; use LLMs to build understanding, and keep reading.
 status: current
@@ -14,7 +14,7 @@ kind: practice
 
 # You can outsource thinking, but not understanding
 
-A reader wrote that you can outsource your thinking but not your understanding. Karpathy said he
+The line in the title is by @yacineMTB (2026-02-04), and Karpathy cites it often. He said he
 thinks about this often, because he feels it become the bottleneck. What is in his head is private
 to the LLM. It does not know what he knows, and he does not know what he does not know, so the
 "mind meld" works only moderately well. He returned to the line at Sequoia Ascent 2026. Even if

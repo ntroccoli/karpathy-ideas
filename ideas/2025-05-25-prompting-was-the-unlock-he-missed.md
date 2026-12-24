@@ -3,7 +3,7 @@ title: Prompting was the unlock he missed in 2015
 date: 2025-05-25
 source: x
 url: https://x.com/karpathy/status/1926455303047970971
-also: [https://x.com/karpathy/status/1926460158063882401]
+also: [https://x.com/karpathy/status/1926460158063882401, https://x.com/karpathy/status/2098828290152944093]
 themes: [ai-progress, research-and-training]
 summary: In 2015 he missed that one set of weights could do many tasks if you just ask; a blind spot like this can move timelines more than new evidence.
 status: current
@@ -28,3 +28,5 @@ On "timeline compression", he said that in the char-rnn days one simple claim wo
 ## Context
 
 - May 2025, in a thread on short AI timelines. Related: [system prompt learning](2025-05-10-system-prompt-learning.md).
+- He repeated it in September 2026: with StackOverflow instead of Linux source code as training
+  text, he might have seen in 2015 that such a model can answer questions.

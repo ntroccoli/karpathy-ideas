@@ -3,12 +3,12 @@ title: With strong models, write shorter prompts
 date: 2026-11-01
 source: hn
 url: https://news.ycombinator.com/item?id=50323111
-also: []
+also: [https://news.ycombinator.com/item?id=50322851, https://news.ycombinator.com/item?id=50322315]
 themes: [context-and-prompting]
 summary: Strong models get the point from fewer words, and too many requirements can hold the model below what it would do on its own.
 status: current
 superseded_by:
-anthropic: false
+anthropic: true
 kind: practice
 ---
 
@@ -27,9 +27,16 @@ embarrassing.
 - Our reading: remove requirements that only restate what a good engineer would do anyway.
   Keep the ones specific to this project, which a good engineer could not guess.
 - When the model drifts, add one targeted line instead of a long rewrite.
+- Our reading: keep fuller instructions for smaller or older models. Shorten a prompt file per model, and check the
+  result.
 
 ## Context
 
-- A Hacker News reply of 2026-11-01 in the thread on HackerTube, an app he built by talking to Claude. The reply itself names no model.
+- A Hacker News reply of 2026-11-01 in the thread on HackerTube, an app he built by talking to Claude.
+- **He limits it to the strongest models.** A reader in the same thread concluded that they had been overprompting and
+  that a more relaxed way may be better. He answered: only with Opus 5.5 or later. He would not trust weaker models
+  this much.
+- His example: to harden his server he sometimes types a few words, such as "check recent cyber stuff", and the model
+  sends out subagents.
 - Compare [Success criteria, not steps](2026-01-26-success-criteria-not-steps.md), and the case
   where more context helps: [rambling into voice mode](2026-07-21-ramble-session-with-voice.md).

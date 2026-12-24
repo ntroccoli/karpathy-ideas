@@ -24,7 +24,7 @@ skill is a core skill of this century.
 
 ## In his words
 
-> "File over app."
+> "Use whatever AI you want over it, keep the AI companies on their toes!"
 > — Andrej Karpathy, 2026-04-04
 
 ## Apply

@@ -3,7 +3,7 @@ title: Go back to RSS, with a feed you control
 date: 2025-04-26
 source: hn
 url: https://news.ycombinator.com/item?id=43800879
-also: [https://x.com/karpathy/status/2018043254986703167, https://x.com/karpathy/status/2018044839250833912, https://x.com/karpathy/status/2018048149903048980]
+also: [https://x.com/karpathy/status/2018043254986703167, https://x.com/karpathy/status/2018044839250833912, https://x.com/karpathy/status/2018048149903048980, https://x.com/karpathy/status/2135423469009678683]
 themes: [knowledge-management, agent-native-software]
 summary: RSS is open and hackable and escapes engagement slop; a good reader would add social features and an LLM-built feed that you customise.
 status: current
@@ -42,3 +42,6 @@ Hacker News.
   him feel "dumber" and that Substack is slipping toward short video and dark patterns.
 - Related: [HackerTube](2026-11-01-hackertube-weekend-app.md) shows the same urge to rebuild your
   own feed.
+- In December 2026 he said why X no longer works for him: engagement farming, pile-ons, extreme
+  views, spam and bots. A small part of high quality still brings him back, but he often regrets the
+  attention.

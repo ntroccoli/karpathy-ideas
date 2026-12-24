@@ -3,7 +3,7 @@ title: Coding agents are weak on novel code
 date: 2025-10-17
 source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
-also: [https://x.com/karpathy/status/1977758204139331904, https://x.com/karpathy/status/1979644538185752935]
+also: [https://x.com/karpathy/status/1977758204139331904, https://x.com/karpathy/status/1979644538185752935, https://x.com/karpathy/status/2008573036715475225]
 themes: [agentic-coding]
 summary: In October 2025 he found agents good for boilerplate and tested ports but poor on unusual code, and preferred autocomplete for precise work.
 status: superseded
@@ -44,3 +44,6 @@ so his timelines are longer.
   His warnings about bloat and wrong assumptions still hold:
   [Coding agents make subtle conceptual mistakes](2026-01-26-coding-agents-make-subtle-conceptual-mistakes.md).
 - On 2025-10-13 he wrote that nanochat was almost all written by hand, and that the coding agents he tried were a net loss on it, maybe because the repo is far from their training data.
+- On 2026-01-06 he answered a post that put a clip of this interview beside his January praise. He
+  said that he had sounded too critical in that moment, that Opus 4.5 had surprised him, and that
+  his change of mind is smaller than it looks.

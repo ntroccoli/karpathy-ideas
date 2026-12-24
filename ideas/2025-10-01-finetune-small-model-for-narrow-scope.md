@@ -27,3 +27,6 @@ Karpathy welcomed Tinker, an API that runs the heavy parts of post-training (inf
 
 - Posted 2025-10-01 as a reaction to the Tinker launch by Thinking Machines.
 - Related: [Software 3.0 means programming computers in English](2025-06-17-software-3-0-english-as-programs.md) and [Context engineering](2025-06-25-context-engineering.md).
+- Order of work:
+  [Get the best result first, then make it cheaper](2023-05-23-get-the-best-result-first-then-cut-the-cost.md)
+  puts finetuning last.

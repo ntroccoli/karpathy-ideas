@@ -3,7 +3,7 @@ title: Score data with an LLM rubric and ship it as one prompt
 date: 2026-03-14
 source: github
 url: https://github.com/karpathy/jobs
-also: [https://karpathy.ai/jobs/]
+also: [https://karpathy.ai/jobs/, https://x.com/karpathy/status/2033229482316992999, https://x.com/karpathy/status/2033298710101393488]
 themes: [ai-progress, output-and-reading]
 summary: His jobs repo scores 342 occupations for AI exposure with an LLM rubric, lets you swap in your own prompt, and packs all data into one file for chat.
 status: current
@@ -29,9 +29,13 @@ paste it into a chat and discuss it with no code.
 - Keep raw pages, clean markdown and results in separate folders, so you can re-run the scoring
   step cheaply.
 - Generate one `prompt.md` with the data, the method and the caveats, for chat use.
-- State what the score does not mean, in the README.
+- State what the score does not mean on the chart itself, next to the colours. In the README it was not enough: see
+  Context.
 
 ## Context
 
 - Repository created 2026-03-14. Scores come from Gemini Flash via OpenRouter and are described
   as rough estimates. The README calls it a development tool, not a serious economic study.
+- One day later he took the site down. People had wildly misread it, although the README explained it: they took the
+  exposure score for a statement about job losses. He says it only rates how digital a job is, and that it was a
+  two-hour Saturday project. The site and the repository are online again (checked 2026-12-24).

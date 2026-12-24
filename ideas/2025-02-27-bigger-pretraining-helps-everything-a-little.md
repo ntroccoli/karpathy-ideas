@@ -33,10 +33,16 @@ surprising; he guessed at taste, a small sample, or weak examples, and waited fo
 ## Apply
 
 - Compare a new large model with the older one on creative and open tasks, not only on math or code.
+- Compare two models blind, as he did: one prompt, two answers side by side labelled only A and B,
+  the new model not always on the same side. Choose first, reveal after.
 - Judge with careful side-by-side reading; a quick poll mixes taste levels and small samples.
-- Look for the odd phrases, tropes and formulaic parts in the older answer, which a careful reader catches.
+- Look for the odd phrases, tropes and formulaic parts in the older answer, which a careful reader
+  catches.
 
 ## Context
 
 - He also noted a mistake in GPT-4.5's text: it joked that an old model is slow like dial-up, but older models are faster.
 - On the evaluation problem that followed, see [Public benchmarks are gameable, so keep your own evals](2025-11-18-go-talk-to-the-model-private-evals.md).
+- The older model in the test was GPT-4o, not GPT-4 (his correction). On the to-do list question,
+  the answer with emoji checkboxes and bold text won against plain bullets (64% to 36%). Our
+  reading: layout sways a quick vote.

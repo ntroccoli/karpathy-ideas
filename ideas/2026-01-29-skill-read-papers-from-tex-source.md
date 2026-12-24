@@ -1,6 +1,6 @@
 ---
 title: Have the agent read a paper's TeX source and relate it to your repo
-date: 2026-01-12
+date: 2026-01-29
 source: github
 url: https://github.com/karpathy/nanochat/blob/master/.claude/skills/read-arxiv-paper/SKILL.md
 also: []
@@ -25,7 +25,7 @@ in plain markdown.
 ## In his words
 
 > "The goal is to fetch the TeX Source of the paper (not the PDF!)"
-> — Andrej Karpathy, 2026-01-12
+> — Andrej Karpathy, 2026-01-29
 
 ## Apply
 
@@ -37,6 +37,5 @@ in plain markdown.
 
 ## Context
 
-- The date is a lower bound: the example arXiv ID 2601.07372 dates from January 2026, and the
-  commit date was not in our source. The skill lives in `.claude/skills/` of the nanochat repo.
+- The skill entered the nanochat repo on 2026-01-29. It lives in `.claude/skills/`.
 - Related: [Write the agent's operating rules as a program.md skill](2026-03-06-program-md-is-the-research-org.md).

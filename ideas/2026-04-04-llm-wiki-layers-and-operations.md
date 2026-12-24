@@ -34,7 +34,9 @@ append-only timeline.
 - Start log entries with a fixed prefix, such as `## [2026-04-02] ingest | Title`, so
   `grep "^## \[" log.md | tail -5` shows recent work.
 - End a useful chat with "File this answer as a page in the wiki".
-- After each session, ask the agent which rule it needed that the schema did not have. Add it.
+- For sources with pictures, save the images locally. Have the agent read the text first and then open the images it
+  needs. He says models cannot read a page and its inline images in one pass.
+- Our reading: after each session, ask the agent which rule it needed that the schema did not have. Add it.
 
 ## Context
 

@@ -3,7 +3,7 @@ title: You now program an organisation of agents
 date: 2026-02-27
 source: x
 url: https://x.com/karpathy/status/2027521323275325622
-also: [https://x.com/karpathy/status/2019851952033771710, https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688?i=1000756334966]
+also: [https://x.com/karpathy/status/2019851952033771710, https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688?i=1000756334966, https://x.com/karpathy/status/2029351099552149736]
 themes: [verification, research-and-training, agentic-coding]
 summary: An agent research org is its prompts, skills, tools and routines, kept as markdown you can version, compare and tune; its own research ideas are still weak.
 status: current
@@ -51,3 +51,6 @@ ask a model to write a better file. He calls this the meta layer.
   [program.md](2026-03-06-program-md-is-the-research-org.md),
   [a chief scientist for open-ended research](2026-03-08-cagy-models-and-chief-scientist.md) and
   [a research community of agents](2026-03-08-agent-research-community.md).
+- In March 2026 he posted an org chart of a company of agents. Every box, from the CEO to an engineer, is a full
+  copy of his [LLM OS](2023-09-28-llm-as-operating-system-kernel.md) picture. Our reading: a role is a whole
+  computer with its own context, files and tools, not one prompt.

@@ -3,7 +3,7 @@ title: Software 3.0 means programming computers in English
 date: 2025-06-17
 source: talk
 url: https://www.youtube.com/watch?v=LCEmiRjPEtQ
-also: [https://karpathy.bearblog.dev/sequoia-ascent-2026/, https://x.com/karpathy/status/1935518272667217925, https://x.com/karpathy/status/1935519334123848101]
+also: [https://karpathy.bearblog.dev/sequoia-ascent-2026/, https://x.com/karpathy/status/1935518272667217925, https://x.com/karpathy/status/1935519334123848101, https://x.com/karpathy/status/2049903821095354523]
 themes: [agent-native-software]
 summary: Code is Software 1.0, trained weights are 2.0, and an LLM's context window is 3.0; learn all three and pick the right one per task.
 status: current
@@ -34,12 +34,14 @@ advice to new engineers: be fluent in all three, because each has strengths.
 - Our reading: keep the old code path until a check shows the prompt version is correct on your own cases.
 - Replace a brittle setup script full of conditionals with instructions an agent follows and
   checks on the target machine.
+- Write a classifier prompt the way his slide did: put the input in tags, allow exactly one word
+  from a fixed list, forbid extra text, and give three examples.
 
 ## Context
 
-- Talk at YC AI Startup School, 2025-06-17. He says he first described Software 2.0 a few years earlier.
+- Talk at YC AI Startup School, 2025-06-17. He first described Software 2.0 in 2017: [In Software 2.0 the dataset is the source code](2017-11-11-the-dataset-is-the-source-code.md).
 - Later talks reuse the frame: see [Some apps should disappear into the model](2026-04-30-some-apps-should-disappear.md).
 - The same talk compares LLMs to operating systems: [LLMs are like 1960s operating systems](2025-06-17-llms-are-1960s-operating-systems.md).
 - The Sequoia text (blog, 2026-04-30) is an LLM-made summary of the talk that he checked and
-  posted. Related: [Context engineering](2025-06-25-context-engineering.md) and
+  posted. He gives the same points in his own words in a [post of the same day](https://x.com/karpathy/status/2049903821095354523). Related: [Context engineering](2025-06-25-context-engineering.md) and
   [The LLM OS](2023-09-28-llm-as-operating-system-kernel.md).

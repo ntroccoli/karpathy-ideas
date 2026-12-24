@@ -16,15 +16,14 @@ kind: practice
 
 Karpathy built an iOS app in Swift, which he had not used before, and had it running on his
 phone about an hour later. He read no docs. He opened a ChatGPT conversation and followed its
-instructions, step by step. The app is a calorie countdown: it tracks a net deficit against a
-base metabolic rate. It was about 200 lines at first.
+instructions, step by step. The app is a calorie countdown. It was about 200 lines at first.
 
-He kept steps small on purpose, because it taught him more and helped him avoid getting stuck.
-He used a separate conversation for each stage (start, enhance, persistence, deploy to phone)
-and shared them. By about 400 lines the work slowed and a long change got "dicey, long and
-strenuous". His next move was to connect the model to Xcode or to Cursor. In a reply to a
-blog post he said he uses "vibe coding" for moments like this, but that most of the time he
-still reads the code and adds complexity slowly.
+He kept steps small on purpose, because it taught him more and helped him avoid getting stuck. He
+used a separate conversation for each stage (start, enhance, persistence, deploy to phone) and
+shared them. By about 400 lines the work slowed, and the change that added a log was long and hard.
+His next move was to connect the model to Xcode or to Cursor. In a reply he said he uses "vibe
+coding" for moments like this, but that most of the time he still reads the code and adds complexity
+slowly.
 
 ## In his words
 

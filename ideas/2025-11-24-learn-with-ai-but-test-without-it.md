@@ -23,6 +23,9 @@ Karpathy argues that you cannot detect AI use in homework. Schools should move m
 
 ## Apply
 
+- If you teach: assume that all work done outside class used AI, do not rely on detectors, and move
+  most grading into class. For each test, choose what is allowed: no tools, a cheat sheet, an open
+  book, AI answers you hand out, or full AI access.
 - Our reading: when you learn with an agent, test yourself without it: write from memory, then explain back.
 - Check an AI answer against your own rough estimate before you accept it.
 - Our reading: keep a short list of what you can do with no AI help, and keep it current.

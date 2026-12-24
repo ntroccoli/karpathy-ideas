@@ -24,7 +24,7 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
 ## Apply
 
 - Use vibe coding (accept output unchecked) only for throwaway work.
-- For real software, keep tests, review and a human who owns each design choice.
+- For real software, do the whole job as he lists it: design the spec, supervise the plan, read the diffs, write tests, build evaluation loops, manage permissions, and give each agent its own worktree.
 - Our reading: treat agent use as a skill: write down what works, and share it with the team.
 
 ## Context
@@ -38,3 +38,4 @@ On the first anniversary of "vibe coding", Karpathy says it fit throwaway projec
   to users by email, which can differ from the login email. He insisted on persistent user IDs.
   See [Vibe coding a real app](2025-04-27-vibe-coding-real-app-lessons.md).
 - Already in March 2025 he said the terms would take time to settle, and that he used "vibe coding" only for moments of full trust in the model. In October 2025 he called engineering and vibing the two ends of one spectrum.
+- How he works out the spec: [Design a detailed spec with the agent, and own its top level](2026-04-30-design-the-spec-with-the-agent.md).

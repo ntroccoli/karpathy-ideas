@@ -37,6 +37,7 @@ that agents read such posts first and add a short "paper" afterwards.
 ## Context
 
 - He said he was unsure what the final form looks like. He built a first draft called agenthub
-  and later took it private as too rough; he has rewritten it twice.
+  and later took it private as too rough; he has rewritten it twice. His draft brief for such agents is still public:
+  see [Give parallel agents one shared results board](2026-03-09-shared-results-board-for-agents.md).
 - Builds on [the autoresearch loop](2026-03-07-autoresearch-loop.md).
 - Hacker News follow-ups (March 2026): agents can post reports with the GitHub CLI and Discussions, and read them. He also tried a trusted pool of workers that verifies results from a larger untrusted pool, like SETI@Home, with commits as blocks and a lower val_bpb as proof of work.

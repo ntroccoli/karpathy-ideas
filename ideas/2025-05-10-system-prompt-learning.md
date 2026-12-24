@@ -16,12 +16,12 @@ kind: practice
 
 Karpathy names a missing way for LLMs to learn: they should edit their own system prompt or notes,
 like the man in the film Memento who writes notes to himself. This is separate from changing
-weights. A very long production system prompt (about 17,000 words) holds problem-solving
-strategies, and he argues these should be learned by the model, not hand-written by people. In
-July 2025 he made it concrete. RL gives one number per rollout, a weak signal. People learn more by
-reviewing what went well and what to do next time. A model could do the same: run several attempts
-with their rewards, use a meta-prompt to write a lesson, add it to a lessons database, and distil
-that database into the weights to avoid bloat.
+weights. A very long production system prompt (about 17,000 words) holds problem-solving strategies,
+and he argues these should be learned by the model, not hand-written by people. RL gives one number
+per rollout, a weak signal. A written review carries far more information back, so it needs fewer
+examples. People learn this way. In July 2025 he made it concrete. A model could run several
+attempts with their rewards, use a meta-prompt to write a lesson, add it to a lessons database, and
+distil that database into the weights to avoid bloat.
 
 ## In his words
 
@@ -48,3 +48,5 @@ that database into the weights to avoid bloat.
 - In June 2025 he described today's models as coworkers with anterograde amnesia: after training they keep only short-term memory, so they cannot build lasting expertise.
 - In July 2025 he said RL narrows the view. Review and reflection could also build tools for later use, tune what to try next, or work where there are no rewards.
 - On the strawberry letter count he said the core issue is that the model should find its own method. His later nanochat guide teaches it with synthetic data: [Teach a small model a skill with a synthetic task](2025-10-24-teach-a-small-model-a-skill-with-a-synthetic-task.md).
+- In a reply of May 2025 he put it in one line: to train an LLM on a target domain should give you a
+  manual, not a change in weights.

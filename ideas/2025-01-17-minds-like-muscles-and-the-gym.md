@@ -3,7 +3,7 @@ title: People may train their minds the way they go to the gym
 date: 2025-01-17
 source: x
 url: https://x.com/karpathy/status/1880057571668807830
-also: []
+also: [https://www.youtube.com/watch?v=hM_h0UA7upI]
 themes: [learning-and-education, ai-progress]
 summary: Machines made muscles unnecessary yet people still lift for pleasure and health; he expects people to keep training their minds for the same reasons.
 status: current
@@ -32,3 +32,6 @@ the first one weakens.
 
 - Related view on effort: [Learning takes effort, unlike entertainment](2024-02-10-learning-is-not-supposed-to-be-fun.md).
 - Later he argued for testing yourself without AI: [Use AI to learn, but test without it](2025-11-24-learn-with-ai-but-test-without-it.md).
+- He used the same picture on No Priors in September 2024. There he said what children should study:
+  about 80% math, physics and computer science, because they train thinking, and problem work more
+  than memory work.

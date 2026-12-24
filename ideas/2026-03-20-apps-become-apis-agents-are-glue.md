@@ -28,6 +28,8 @@ coding within a few years.
 - Write the API docs so an agent can use them without a human: copy-pasteable calls and examples.
 - At home, ask your agent to list the devices it can reach and give it one task at a time.
 - Do not give a new agent your email or calendar until you trust it. He held back for security and privacy.
+- Put a cheap check before a model call. His camera setup looks for change in the picture first; only then does a
+  vision model look and send him a text.
 
 ## Context
 

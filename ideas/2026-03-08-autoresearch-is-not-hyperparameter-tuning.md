@@ -3,7 +3,7 @@ title: Autoresearch is not hyperparameter tuning
 date: 2026-03-08
 source: hn
 url: https://news.ycombinator.com/item?id=47293311
-also: [https://news.ycombinator.com/item?id=47444075, https://news.ycombinator.com/item?id=47445847]
+also: [https://news.ycombinator.com/item?id=47444075, https://news.ycombinator.com/item?id=47445847, https://x.com/karpathy/status/2033319201381966157, https://github.com/karpathy/nanochat/blob/master/dev/LEADERBOARD.md]
 themes: [research-and-training, verification]
 summary: An agent can change any code, search serially instead of in sweeps and run with no human, and it found real architecture changes.
 status: current
@@ -25,7 +25,8 @@ gate and a backout skip connection, and helped cut time to GPT-2 from 1.8 to 1.6
 
 ## Apply
 
-- Give the agent a file of ideas to draw from (a repo or papers), not only a metric.
+- Give the agent a file of ideas to draw from (a repo or papers), not only a metric. He exported another
+  researcher's blog post to markdown and queued its ideas for his loop.
 - Let it edit code, not just a config, when you want more than tuning.
 - Search serially with the agent: narrow each parameter by bisection instead of a grid.
 
@@ -33,3 +34,5 @@ gate and a backout skip connection, and helped cut time to GPT-2 from 1.8 to 1.6
 
 - Replies on Hacker News, March 2026. Core idea: [the autoresearch loop](2026-03-07-autoresearch-loop.md).
 - He had considered the name "autotune" and prefers "autoresearch".
+- He had tried the same two parts by hand long before, and they made the model worse. The agent found a way to add
+  them that helped: see [Log failed experiments](2026-01-31-log-failed-experiments.md).

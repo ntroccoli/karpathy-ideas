@@ -3,7 +3,7 @@ title: Plan failover for intelligence brownouts
 date: 2026-03-11
 source: x
 url: https://x.com/karpathy/status/2031792523187040643
-also: []
+also: [https://www.youtube.com/watch?v=hM_h0UA7upI]
 themes: [agentic-coding, ai-progress]
 summary: When a frontier AI service stalls, work built on it stalls too; design agent workflows with a fallback provider.
 status: current
@@ -26,8 +26,11 @@ sees the stall until hours later.
   need it.
 - Our reading: store experiment state in files and git, so a run can resume on another model.
 - Our reading: add a simple health check that alerts you when an unattended run makes no progress.
+- Consider an open-weights model as the fallback, so that no single vendor can stop you.
 
 ## Context
 
 - Posted after an outage on 2026-03-11. It is a short note, not a full design.
 - Related: [autoresearch](2026-03-07-autoresearch-loop.md).
+- On No Priors in September 2024 he already described this pattern: closed models by default, open ones when an API
+  is down.

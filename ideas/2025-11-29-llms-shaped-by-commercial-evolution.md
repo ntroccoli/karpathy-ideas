@@ -33,6 +33,6 @@ direction. Good mental models of this new entity help us predict it.
 
 ## Context
 
-- Posted 2025-11-29, as a follow-up to [LLMs are ghosts, not animals](2025-10-01-llms-are-ghosts-not-animals.md).
+- First posted on X on 2025-11-21 and on his blog on 2025-11-29, as a follow-up to [LLMs are ghosts, not animals](2025-10-01-llms-are-ghosts-not-animals.md).
 - He calls LLMs humanity's "first contact" with non-animal intelligence, but muddled, because
   they still digest human artifacts.

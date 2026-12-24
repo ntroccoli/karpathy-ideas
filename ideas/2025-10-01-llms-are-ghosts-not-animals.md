@@ -46,3 +46,5 @@ and culture.
 - Related: [Models are sharp where rewards are checkable](2026-03-20-jagged-intelligence-follows-verifiability.md).
 - He holds these views with double-digit percent uncertainty.
 - He chose the word "ghost" because LLMs are digital, echo the living, are not fully understood, are called up by a training ritual, and need not be evil. He dislikes "shoggoth", which pictures an animal monster.
+- At Sequoia 2026 he said the frame may be a little bit of philosophy, with no list of clear
+  practical results. For him it is a reason to be suspicious of the system and to learn by trying.

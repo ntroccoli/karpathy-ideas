@@ -3,7 +3,7 @@ title: Write the agent's operating rules as a program.md skill
 date: 2026-03-06
 source: github
 url: https://github.com/karpathy/autoresearch/blob/master/program.md
-also: [https://github.com/karpathy/autoresearch]
+also: [https://github.com/karpathy/autoresearch, https://x.com/karpathy/status/2029701092347630069]
 themes: [context-and-prompting, verification]
 summary: The autoresearch program.md shows how to brief a long-running agent: fixed scope, read-only judge, ledger, simplicity rule, crash policy.
 status: current
@@ -32,7 +32,8 @@ code at equal results is a win. The loop is: commit, run, read the number, keep 
 - Split files into "you edit" and "never touch", and name the judge file as read-only.
 - Send run output to a log file and read only a grep of it, so logs do not fill the context.
 - Keep a tab-separated ledger (commit, metric, memory, keep/discard/crash, note) that is not
-  committed. Use tabs, because commas break in free-text notes.
+  committed. Use tabs, because commas break in free-text notes. In the note
+  put the old value beside the new one, for example `depth 10 (was 8)`, and why a run was rejected. Log crashes too.
 - Set a crash policy: fix typos, skip broken ideas, give up after a few tries, kill runs that
   take twice the budget.
 - If the agent should not ask permission mid-run, say so, and say what to do when ideas run out
@@ -44,3 +45,5 @@ code at equal results is a win. The loop is: commit, run, read the number, keep 
   isolate the machine or folder first.
 - Overview of the loop and results: [Autoresearch](2026-03-07-autoresearch-loop.md). Same
   principle as [success criteria, not steps](2026-01-26-success-criteria-not-steps.md).
+- A screenshot of 2026-03-05 shows an earlier log of his: about 110 runs in 12 hours, most of them rejected. One
+  rejected change had a better loss, but its run took longer.

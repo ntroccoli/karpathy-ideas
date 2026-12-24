@@ -14,8 +14,9 @@ kind: view
 
 # Big labs' roadmaps are predictable, which leaves room for startups
 
-A reader pointed to a product concept that OpenAI seemed unlikely to keep pushing. Karpathy agrees
-that the concept is good and that dropping it makes sense for the lab. He hopes a startup will
+Simon Willison noted that OpenAI's voice mode runs on an old and weak model, while people
+assume that the assistant they speak with is the best one. Karpathy agrees. He finds the concept very good, but does not expect
+OpenAI to keep pushing it, which makes sense for the lab. He hopes a startup will
 clone it and give it care and iteration, since many people would love it. More generally, he says
 what big labs will build next is easy to see ahead of time. That leaves large gaps, and this is one
 of the biggest.
@@ -32,4 +33,4 @@ of the biggest.
 
 ## Context
 
-- A short reply; he did not name a market size. The parent post is not captured in our archive.
+- A short reply; he did not name a market size.

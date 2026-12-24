@@ -23,9 +23,9 @@ Karpathy notes that a textbook has three kinds of content. Exposition matches pr
 
 ## Apply
 
-- When you teach an agent a skill, give worked examples and practice tasks with checkable answers, not only explanations.
+- When you teach an agent a skill, give worked examples and practice tasks, not only explanations. In a practice task, leave out the worked solution but always give the final answer to check against.
 - Turn your docs into markdown with runnable examples that an agent can query.
-- Use a problem generator to make many test cases for the same skill.
+- Use a problem generator to make many test cases for the same skill. In his example, code picks random values and computes the answer, and 20 phrasings vary the question. So the answer never comes from a model. Our reading: check the rounding too; his example drops half degrees.
 - Keep practice problems at the right level: not trivial, not impossible. If every problem is too hard, reinforcement learning gets no signal (his reply of 2025-02-19).
 - Turn the practice problems of a textbook into RL-style environments, each checked against its answer key (his reply of 2025-08-27).
 

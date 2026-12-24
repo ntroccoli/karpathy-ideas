@@ -3,7 +3,7 @@ title: Give examples in prompts, and save the prompts you reuse
 date: 2025-02-27
 source: talk
 url: https://www.youtube.com/watch?v=EWvNQjAaOHw
-also: []
+also: [https://www.youtube.com/watch?v=bZQun8Y4L2A]
 themes: [context-and-prompting]
 summary: A description plus a few concrete examples raises accuracy; save repeated prompts as custom GPTs or custom instructions.
 status: current
@@ -24,12 +24,21 @@ such as the level of formality in Korean replies.
 
 ## Apply
 
-- Write the task in one short paragraph. Add three or four input and output examples.
-- Our reading: fix the output format in the examples, so you can paste the result into your next tool.
-- Our reading: when you reuse a prompt a third time, save it: a custom GPT, a Claude project, a skill or a slash command.
+- Write the task in one short paragraph. Add three or four input and output examples, close to the
+  real case and different from each other.
+- Copy the shape of his saved prompts: a heading for background, one for the instructions, one for
+  the example output. Then say the output format once more in words.
+- Put each long example in its own tags, such as `<example1>`, with input and output inside. Put
+  general rules after the examples.
+- For a job with several steps, number the steps and give a one-line template for the output of the
+  last one.
+- Our reading: when you reuse a prompt a third time, save it: a custom GPT, a Claude project, a
+  skill or a slash command.
 - Put stable preferences (tone, language level, role) in the global instructions, not in every chat.
 
 ## Context
 
 - From *How I use LLMs* (2025-02), in the section on memory, custom instructions and custom GPTs.
 - Related: [Start a new chat when the topic changes](2025-02-27-fresh-chat-per-topic.md).
+- The two rules for choosing examples (close to the case, and different) are on his
+  [State of GPT](https://www.youtube.com/watch?v=bZQun8Y4L2A) slides of 2023-05-23.

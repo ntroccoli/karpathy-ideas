@@ -15,8 +15,9 @@ kind: practice
 # Test candidates on building and securing a project with agents
 
 If agentic engineering is the new core skill, interviews should test it. Karpathy finds coding
-puzzles a poor match now. He suggests a different task: create a large project with
-agents, put it online, harden it, and then let adversarial agents try to break it. This tests
+puzzles a poor match now. He suggests a different task: for example, build a copy of Twitter
+that agents use, get it to a high and safe standard, and let agents simulate activity on it. Then ten Codex agents try to
+break it, and they should fail. This tests
 whether the candidate can split work for agents, write useful specs, keep quality while moving
 fast, review generated work, harden a system, and use agents as leverage instead of producing
 slop. He expects the "10x engineer" gap to widen for people who master these workflows.

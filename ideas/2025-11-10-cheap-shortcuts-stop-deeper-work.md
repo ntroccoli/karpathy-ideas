@@ -3,7 +3,7 @@ title: A cheap AI shortcut can stop you before the deeper work
 date: 2025-11-10
 source: x
 url: https://x.com/karpathy/status/1987926732255719862
-also: [https://x.com/karpathy/status/1987929281721495796, https://x.com/karpathy/status/1987937852265816115]
+also: [https://x.com/karpathy/status/1987929281721495796, https://x.com/karpathy/status/1987937852265816115, https://x.com/karpathy/status/1956765908078387382]
 themes: [ai-progress, llm-psychology]
 summary: CGI and AI both trade time and cost for a little more slop; the risk is that a decent first result lets you stop, so use them for what you could not do before.
 status: current
@@ -31,3 +31,5 @@ Karpathy groups CGI and today's AI as tools that trade time and cost for a small
 
 - Replies in a thread on films and AI, 2025-11-10. He adds that the big films he praises still used plenty of CGI.
 - Related: [The slopacolypse of 2026](2026-01-26-slopacolypse-2026.md).
+- First raised in August 2025, on Tolkien's lifelong work: he asked whether AI helps people reach
+  such a height, or whether quick, almost free wins stop them from learning to create alone.

@@ -42,3 +42,6 @@ better models, and the rich could then get far more intelligence than others.
   [Vibe coding makes code free and ephemeral](2025-12-19-code-is-free-and-ephemeral.md).
 - He names two forces on the "dynamic range" of capability: scaling and test-time compute widen
   it, and distillation narrows it.
+- His chart, labelled a cartoon, compares 14 fields. A firm stands high in all of them and gains a
+  little in each. A person is strong in one field and near zero in the others; there the gain is
+  several times larger, but still ends below the firm.

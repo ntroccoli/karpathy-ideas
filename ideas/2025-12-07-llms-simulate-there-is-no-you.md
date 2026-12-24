@@ -3,7 +3,7 @@ title: Ask the LLM to simulate experts, not to give its opinion
 date: 2025-12-07
 source: x
 url: https://x.com/karpathy/status/1997731268969304070
-also: [https://x.com/karpathy/status/1997759548543947249, https://x.com/karpathy/status/1998082007893717478, https://x.com/karpathy/status/1998245684521353664]
+also: [https://x.com/karpathy/status/1997759548543947249, https://x.com/karpathy/status/1998082007893717478, https://x.com/karpathy/status/1998245684521353664, https://www.youtube.com/watch?v=bZQun8Y4L2A]
 themes: [llm-psychology, context-and-prompting]
 summary: There is no 'you' inside the model, so ask it to simulate a panel of suitable people instead of asking for its own opinion.
 status: current
@@ -23,12 +23,17 @@ Karpathy says you should not ask a model for its own opinion on a topic. There i
 
 ## Apply
 
-- For a design review, ask: which roles should review this (security, performance, UX)? Then ask each role for its critique.
-- Name the experts or the roles in the prompt instead of asking for 'your opinion'.
-- Compare the views and decide yourself. See [llm-council](2025-11-22-llm-council-anonymous-peer-review.md).
+- Ask in two steps, as he does. First ask which people would be a good group to explore the topic. Then
+  ask what each of them would say. Let the model propose the group.
+- Do not ask for the model's own opinion when you want more than one made-up view.
+- Our reading: compare the views and decide yourself. See
+  [llm-council](2025-11-22-llm-council-anonymous-peer-review.md).
 
 ## Context
 
 - Posted 2025-12-07.
 - Related: [the space of intelligences](2025-11-29-llms-shaped-by-commercial-evolution.md).
 - He later said he does not mean old-style prompts such as "you are an expert programmer". He thinks distinct simulated views may give council-like gains, from ensembling and from the gap between generating and judging.
+- In [May 2023](https://www.youtube.com/watch?v=bZQun8Y4L2A) he did advise prompts such as "you are
+  a leading expert": models imitate good and bad work alike, so ask for good work. By the end of
+  2025 he no longer meant prompts of that kind.

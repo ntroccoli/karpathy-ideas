@@ -3,7 +3,7 @@ title: Build for the capability that exists; a real tutor is a high bar
 date: 2025-10-17
 source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
-also: []
+also: [https://x.com/karpathy/status/1957561075744010253]
 themes: [learning-and-education, ai-progress]
 summary: A good tutor finds your level and serves what fits; chat models do not yet, so build with AI in the loop and say when not to use AI.
 status: current
@@ -32,3 +32,6 @@ create the content. He says that as a consultant, much of his value was telling 
 
 - Dwarkesh Patel interview, 2025-10-17, on Eureka Labs and the LLM101N course.
 - Related: [Teach by building ramps](2025-10-17-ramps-to-knowledge.md).
+- In August 2025 he judged a contest and chose videos of a person who solves very hard exam
+  questions with AI. He saw himself in the long pauses: the AI helps at the margins, its
+  explanations do not explain, and it is far from an expert human tutor.

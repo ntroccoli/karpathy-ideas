@@ -3,7 +3,7 @@ title: For deep reading, put the whole text in the context window
 date: 2025-10-01
 source: x
 url: https://x.com/karpathy/status/1973459267324879172
-also: [https://x.com/karpathy/status/1973443912388977021]
+also: [https://x.com/karpathy/status/1973443912388977021, https://x.com/karpathy/status/2004302793226801641, https://x.com/karpathy/status/1949959475512672410]
 themes: [context-and-prompting, output-and-reading]
 summary: Tools that retrieve chunks may drop what matters; paste the full sources into one chat so the model sees all of it, then fork the chat to ask more.
 status: current
@@ -27,8 +27,12 @@ When Karpathy studied a long podcast, he did not use a tool that retrieves chunk
 - Put the sources first and your question last. Start a new chat for each new line of inquiry.
 - Keep a base chat with the sources loaded, and fork it for each question.
 - Use retrieval tools only when the corpus is too big to paste.
+- Our reading: with a coding agent, check that it read the file to the end, not only the first part.
 
 ## Context
 
 - Reply to a suggestion to use NotebookLM, plus his post of the same day about the ChatGPT chat he shared.
 - Related: [Weights are a hazy memory; the context window is working memory](2025-10-17-weights-hazy-memory-context-working-memory.md) and [Read with an LLM in three passes](2025-11-17-read-everything-with-llms-three-passes.md).
+- Agent tools can stop a whole read. In July 2025 he joked about an agent that reads 100 lines of a
+  class and then rewrites the whole file from a guess. On 2025-12-25 Claude Code refused to read his
+  lecture notebook: 25,578 tokens against a limit of 25,000. Limits change, so check your version.

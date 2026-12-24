@@ -3,7 +3,7 @@ title: To learn something, build it yourself without copy-paste
 date: 2025-10-17
 source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
-also: []
+also: [https://karpathy.github.io/2021/06/21/blockchain/]
 themes: [learning-and-education]
 summary: Writing the code from scratch, only looking at a reference, shows what you do not understand; blog posts and slides do not.
 status: current
@@ -29,10 +29,14 @@ build-up video would help.
 ## Apply
 
 - Rebuild a small project from a reference with a rule: read, then type it yourself.
-- Use an agent as tutor (ask it to explain), not as the typist, while you learn.
+- Our reading: use an agent as tutor (ask it to explain), not as the typist, while you learn.
 - Our reading: write a short test or demo that proves your version works before you compare with the original.
 
 ## Context
 
 - Dwarkesh Patel interview, 2025-10-17; he credits the line to Feynman.
 - Related: [Build ramps to knowledge](2025-10-17-ramps-to-knowledge.md).
+- He did this with [Bitcoin in 2021](https://karpathy.github.io/2021/06/21/blockchain/): keys,
+  hashes, signature and transaction in pure Python, sent on the test network. Our reading: the
+  network itself was the check that he understood it.
+- Related: [Learn the layer under your tool](2016-12-19-learn-the-layer-under-your-tool.md).

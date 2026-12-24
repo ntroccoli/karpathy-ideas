@@ -25,6 +25,9 @@ of 3Blue1Brown, with narration from a speech API. He says this is starting to wo
 ## Apply
 
 - Add to a prompt: "Explain in ASD-STE100, about 80% strict."
+- If the model does not know the standard, give it the rules on the sheet he attached: at most 20 words in an
+  instruction and 25 in a description; at most six sentences and one topic per paragraph; one instruction per sentence;
+  at most three nouns in a row; one fixed word for each thing; active voice; simple tenses.
 - When a text answer is dense, ask for a diagram or a one-page infographic instead.
 - Ask for "HTML" for anything with several parts, such as a comparison or a walkthrough.
 - For a topic you must learn, ask for a short explainer video script with scenes and narration, and

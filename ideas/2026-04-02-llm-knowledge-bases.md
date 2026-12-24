@@ -3,7 +3,7 @@ title: Let an LLM compile and maintain your knowledge base
 date: 2026-04-02
 source: x
 url: https://x.com/karpathy/status/2039805659525644595
-also: [https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f, https://x.com/karpathy/status/2039812403962253744, https://x.com/karpathy/status/2039814066575917263, https://x.com/karpathy/status/2039832199399350722, https://x.com/karpathy/status/2040511542500970760, https://x.com/karpathy/status/2041162213160091996, https://x.com/karpathy/status/2046017433199374610]
+also: [https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f, https://x.com/karpathy/status/2039812403962253744, https://x.com/karpathy/status/2039814066575917263, https://x.com/karpathy/status/2039832199399350722, https://x.com/karpathy/status/2040511542500970760, https://x.com/karpathy/status/2041162213160091996, https://x.com/karpathy/status/2046017433199374610, https://x.com/karpathy/status/2049903821095354523]
 themes: [knowledge-management, output-and-reading]
 summary: Instead of RAG over loose files, let an LLM compile sources into a linked markdown wiki that grows with every source and every question.
 status: current
@@ -32,12 +32,16 @@ picks sources and asks questions; the LLM does the bookkeeping that makes people
 ## Apply
 
 - Keep `raw/` (curated sources the agent never edits) and `wiki/` (pages only the agent writes) as
-  two folders, and keep the wiki in git.
+  two folders, and keep the wiki in git. Clip web pages to markdown and save their images there too, so the agent
+  can read them from disk.
 - Ask the agent to merge each new source into existing pages, not only to summarise it. One source
   may touch 10 to 15 pages.
 - Add sources one at a time at first and read each update. Later, say "file this doc to the wiki".
 - Run a periodic lint prompt: find contradictions, missing links and open questions.
-- Read what you file. The wiki saves writing, not reading and thinking.
+- Read what you file, and the agent's opinion on how it fits the wiki and what is new or surprising in it. The wiki
+  saves writing, not reading and thinking.
+- Ask for answers as files: a markdown page, slides or a chart. When the index gets too small for the job, have the
+  agent write a simple search tool that both of you can call.
 
 ## Context
 

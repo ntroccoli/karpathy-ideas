@@ -23,11 +23,12 @@ Karpathy says the mistakes of coding agents have changed. They are no longer syn
 
 ## Apply
 
-- Keep an IDE open next to the agent sessions. Read the diff, not only the summary.
+- Use his layout: a few agent sessions in terminal tabs on the left, an IDE on the right to read the code and make small edits by hand. Read the diff, not only the summary.
 - Ask the agent to list its assumptions before it codes, and to name the trade-offs. Use plan mode for anything larger than a small edit.
 - After a working change, ask: "Can this be simpler? Remove dead code and unused abstractions."
 - Check the final report against the data. He saw an agent name the wrong best result from its own table.
 - Hand the agent well-scoped ideas to implement. In his tests it executed his ideas well but proposed weak experiments itself.
+- For a speed gain, ask what it cost. His examples: a compiler flag that gives 1% and adds 30 minutes of compile time, and a removed cast that was there for precision. He does not count on the agent to report either.
 
 ## Context
 

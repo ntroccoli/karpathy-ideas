@@ -22,8 +22,11 @@ Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code
 - Do the physical approval steps yourself (button, code). Our reading: keep the secrets it fetches out of git.
 - Ask for a first test that is harmless, such as toggling a light, before you build anything on top.
 - Our reading: treat local devices that need no pairing step as a security risk to check.
+- Our reading: make the agent read the device state after each command. In the oven photo that
+  inspired him, the API accepted the command and the oven stayed off; the agent noticed and tried
+  another way.
 
 ## Context
 
 - Post of 2025-12-28 and replies the same day.
-- Related: [Connect your tools so the agent needs no manual steps](2025-12-28-aggressively-jit-your-work.md) and [Some apps should disappear](2026-04-30-some-apps-should-disappear.md).
+- Related: [Arrange your work so that it needs almost no action from you](2025-12-28-aggressively-jit-your-work.md) and [Some apps should disappear](2026-04-30-some-apps-should-disappear.md).

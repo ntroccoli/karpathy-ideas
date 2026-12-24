@@ -3,7 +3,7 @@ title: Write boring code with NASA-style rules
 date: 2025-04-06
 source: x
 url: https://x.com/karpathy/status/1909007524885672262
-also: [https://x.com/karpathy/status/1909008479873802430, https://x.com/karpathy/status/1908989172452647139]
+also: [https://x.com/karpathy/status/1909008479873802430, https://x.com/karpathy/status/1908989172452647139, https://www.youtube.com/watch?v=BmdOt6A6tHM]
 themes: [agentic-coding]
 summary: To make C safer, remove clever features: ban anything exotic and keep every line to one plain action, as NASA's rules for C code do.
 status: current
@@ -31,3 +31,7 @@ Asked for a better language than C, he said C gives too much rope. He would move
 
 - April 2025, in a thread on C and safer subsets. He did not name a specific NASA document. Our reading: the rule is about readability, not only memory safety.
 - Related: [understanding is the bottleneck](2026-03-31-understanding-is-the-bottleneck.md).
+- In his llm.c project he acted on the same taste. Overlapped GPU work gave strange race conditions,
+  so he deleted all of it and accepted slower code. He also refused many pull requests that added
+  speed but made the code hard for new people
+  ([talk, 2024](https://www.youtube.com/watch?v=BmdOt6A6tHM)).

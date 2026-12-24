@@ -3,7 +3,7 @@ title: Give a model an identity with synthetic conversations, and make them dive
 date: 2025-10-21
 source: x
 url: https://x.com/karpathy/status/1980665134415802554
-also: [https://x.com/karpathy/status/1980508380860150038, https://x.com/karpathy/status/1980458434559652036]
+also: [https://x.com/karpathy/status/1980508380860150038, https://x.com/karpathy/status/1980458434559652036, https://github.com/karpathy/nanochat/discussions/139]
 themes: [research-and-training, llm-psychology]
 summary: A model does not know what it is by default; have a bigger model write varied conversations about it and mix them into midtraining and finetuning.
 status: current
@@ -27,9 +27,12 @@ By default a language model has no personality and no knowledge of its own abili
 - Generate conversations with a stronger model, from a prompt that contains those facts.
 - Force variety: sample topics and first messages from explicit lists instead of relying on temperature.
 - Our reading: mix the data into a late training stage and test with questions that were not in the data.
+  Look also for claims about the user that the data taught the model to invent.
 
 ## Context
 
-- Posts of 2025-10-21 on the nanochat project, with a written guide in the repo.
+- Posts of 2025-10-21 on the nanochat project, with a [written guide](https://github.com/karpathy/nanochat/discussions/139). The script left the main branch in July 2026; it is in the repository's history.
 - Related: [Model outputs are silently collapsed, so synthetic data needs entropy](2025-10-17-synthetic-data-and-model-collapse.md) and [LLMs are ghosts, not animals](2025-10-01-llms-are-ghosts-not-animals.md).
 - His view that models have no built-in sense of self: [Model self-knowledge comes from text about models](2026-07-21-model-self-awareness-from-pretraining.md).
+- His screenshot shows a side effect. The model also told the user that they were enrolled in his
+  course, which nobody had said.

@@ -3,7 +3,7 @@ title: An LLM judge gets gamed when you optimise against it
 date: 2024-08-07
 source: x
 url: https://x.com/karpathy/status/1821277264996352246
-also: [https://www.dwarkesh.com/p/andrej-karpathy]
+also: [https://www.dwarkesh.com/p/andrej-karpathy, https://www.youtube.com/watch?v=7xTGNNLPyMI]
 themes: [research-and-training, verification]
 summary: RLHF and LLM-graded RL optimise against a judge network, and the optimiser soon finds nonsense the judge scores highly; real RL needs rewards hard to game.
 status: current
@@ -39,3 +39,8 @@ perhaps 10 or 20 in the 2025 interview.
 - Related: [RL sucks supervision through a straw](2025-10-17-rl-supervision-through-a-straw.md),
   [LLM judges grade too freely](2025-12-10-llm-grader-identity-bias.md) and
   [Software 2.0 automates what you can verify](2025-11-17-software-2-automates-what-you-can-verify.md).
+- In *Deep Dive into LLMs* (2025-02-05) he gives the picture: after about 1,000 updates the
+  best-scored joke is one word repeated.
+- Later he was more open. In March 2026 he expected loops over a metric to overfit it, and suggested
+  that the system devise more metrics to cover the goal. In April 2026 he thought a council of LLM
+  judges could make even writing checkable to some extent.

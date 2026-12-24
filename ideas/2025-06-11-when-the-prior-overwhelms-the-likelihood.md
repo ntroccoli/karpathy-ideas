@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/1932925671770358113
 also: []
 themes: [llm-psychology]
-summary: A model can read what it expects instead of what is in the input, as when it answered a classic illusion question about an image that had no illusion.
+summary: A model can answer from what it expects, not from the input: shown a doctored size illusion, o3 said two very different circles were the same size.
 status: current
 superseded_by:
 anthropic: false
@@ -14,7 +14,13 @@ kind: view
 
 # When the prior overwhelms the likelihood
 
-A user showed a model failing to read what a document or image really holds. In the example, the picture had one red circle and no surrounding circles. The model still recalled the well-known size illusion and answered from that memory. He described this as the prior overwhelming the likelihood: strong learned expectations beat the evidence in front of the model. This is a useful way to model one type of LLM error.
+A user showed a model failing to read what a document or image really holds. Karpathy added an
+example. The picture copies a well-known illusion in which two equal circles look different. But
+here one circle really is many times larger than the other. The model thought for 37 seconds, named
+the illusion and said that the two are the same size. He described this as the prior overwhelming
+the likelihood: strong learned expectations beat the evidence in front of the model. This is a
+useful way to model one type of LLM error. Our reading: the risk is highest when the input looks
+like a famous case and one detail is different.
 
 ## In his words
 
@@ -29,3 +35,5 @@ A user showed a model failing to read what a document or image really holds. In 
 ## Context
 
 - June 2025. Related: [LLMs are people spirits with deficits](2025-06-17-llms-are-people-spirits-with-deficits.md).
+- Related:
+  [Have the model transcribe an image before you ask about it](2025-02-27-transcribe-the-image-first.md).

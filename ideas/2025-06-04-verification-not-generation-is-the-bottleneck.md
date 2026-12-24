@@ -3,7 +3,7 @@ title: Verification, not generation, is the bottleneck
 date: 2025-06-04
 source: x
 url: https://x.com/karpathy/status/1930305209747812559
-also: [https://x.com/karpathy/status/1930305870619128052, https://x.com/karpathy/status/1930326685918081077]
+also: [https://x.com/karpathy/status/1930305870619128052, https://x.com/karpathy/status/1930326685918081077, https://www.youtube.com/watch?v=bZQun8Y4L2A]
 themes: [verification, agentic-coding]
 summary: Creating has a generate step and a discriminate step; LLMs made the first instant, so coding speed now depends on cutting the cost of checking.
 status: current
@@ -31,3 +31,6 @@ He split creative work into generation and discrimination, as in a GAN. Discrimi
 
 - June 2025, replying to a post on the "verification gap". He tied it to his earlier workflow: [AI-assisted coding rhythm](2025-04-24-ai-assisted-coding-rhythm.md). See also [codebases as spatial maps](2026-09-12-codebases-as-spatial-maps.md).
 - Same loop from his talk two weeks later: [Partial autonomy and the autonomy slider](2025-06-17-partial-autonomy-and-autonomy-slider.md).
+- The other side of the same split, from [2023](https://www.youtube.com/watch?v=bZQun8Y4L2A) on: for
+  a person, it is easier to spot a good haiku than to write one. Our reading: when you cannot
+  describe what you want, ask for several versions and choose.

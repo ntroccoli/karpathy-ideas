@@ -3,7 +3,7 @@ title: Ask several models, then let them rank each other anonymously
 date: 2025-11-22
 source: github
 url: https://github.com/karpathy/llm-council
-also: [https://github.com/karpathy/llm-council/blob/master/CLAUDE.md, https://www.youtube.com/watch?v=EWvNQjAaOHw, https://x.com/karpathy/status/1886220274821128668, https://x.com/karpathy/status/1964026120191545346, https://x.com/karpathy/status/1992385273720955255, https://x.com/karpathy/status/2003897291640655895]
+also: [https://github.com/karpathy/llm-council/blob/master/CLAUDE.md, https://www.youtube.com/watch?v=EWvNQjAaOHw, https://x.com/karpathy/status/1886220274821128668, https://x.com/karpathy/status/1964026120191545346, https://x.com/karpathy/status/1992385273720955255, https://x.com/karpathy/status/2003897291640655895, https://x.com/karpathy/status/1992381094667411768]
 themes: [verification, agentic-coding]
 summary: An LLM council collects answers from several models, has each review the others' work under anonymous labels, and a chairman model writes the final answer.
 status: current
@@ -31,6 +31,8 @@ were probably written by his coding agent, not by him.
   fixed format with a fallback parser, and treat one failed model call as a missing vote, not a
   failed request.
 - Keep raw answers visible next to the summary, so you can audit the chairman.
+- Our reading: before you trust the ranking, rank a few answers yourself and compare. Agreement
+  between models is not proof.
 
 ## Context
 
@@ -41,3 +43,6 @@ were probably written by his coding agent, not by him.
 - First raised on [2025-02-03](https://x.com/karpathy/status/1886220274821128668): he wished for a council where all models answer, then debate, and the top-ranked model writes the final answer. The repo came in November.
 - On 2025-09-05 he described a quick eval: pool the answers of several models and ask each model to rank all of them. In his small tests the models showed little bias toward their own text. He explains this by the gap between producing good work and recognising it.
 - In a reply he said every model ranks every answer, with names hidden, so the result is not simple flattery. On 2025-12-24 he guessed that one model with several different prompts might work as well, if the prompts are chosen with care.
+- In his launch post he gave the limit. On book chapters, the models kept ranking GPT 5.1 first and
+  Claude last. He was not fully convinced: he found GPT 5.1 too wordy, Gemini 3 more condensed and Claude
+  too terse. So models can agree with each other and still not match your judgement.

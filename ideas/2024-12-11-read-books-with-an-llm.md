@@ -48,5 +48,5 @@ for easy copying. He prefers EPUB to PDF because code can parse it into clean te
   [Convert books and PDFs with an agent](2026-04-02-convert-documents-with-an-agent.md),
   [Ask for a diagram of what you read](2025-02-27-ask-for-a-diagram-of-what-you-read.md) and
   [Treat small apps as disposable](2025-11-18-disposable-vibe-coded-apps.md).
-- In February 2025 he vibe coded a reader for The Wealth of Nations: click a paragraph, ask a question, and the app sends the chapter, the paragraph and the question to an LLM.
+- In February 2025 he vibe coded a reader for The Wealth of Nations in about an hour. It has three columns: chapters, text, and one question box with the answer under it. Click a paragraph, ask a question, and the app sends the chapter, the paragraph and the question to an LLM.
 - In September 2025 he said a book works better as a set of prompts that start your own questions, explanations and examples, like synthetic data generation for a model, than as text to absorb, like pretraining data.

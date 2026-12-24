@@ -3,7 +3,7 @@ title: Software 2.0 automates what you can verify
 date: 2025-11-17
 source: blog
 url: https://karpathy.bearblog.dev/verifiability/
-also: [https://x.com/karpathy/status/1990116666194456651]
+also: [https://x.com/karpathy/status/1990116666194456651, https://karpathy.medium.com/alphago-in-context-c47718cb95a5]
 themes: [verification, ai-progress]
 summary: Classic software automates what you can specify and trained models automate what you can verify, so verifiability predicts where AI improves fastest.
 status: current
@@ -36,9 +36,15 @@ is the "jagged" frontier.
   known good output.
 - Expect weak results where no automatic check exists, and put human review there.
 - Check whether the task has an environment that you can reset, repeat cheaply and score automatically. If not, expect weak or uneven results.
+- Before you copy a success story to your own task, list what made it easy. For AlphaGo he listed
+  seven: no randomness, everything visible, a fixed set of moves, a perfect simulator, short games,
+  a clear and fast score with millions of tries, and many human examples.
 
 ## Context
 
-- Builds on his Software 2.0 essay (2017). The Sequoia 2026 talk repeats the formula and adds a
+- Builds on [In Software 2.0 the dataset is the source code](2017-11-11-the-dataset-is-the-source-code.md) (2017). The Sequoia 2026 talk repeats the formula and adds a
   second axis: [Jagged intelligence follows verifiability and training focus](2026-03-20-jagged-intelligence-follows-verifiability.md).
 - Practical cousin: [Give agents success criteria, not steps](2026-01-26-success-criteria-not-steps.md).
+- The AlphaGo list is from [May 2017](https://karpathy.medium.com/alphago-in-context-c47718cb95a5).
+  For a robot that picks items from a shelf he found nearly all seven missing. The two he called
+  critical and rare were the perfect simulator and the fast, clear score.

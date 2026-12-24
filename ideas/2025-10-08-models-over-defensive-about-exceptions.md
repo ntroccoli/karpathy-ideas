@@ -14,12 +14,18 @@ kind: practice
 
 # Models write over-defensive error handling
 
-Karpathy jokes that models are terrified of exceptions, as if RL had taught them to fear errors above all. In a later reply (2025-10-22) he calls an over-defensive try/except block extremely dangerous and shows his own improved version. Over-defensive code hides real failures: the program keeps going with wrong data. This matches his earlier note that agents lack taste and add defensive code. Our reading: the cause may be training on tasks where a crash counts as failure.
+Karpathy jokes that models are terrified of exceptions, as if RL had taught them to fear errors
+above all. Over-defensive code hides real failures: the program keeps going with wrong data. In a
+reply of 2025-10-22 he made the same joke with code. Someone had posted a short JSON loader from
+Codex. Karpathy called it extremely dangerous and "improved" it. His version is a parody: it adds a
+long docstring, a file check, errors caught and raised again, and a type check. The short loader was
+the good one. This matches his other note that agents add too much defensive code. Our reading: the
+cause may be training on tasks where a crash counts as failure.
 
 ## Apply
 
 - Add a rule to the agent instruction file: let errors propagate; no blanket try/except; no silent fallbacks.
-- In review, search diffs for broad except clauses and default values that hide failure.
+- In review, search diffs for broad except clauses, for functions that log and return None or NaN, and for checks that reject valid input. In his mock `divide(a, b)`, a small but legal divisor returns NaN.
 - Prefer a check that fails loudly, such as an assert, to a fallback.
 
 ## Context

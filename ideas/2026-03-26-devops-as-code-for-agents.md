@@ -42,3 +42,4 @@ click-here instructions. He would rather get something to paste into his agent.
   minutes of hacking had cost him $200.
 - Related: [The LLM OS](2023-09-28-llm-as-operating-system-kernel.md).
 - First raised on [2025-05-02](https://x.com/karpathy/status/1918132302158413866): he called devops the biggest pain in building an app. Services must work together and let an agent act on them. See also [Building a web app is like assembling IKEA furniture](2025-03-27-web-app-stack-is-ikea-furniture.md).
+- At [Sequoia Ascent 2026](https://karpathy.bearblog.dev/sequoia-ascent-2026/) he named a test for agent-native infrastructure: give one prompt, "build MenuGen", touch nothing, and find it deployed.

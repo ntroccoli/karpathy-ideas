@@ -3,7 +3,7 @@ title: Build the thing, then build the ramp
 date: 2024-02-21
 source: x
 url: https://x.com/karpathy/status/1760388761349927356
-also: []
+also: [https://x.com/karpathy/status/1760740503614836917]
 themes: [learning-and-education]
 summary: Code plus a README is not enough; a from-scratch explainer can bring ten to a hundred times more people to a project.
 status: current
@@ -26,6 +26,9 @@ Karpathy says his micrograd project stagnated until he made a from-scratch video
 - After a project works, ask the agent for a walkthrough: a guided tour of the code, an HTML explainer or a script for a video.
 - Write the ramp for your future self too: why the design is this way, and how to run it.
 - Our reading: test the ramp on someone new to the code.
+- From a long video, make a page people can skim and search. His plan, the next day: transcribe the
+  video, cut it into pieces that pair a picture with its text, have an LLM rewrite each piece, and
+  export one page with links back to the moments. He called it feasible but not trivial.
 
 ## Context
 

@@ -3,7 +3,7 @@ title: Programming moved to English in December 2025
 date: 2026-01-26
 source: x
 url: https://x.com/karpathy/status/2015883857489522876
-also: [https://x.com/karpathy/status/2015895365674021136, https://x.com/karpathy/status/2008055508952129723, https://karpathy.bearblog.dev/sequoia-ascent-2026/]
+also: [https://x.com/karpathy/status/2015895365674021136, https://x.com/karpathy/status/2008055508952129723, https://karpathy.bearblog.dev/sequoia-ascent-2026/, https://x.com/karpathy/status/2008573036715475225]
 themes: [agentic-coding, ai-progress]
 summary: Agent coding went from 20% to 80% of his work in a few weeks; the unit of programming moved from typing lines to delegating whole tasks.
 status: current
@@ -51,3 +51,6 @@ single digits. Writing code by prompt feels odd, a little like cheating.
   (October 2025: he found autocomplete the best fit for him) and
   [Stitch several coding tools together](2025-08-24-stitch-coding-tools-by-task.md)
   (August 2025: tab completion gave about 75% of his AI help).
+- He limits how far he turned. On 2026-01-06 he answered a post that set his October podcast clip beside his
+  January praise: he had sounded too critical in that moment, Opus 4.5 had surprised him, and his change of
+  mind is smaller than it looks.

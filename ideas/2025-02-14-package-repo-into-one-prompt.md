@@ -3,7 +3,7 @@ title: Pack your project into one prompt for a quick, scoped question
 date: 2025-02-14
 source: x
 url: https://x.com/karpathy/status/1890208670732124372
-also: [https://x.com/karpathy/status/1954227464596832670]
+also: [https://x.com/karpathy/status/1954227464596832670, https://x.com/karpathy/status/1915581920022585597]
 themes: [context-and-prompting, agentic-coding]
 summary: When coding agents over-explore, bundle a small repo into one prompt, start a new chat, ask one question at the end and pick the model yourself.
 status: current
@@ -23,7 +23,9 @@ the model by hand. This works because his project is small enough to fit in the 
 
 ## Apply
 
-- Keep a script that bundles your files into one text file (`files-to-prompt .` or gitingest).
+- Keep a script that bundles your files into one text file, with gitingest or `files-to-prompt`. In April 2025 he
+  gave his options: one `-e` for each file type that matters, `--cxml` for XML output, `--ignore` for the
+  dependencies folder and `-o` for the output file.
 - Start a new chat per question, paste the bundle, and put the question last.
 - Choose the model yourself: a fast one for spot checks, a strong one for hard bugs.
 - Check the bundle size first; if it does not fit, send only the folders that matter.

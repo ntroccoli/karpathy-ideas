@@ -3,7 +3,7 @@ title: Train a family of models controlled by one compute dial
 date: 2026-01-07
 source: x
 url: https://x.com/karpathy/status/2009037707918626874
-also: [https://github.com/karpathy/nanochat/discussions/420]
+also: [https://github.com/karpathy/nanochat/discussions/420, https://github.com/karpathy/nanochat/blob/master/dev/LOG.md]
 themes: [research-and-training]
 summary: Optimize for a series of models along one compute axis, fit scaling laws on small runs, then trust the extrapolation for the big run.
 status: current
@@ -31,3 +31,5 @@ Karpathy argues that you should not tune for one model. You tune a family of mod
 ## Context
 
 - Source post links nanochat discussion 420. See [GPT-2 level training now costs under 100 dollars](2026-01-31-gpt2-training-cost-falling.md).
+- The ratio is not a constant. Ten days later, new embedding tables had cut it to about 4. Counted without
+  embeddings it is about 10.5, and that count stayed stable across budgets. Measure it on your own network.

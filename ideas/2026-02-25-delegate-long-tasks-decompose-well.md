@@ -24,7 +24,7 @@ Karpathy says coding agents basically did not work before December 2025 and basi
 ## Apply
 
 - Write one prompt with the whole job: setup, build, test, service setup, notes for the agent, and a report for you.
-- Put knowledge that sits in your head or in web UIs where tools can reach it: files, CLIs, logs.
+- Put knowledge that sits in your head or in web UIs where tools can reach it: files, CLIs, logs. This matters most for code that is hard to test, such as network code. For UI work, give the agent a browser tool.
 - Add tests, logs and health checks so the agent can tell if it is done.
 - Learn the agent's tools and what is easy or hard for it. Explicit instructions are faster.
 
@@ -33,3 +33,4 @@ Karpathy says coding agents basically did not work before December 2025 and basi
 - Follows [Programming moved to English in December 2025](2026-01-26-programming-in-english-december-shift.md) and builds on [Give agents success criteria, not steps](2026-01-26-success-criteria-not-steps.md).
 - In a reply he cited a Tesla saying that treats every manual action as a fault, meaning remove yourself as the bottleneck.
 - 2026-02-25 post, Claude and Codex era (Opus 4.6 and similar).
+- Next step: [Arrange the work once, then take yourself out of the loop](2026-03-20-arrange-the-work-once-and-leave-the-loop.md).

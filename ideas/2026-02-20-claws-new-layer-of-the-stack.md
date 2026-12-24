@@ -3,7 +3,7 @@ title: Claws are a new layer on top of LLM agents
 date: 2026-02-20
 source: x
 url: https://x.com/karpathy/status/2024987174077432126
-also: [https://x.com/karpathy/status/2024997757757653224, https://x.com/karpathy/status/2026367067407180063, https://x.com/karpathy/status/2024990400713556258]
+also: [https://x.com/karpathy/status/2024997757757653224, https://x.com/karpathy/status/2024990400713556258]
 themes: [agent-native-software, security-and-dependencies]
 summary: Claws add orchestration, scheduling and persistence above agents; prefer small auditable ones in containers over a large vibe-coded one.
 status: current
@@ -31,4 +31,3 @@ Karpathy bought a Mac mini to try "claws": persistent personal agents that handl
 ## Context
 
 - Follows his earlier [warning on agent networks](2026-01-31-agent-networks-moltbook-uncharted.md). Design idea in the same thread: [Configure software with skills, and build forkable repos](2026-02-20-config-via-skills-forkable-repo.md).
-- He said he does not see claws as direct competitors to each other: open design questions include where compute and state live.

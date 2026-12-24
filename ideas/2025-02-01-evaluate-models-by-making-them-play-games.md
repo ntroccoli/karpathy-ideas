@@ -21,9 +21,8 @@ attempts, such as a text-game collection with a gym-style interface, and suggest
 and Diplomacy as good fits. In both, much of the difficulty comes from reasoning about other
 players and about the world, not from the rules.
 
-He built a small Battleship app himself, in which any two models fight in real time. Another
-builder reported that models playing Diplomacy came across as meek and peaceful, which tells
-you something about their training.
+He built a small Battleship app himself, in which any two models fight in real time. After he read
+some traces of models that played Diplomacy, he said they sound a little meek and pacifist.
 
 ## In his words
 
@@ -35,7 +34,8 @@ you something about their training.
 - Pick a game with simple rules and hidden information or negotiation (Codenames, Battleship,
   Diplomacy) and let two models play. Log the moves and the reasoning.
 - Swap which model plays which side, and play several rounds, because single games are noisy.
-- Read the game logs, not only the win count: they show how each model plans and communicates.
+- Our reading: log the stated reasoning beside the real move and compare them. In a screenshot of his
+  Battleship app, one model writes that it will shoot at the centre and then shoots at the corner.
 
 ## Context
 

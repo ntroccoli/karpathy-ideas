@@ -16,17 +16,18 @@ kind: practice
 
 Karpathy says that since December 2025 he writes almost no code by hand. He delegates to agents
 and works in "macro actions": a whole feature goes to one agent, a separate feature to a second,
-a research task to a third. Each run takes around twenty minutes at high effort, so he moves
-between several checkouts and reviews the results as closely as the code deserves. He feels that
+a research task to a third. His model is Peter Steinberger, who fills a screen with Codex agents. Each
+takes about twenty minutes at high effort, and he goes between about ten checkouts and hands out work. You
+review as closely as you care about that code. Karpathy feels that
 unused subscription capacity means wasted throughput, like idle GPUs in his PhD years. When a
 task fails, he first suspects his own setup: thin agent instructions, no memory tool, or steps
 not yet connected. He calls this a skill issue, and sees it as good news, since skill can improve.
 
 ## Apply
 
-- Our reading: split work into tasks that do not touch the same files, and give each to its own agent session
+- Split work into tasks that do not touch the same files, and give each to its own agent session
   or checkout.
-- Our reading: give each agent a complete feature, not a line edit. Review the result at the depth the code needs.
+- Give each agent a complete feature, not a line edit. Review the result at the depth the code needs.
 - When an agent fails, update the agent instructions file or add a tool or memory before you blame the model.
 - Track how much of your plan limit you leave unused. Fill the gaps with a queued task.
 

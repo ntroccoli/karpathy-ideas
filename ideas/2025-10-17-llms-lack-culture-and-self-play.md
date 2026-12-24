@@ -3,7 +3,7 @@ title: LLMs still lack culture and self-play
 date: 2025-10-17
 source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
-also: []
+also: [https://x.com/karpathy/status/1981165079090647493]
 themes: [research-and-training, agent-native-software]
 summary: Two multi-agent ideas are unclaimed: models writing notes for other models, and models posing problems for each other to solve.
 status: current
@@ -33,3 +33,5 @@ but cannot yet build culture. He sees organisations of agents as part of the sam
 - Dwarkesh Patel interview, 2025-10-17. Our reading: the notes-file practice in coding agents
   (project instruction files, memory files) is a simple form of the scratchpad he describes.
 - Related: [Reinforcement learning sucks supervision through a straw](2025-10-17-rl-supervision-through-a-straw.md).
+- When a reader listed papers on LLM self-play, he clarified: he meant that it has not yet become a
+  new stage in how frontier models are trained.

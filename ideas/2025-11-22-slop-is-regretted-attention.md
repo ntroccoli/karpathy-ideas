@@ -3,7 +3,7 @@ title: Slop is data that does not help a world model; it is regretted attention
 date: 2025-11-22
 source: x
 url: https://x.com/karpathy/status/1992093128170655971
-also: [https://x.com/karpathy/status/1992053281900941549, https://x.com/karpathy/status/1992055246458351844, https://x.com/karpathy/status/1992093702337315095]
+also: [https://x.com/karpathy/status/1992053281900941549, https://x.com/karpathy/status/1992055246458351844, https://x.com/karpathy/status/1992093702337315095, https://x.com/karpathy/status/2001699564928279039]
 themes: [llm-psychology, ai-progress]
 summary: He looks for a measurable definition of slop: filler that looks like information but does not help compress a world model, which readers regret attending to.
 status: current
@@ -25,3 +25,5 @@ Karpathy asked for a measurable definition of "slop". He feels he can judge a sl
 
 - Post and replies of 2025-11-22. He suggested using small series of LLMs and thinking-token budgets as ways to measure it.
 - Related: [The slopacolypse of 2026](2026-01-26-slopacolypse-2026.md) and [Self-distillation: slop leaks](2026-05-01-self-distillation-slop-leaks.md).
+- In December 2025 he described the opposite, "food for thought": a text that makes your own
+  thinking after it rewarding. He says that LLMs have no equivalent of this.
