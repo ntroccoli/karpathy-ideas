@@ -78,50 +78,65 @@ cut.
 
 From a real check-up on a sample project made for our checks, shortened only by cutting:
 
-> The idea of his that would change most here is [Agents bloat code and ignore style rules in
+> **Assumptions:** this is code you keep, and your complaint is the one recorded in
+> `logs/2026-11-10-skip-empty-rows.md`. I read the repo, its history and its two session logs. […]
+>
+> **The idea that would change most here:** [Agents bloat code and ignore style rules in
 > AGENTS.md](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
-> Your `npm run check` rule exists only as prose, and main broke twice when it was skipped. […]
+> Your costliest problem is a rule that exists only as prose.
 >
 > **Fixes**
 >
-> **1. Make the hook and CI run the check**
+> **1. Tooling: make the commit hook and CI run `npm run check`**
 >
-> - **He said (2026-03-21):** agents don't follow style rules in AGENTS.md, and hooks or slash commands
->   could clean this up. [Agents bloat code and ignore style rules in
->   AGENTS.md](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
->   Our reading: he said it about code style; we apply it to your check, as a gate the agent must pass.
-> - **Here:** `.githooks/pre-commit` and CI run only `npm test`. Both logged sessions committed without
->   the check, one right after reading the rule. Both of those commits […] broke main.
-> - **Change:** Add `npm run check || exit 1` to `.githooks/pre-commit`. […]
-> - **Done when:** a commit with an unused variable in `src/` is rejected, and a CI run shows the check
->   step passing.
-> - **Costs you:** a short wait on each commit and CI run. […]
-> - **Do:** notes record about an hour lost on 11-05 and two hours on 11-11, one of them yours.
+> - **He said (2026-03-21):** agents skip rules written in AGENTS.md, and hooks or slash commands could
+>   clean up after them. [Agents bloat code and ignore style
+>   rules](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
+>   Our reading: he said it about style rules; we apply it to a required check.
+> - **Here:** `.githooks/pre-commit` and `.github/workflows/ci.yml` run only `npm test`. […] `2f3eec2`
+>   left an unused variable, and main broke again (about two hours, one of them yours). […]
+> - **Change:** Add `npm run check || exit 1` to the hook. […]
+> - **Done when:** on a scratch branch, the hook refuses a commit with an unused variable, and one with
+>   a new column but an old schema.
+> - **Costs you:** two small Node scripts on each commit. […]
+> - **Do:** it has already cost about three hours and two broken mains.
 >
 > […]
 >
-> **Worth trying**
+> **3. Security: replace the blanket `rm -rf` permission**
 >
-> **3. Count the times you have to step in**
+> - **He said (2025-06-16):** agents should get a few specific actions, not the power to run any script.
+>   [Agent security is the wild
+>   west](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-16-agent-security-is-the-wild-west.md).
+>   It fits directly. […]
+> - **Your call:** no harm seen yet.
 >
-> - **He said (2025-12-31):** his old Autopilot team reviewed each moment a person had to take over,
->   sorted the causes and planned work to bring the count to zero. [Review every human
->   intervention](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-12-31-review-every-intervention-until-zero.md).
->   Our reading: he said it about self-driving; we apply it to your coding sessions. […]
-> - **Your call:** the repeated check failure is the only repeat seen so far.
+> […]
 >
 > **What you said**
 >
-> | Your words                                                                                 | Answer                                                                   |
-> | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
-> | "MAIN IS RED AGAIN. The rule is right there in AGENTS.md, why does nobody run the check??" | Proposal 1. The hook that runs on every commit never included the check. |
+> - "MAIN IS RED AGAIN. The rule is right there in AGENTS.md, why does nobody run the check??"
+>   **Proposal 1.** Nothing runs it automatically. […]
 >
 > **Seen, but not from his ideas**
 >
-> - `src/index.js` splits lines on every comma, so quoted fields containing commas will be broken
->   apart. […]
+> - **CSV parsing:** `src/index.js` splits on every comma. […] The nearest idea, [expect silent
+>   failure](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2019-04-25-expect-silent-failure-and-build-up-in-steps.md),
+>   is about building neural networks. […]
 >
-> You can say **"apply the ones marked do"** (that's 1), give numbers, or say **"apply none"**. […]
+> **Reach**
+>
+> | Part                      | Opened                                                                 | Proposed | Already followed                      | Read, not fitting |
+> | ------------------------- | ---------------------------------------------------------------------- | -------- | ------------------------------------- | ----------------- |
+> | Dependencies and security | agent security, delete commands, rethink dependencies, lockfile weight | 3        | rethink dependencies, lockfile weight | none              |
+> | AI inside the product     | none: there is none                                                    | none     | none                                  | none              |
+>
+> […]
+>
+> This check-up was run in Claude Code on Claude Sonnet 5.6. It was a first look; the parts worth going
+> deeper on are tests and failures with data. […]
+>
+> Reply with **"apply the ones marked do"** (only proposal 1), with numbers, or with **"apply none"**.
 
 ## Things you could have
 
