@@ -66,7 +66,8 @@ Two things before you match anything:
 Keep at most twelve ideas, the ones that would change most here; fewer when fewer fit. **Open each of
 those idea files and read it in full before you write a word about it.** Follow `superseded_by` to his
 newer view. Drop an idea that, once read, does not fit: do not stretch one. A problem that none of his
-ideas speaks to stays in the report as yours.
+ideas speaks to gets one line in the report and no proposal: this check-up proposes only what his ideas
+bring.
 
 ## 5. Weigh
 
@@ -80,19 +81,19 @@ ideas speaks to stays in the report as yours.
 
 ## 6. Report, his ideas first
 
-Keep it short enough to read at once. Open with the one thing that matters most, and why, whatever it
-comes from. Then these parts, in this order:
+Keep it short enough to read at once. Every proposal comes from an idea of his: the purpose is not to
+fix the project in general, but to bring his ideas into it. Open with the idea of his that would change
+most here, and why. Then these parts, in this order:
 
-1. **From his ideas.** First the fixes: an idea of his speaks to them, and they have already cost
-   something here. Then "Worth trying": what he brings. A way of working that this person would not have
-   thought of, tied to something they do every week, and what it would look like here; never marked
-   "do". Leave out a general precaution with nothing seen here. An empty "Worth trying" is a good answer.
-2. **What you said.** Each complaint from step 3 in the person's words, with its answer: the number of a
-   proposal, "fixed, seen by <what>", or "nothing I would defend".
-3. **Also worth fixing, not from his ideas.** The fixes that any careful reviewer would propose,
-   numbered on, each with every line of an entry; in place of "He said" they say "None of his ideas
-   speaks to this." Then the smaller finds, one line each with the evidence.
-4. One line on what is fine as it is.
+1. **Fixes.** An idea of his speaks to them, and they have already cost something here.
+2. **Worth trying.** What he brings: a way of working that this person would not have thought of, tied
+   to something they do every week, and what it would look like here; never marked "do". Leave out a
+   general precaution with nothing seen here. An empty part is a good answer.
+3. **What you said.** Each complaint from step 3 in the person's words, with its answer: the number of a
+   proposal, "fixed, seen by <what>", "none of his ideas speaks to this", or "nothing I would defend".
+4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. The costliest
+   problem you followed stands here too, if none of his ideas speaks to it.
+5. One line on what is fine as it is.
 
 Each entry has every line:
 
@@ -105,8 +106,9 @@ N. <short title>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
 ```
 
-- **An idea is named only when the proposal would be different without it.** A fix without one goes to
-  part 3 and keeps its number, its cost and its "do".
+- **An idea is named only when the proposal would be different without it.** Do not hang an idea on a
+  fix to get it into the report: a fix that any careful reviewer would propose is not a proposal here,
+  and gets its line in part 4.
 - "He said" holds only what the summary part of the file, the text under its title, says he said. The
   Apply steps of a file are ours: what comes from them goes after "Our reading:".
 - **Copy the address of an idea from its file**, the line under its title; never type it. Name no idea
