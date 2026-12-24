@@ -14,6 +14,8 @@ kind: practice
 
 # Build a bespoke app in a weekend by only talking to Claude
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy was unhappy with YouTube recommendations. In about two hours with Opus 5.5 he built
 HackerTube: a YouTube-style site limited to 6,454 videos that people recommended in Hacker News
 comments over twenty years. He did everything by talking to Claude. By hand he only made a

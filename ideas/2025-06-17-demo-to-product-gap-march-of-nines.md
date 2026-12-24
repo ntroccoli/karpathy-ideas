@@ -14,6 +14,8 @@ kind: practice
 
 # A demo is the first nine; each next nine costs the same work
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In 2013 Karpathy rode in a self-driving car for about 30 minutes with no problem. He thought the
 problem was nearly solved. Twelve years later it still is not, at scale. His lesson is a large gap
 between a demo and a product. Picture a yes or no for every situation the system meets: a demo needs

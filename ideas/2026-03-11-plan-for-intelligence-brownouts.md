@@ -14,6 +14,8 @@ kind: practice
 
 # Plan failover for intelligence brownouts
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 An authentication outage at an AI provider stopped Karpathy's autoresearch runs. He drew a wider
 lesson. As work moves to frontier models, a stall at one provider acts like a power cut: the
 planet briefly loses IQ points. He calls these "intelligence brownouts". For his own set-up, the

@@ -14,6 +14,8 @@ kind: practice
 
 # Make a long from-scratch intro to your own field
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 After his 3.5-hour "Deep Dive into LLMs like ChatGPT", Karpathy said one reason he made it was
 to inspire others to make the same kind of video in their own areas of expertise. His example:
 he read an article about superconductivity in layered graphene and wanted an expert to take him

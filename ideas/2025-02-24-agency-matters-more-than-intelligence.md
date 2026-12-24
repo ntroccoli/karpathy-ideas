@@ -14,6 +14,8 @@ kind: view
 
 # Agency matters more than intelligence, and is scarcer
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says he got this wrong for decades, because culture, media and IQ talk put
 intelligence on a pedestal. Agency, the capacity to take initiative and shape what happens, is
 much more powerful and much more scarce. He turned it into three questions for the reader: are

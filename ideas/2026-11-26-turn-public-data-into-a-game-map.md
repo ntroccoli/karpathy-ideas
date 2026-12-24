@@ -14,6 +14,8 @@ kind: practice
 
 # Let an agent turn public data into a game map you can browse
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy asked Claude to fill a Civilization-style map with real data about the United States.
 Opus 5.5 downloaded and parsed 31 public sources, such as the Census, BLS, NOAA and USGS.
 It placed elevation, land cover, GDP, jobs, plants, ports, parks and more on one hex grid of

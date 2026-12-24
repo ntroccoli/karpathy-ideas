@@ -14,6 +14,8 @@ kind: practice
 
 # Vibe coding is fine for throwaway projects
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In February 2025 Karpathy named a style of work: vibe coding. You give in to the vibes. You talk to the editor by voice, accept every change, and never read the diffs. You paste error messages back with no comment. If a bug will not go away, you work around it. He says this is fine for throwaway weekend projects. The code grows past what you understand, and you stop caring that it exists. The idea is a label for a real way of working, with a clear limit on where it is safe.
 
 ## In his words

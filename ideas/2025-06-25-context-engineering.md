@@ -14,6 +14,8 @@ kind: practice
 
 # Context engineering, not prompt engineering
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy supports the term context engineering over prompt engineering. In an industrial LLM app,
 the job is to fill the context window with the right information for the next step. That covers
 the task description, few-shot examples, retrieved data, tools, state, history and compaction.

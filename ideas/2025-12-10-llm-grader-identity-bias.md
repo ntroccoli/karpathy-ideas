@@ -14,6 +14,8 @@ kind: practice
 
 # LLM judges grade too freely and recognise who wrote the text
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy used an LLM to grade ten-year-old Hacker News comments with hindsight. Two flaws showed
 up. The model gave good or bad grades to comments that made no strong prediction, if they were
 good or bad in a broader sense. It also recognised usernames well, and its grades seemed biased by

@@ -14,6 +14,8 @@ kind: view
 
 # A cheap AI shortcut can stop you before the deeper work
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy groups CGI and today's AI as tools that trade time and cost for a small rise in slop. A maker feels the pull to accept the gain. A crude effect gets you 90% of the way and you stop. A video model may give something that looks fine for even less. A quick writing suggestion from a chatbot is decent, so you stop there. In his words below, the shortcut ends deeper work. The best filmmakers fear this and use the tools with discipline. He gives one test: use the tool where it lets you do what you could not do before, not where it is only cheaper and few people would notice. He also says AI could let many more people make small films and stories of their own, which he finds wholesome.
 
 ## In his words

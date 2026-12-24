@@ -14,6 +14,8 @@ kind: practice
 
 # Agentic engineering is the professional form of vibe coding
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 On the first anniversary of "vibe coding", Karpathy says it fit throwaway projects and demos when models were weaker. A year later, programming with agents is becoming a default for professionals, but with more oversight. The aim is the leverage of agents with no loss in software quality. His preferred name is "agentic engineering". "Agentic" means you rarely write code yourself (about 99% of the time) and you direct agents and review. "Engineering" means there is real craft, expertise and depth to learn.
 
 ## In his words

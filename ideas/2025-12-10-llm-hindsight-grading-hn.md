@@ -14,6 +14,8 @@ kind: practice
 
 # Use an LLM to grade past predictions with hindsight
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 hn-time-capsule fetches the Hacker News front page from exactly ten years earlier, with each article
 and its comment tree. For each thread, an LLM writes what actually happened, names the most
 prescient and the most wrong commenters, and grades every commenter from A+ to F. The grades are

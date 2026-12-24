@@ -14,6 +14,8 @@ kind: practice
 
 # Model outputs are silently collapsed, so synthetic data needs entropy
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy asks why we cannot let a model think about a book and train on that. Any one sample
 looks good. But ask ten times and the answers are almost the same, because the model covers only a
 small part of the space of possible thoughts. Ask a chatbot for a joke and it knows about three.

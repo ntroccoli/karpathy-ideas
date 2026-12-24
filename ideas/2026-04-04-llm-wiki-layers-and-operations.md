@@ -14,6 +14,8 @@ kind: practice
 
 # An LLM wiki has three layers and three operations
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy's LLM-wiki gist gives the structure. Layer one is the raw sources. They never change and
 are the source of truth. Layer two is the wiki, a folder of markdown pages that the LLM owns.
 Layer three is the schema: a plain file such as CLAUDE.md or AGENTS.md that states the structure,

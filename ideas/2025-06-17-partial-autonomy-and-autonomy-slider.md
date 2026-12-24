@@ -14,6 +14,8 @@ kind: practice
 
 # Build partial-autonomy apps with an autonomy slider
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says good LLM apps, such as Cursor, do four jobs on top of the model. They manage context.
 They orchestrate several model calls. They have an interface made for checking the work, such as a
 red and green diff you accept with one key. And they have an autonomy slider. In Cursor it had four

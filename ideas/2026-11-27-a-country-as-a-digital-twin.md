@@ -14,6 +14,8 @@ kind: view
 
 # A whole country as a digital twin
 
+*Unofficial summary in our words.*
+
 Karpathy replied to a team that built an India version of his US data map, with 3D terrain and a
 time slider. He said the idea behind it is one he has been obsessed with: the digital twin. A
 digital twin is a live software model of something real, which changes as its subject does; his

@@ -14,6 +14,8 @@ kind: view
 
 # Coding came first because it is text with diff tools
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Dwarkesh asks why a general AI mostly earns money from coding. Karpathy says code is the perfect
 first use. It is text, models are trained on lots of text, and the world already has tools for code:
 an IDE shows it, and a diff shows what an agent changed. Slides are harder. They are spatial and

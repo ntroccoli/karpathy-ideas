@@ -14,6 +14,8 @@ kind: practice
 
 # Models turn cagy on open-ended research; try a chief scientist
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says the models feel unwilling to follow a creative research direction. When a problem is
 too open, they act cagy and scared. He gives a setup that helped early on: a "chief scientist"
 agent in a never-ending plan mode. It reviews what worked and what failed, looks for related code

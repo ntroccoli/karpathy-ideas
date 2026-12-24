@@ -39,6 +39,11 @@ export function skillSection(skill, heading) {
   return parts[0].slice(heading.length).trim();
 }
 
+// The line under the title of every idea file: people reach these files without the README.
+export const notice = (body) => /^## Apply\s*$/m.test(body)
+  ? '*Unofficial summary in our words; the Apply steps are ours, not his.*'
+  : '*Unofficial summary in our words.*';
+
 export const SOURCES = ['x', 'blog', 'github', 'talk', 'hn'];
 export const STATUSES = ['current', 'superseded'];
 export const KINDS = ['practice', 'view'];

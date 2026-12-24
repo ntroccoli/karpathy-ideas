@@ -14,6 +14,8 @@ kind: practice
 
 # Score data with an LLM rubric and ship it as one prompt
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 The jobs repo takes the US Bureau of Labor Statistics handbook (342 occupations) and builds a
 treemap. Rectangle area shows employment. Colour shows a chosen metric, including "AI exposure",
 a 0 to 10 score from an LLM with a written rationale. The scoring prompt is the point: you can

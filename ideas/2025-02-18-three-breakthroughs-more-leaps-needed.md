@@ -14,6 +14,8 @@ kind: view
 
 # Three breakthroughs so far; autonomous agents need a few more
 
+*Unofficial summary in our words.*
+
 Asked whether LLM limits come from the architecture, Karpathy first limited the question. Today's
 evals are small "task" problems served neatly, even when hard. When people talk about AGI they
 mean an autonomous swarm of agents doing long jobs across society. He believes that needs major

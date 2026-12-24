@@ -14,6 +14,8 @@ kind: practice
 
 # Ask the model for a conceptual diagram of what you read
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy likes to see the layout of an argument. After he loads a chapter, he asks for a
 conceptual diagram of the whole chapter. The model often writes Mermaid code, and the app draws it
 as a tree. The tree shows the main principle and its parts. He says the spatial layout helps

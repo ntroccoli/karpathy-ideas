@@ -14,6 +14,8 @@ kind: practice
 
 # Look past speedups, to what should vanish and what was impossible
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In his own notes on his Sequoia Ascent 2026 talk, Karpathy says that people meet every new paradigm in the
 same way: they use it to do the old things faster. He pushes on two other kinds of change. Some software
 may no longer need to exist. His menu app can be one image in and one image out. A long install script

@@ -14,6 +14,8 @@ kind: practice
 
 # Read books together with an LLM, one chapter at a time
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy rarely reads a book alone now. In December 2024 he called reading together with an LLM
 one of his favourite uses, and said an AI-native reader app would be a hit. In early 2025 he
 showed the habit. He pastes the raw text of a chapter into the chat and asks for a summary, so he

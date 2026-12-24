@@ -14,6 +14,8 @@ kind: view
 
 # When the prior overwhelms the likelihood
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A user showed a model failing to read what a document or image really holds. Karpathy added an
 example. The picture copies a well-known illusion in which two equal circles look different. But
 here one circle really is many times larger than the other. The model thought for 37 seconds, named

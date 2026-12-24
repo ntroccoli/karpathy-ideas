@@ -14,6 +14,8 @@ kind: practice
 
 # Flatten a repository into one page for humans and LLMs
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Clicking through a deep file tree is slow. rendergit clones a repository, renders all source files
 into one static HTML page, and opens it. The page has two views of the same content. The human
 view has syntax highlighting, a directory tree, a sidebar and instant search with Ctrl+F. The LLM

@@ -14,6 +14,8 @@ kind: view
 
 # Agents need to collaborate like a research community, not one PhD student
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 The first autoresearch code grows one thread of commits in one direction. Karpathy wants the next
 step: many agents, on many research directions and many hardware platforms, working at the same
 time, in the style of SETI@home. The goal is to copy a community of researchers, not one student.

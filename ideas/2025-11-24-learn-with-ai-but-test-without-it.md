@@ -14,6 +14,8 @@ kind: practice
 
 # Use AI to learn, but test without it
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy argues that you cannot detect AI use in homework. Schools should move most testing to in-class, physically monitored work. Students need to be good with AI, and also able to work without it, as with calculators. They must understand enough to gut-check wrong answers. Verification skill is the key.
 
 ## In his words

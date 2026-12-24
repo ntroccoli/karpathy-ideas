@@ -14,6 +14,8 @@ kind: view
 
 # Building a web app is like assembling IKEA furniture; make it just work for AIs
 
+*Unofficial summary in our words.*
+
 Karpathy, newer to modern web development, listed what a 2025 app needs: frontend and backend,
 hosting, a database, login, file storage, email, payments, background jobs, analytics,
 monitoring, developer tools, secrets and more. None of it comes in one box. He said it took

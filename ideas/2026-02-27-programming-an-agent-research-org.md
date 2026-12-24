@@ -14,6 +14,8 @@ kind: practice
 
 # You now program an organisation of agents
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy ran 8 agents (4 Claude, 4 Codex), one GPU each, on nanochat experiments. Setups included
 8 solo researchers and a "chief scientist" with 8 juniors. Each program was a git branch, each
 agent used a worktree, files carried messages, and sessions ran in a tmux grid. The ideas were

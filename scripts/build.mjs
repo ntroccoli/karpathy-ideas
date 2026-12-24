@@ -3,7 +3,7 @@
 //        node scripts/build.mjs --check  exit 1 if any generated file is out of date
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, RAW_BASE, THEMES, WAYS, loadIdeas, skillSection } from './lib.mjs';
+import { ROOT, RAW_BASE, THEMES, WAYS, loadIdeas, notice, skillSection } from './lib.mjs';
 
 const check = process.argv.includes('--check');
 const ideas = loadIdeas().filter(i => !i.error);
@@ -47,7 +47,7 @@ const full = [
     '',
     `Date: ${i.meta.date} · Kind: ${i.meta.kind} · Source: ${i.meta.url} · Themes: ${(i.meta.themes || []).join(', ')} · Status: ${i.meta.status}${i.meta.superseded_by ? ' (by ' + i.meta.superseded_by + ')' : ''}${i.meta.anthropic === true ? ' · Anthropic period' : ''}`,
     '',
-    absoluteLinks(i.body.trim()),
+    absoluteLinks(i.body.trim()).replace(`${notice(i.body)}\n\n`, ''), // the head of the file says it once
     '',
   ].join('\n')),
 ].join('\n');
@@ -92,9 +92,7 @@ for (const [slug, desc] of Object.entries(THEMES)) {
 out['llms.txt'] = [
   '# Karpathy Ideas',
   '',
-  "> Unofficial, curated notes on Andrej Karpathy's public ideas about working with LLMs and AI agents. Each idea: date, source link, summary in our own words, one short quote at most, and practical Apply steps (views, his opinions and explanations, may have none). Apply steps are our translation of his idea into practice, not his words; a step marked \"Our reading\" or \"our addition\" goes further than the idea itself, and one \"Our reading\" line at the top of Apply marks all its steps.",
-  '',
-  'Not affiliated with or endorsed by Andrej Karpathy. Prefer ideas with `status: current`; superseded ideas link to his newer view. Quotes belong to their author: link to the source instead of reproducing more text.',
+  "> Unofficial, curated notes on Andrej Karpathy's public ideas about working with LLMs and AI agents. Not affiliated with or endorsed by him. Each idea: date, source link, summary in our own words, one short quote at most, and Apply steps. The steps are ours, not his; one marked \"Our reading\" goes further than the idea itself.",
   '',
   ANTHROPIC_NOTE,
   '',
@@ -104,7 +102,7 @@ out['llms.txt'] = [
   '',
   'The request decides the way. "Review this project", "study this project" or a request to apply the ideas to a project means way 2.',
   '',
-  `Read the files from disk, not through a web-fetch tool, which may hand you a smaller model's summary instead of the text. Download each file you need with \`curl\` (for example \`curl -sLO ${RAW_BASE}/checklist.md\`), or \`git clone https://github.com/ntroccoli/karpathy-ideas\`, into a temporary folder outside the project. Delete the folder when the work is done. Paths like \`themes/\` and \`ideas/\` below, and relative links inside the files, are under ${RAW_BASE}/.`,
+  `Read the files from disk, not through a web-fetch tool, which may hand you a smaller model's summary instead of the text. Best is one shallow clone into a temporary folder outside the project: \`git clone --depth 1 https://github.com/ntroccoli/karpathy-ideas\`. It is one command, and you can search it. Without git, download each file you need with \`curl\` (for example \`curl -sLO ${RAW_BASE}/checklist.md\`). Delete the folder when the work is done. Paths like \`themes/\` and \`ideas/\` below, and relative links inside the files, are under ${RAW_BASE}/.`,
   '',
   '## 1. A task at hand',
   '',

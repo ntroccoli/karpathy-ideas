@@ -14,6 +14,8 @@ kind: practice
 
 # Teach a small model a skill with a synthetic task that spreads the reasoning
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy taught nanochat to count the letter "r" in "strawberry" and wrote a guide. He built a synthetic task that creates user questions and ideal assistant answers. He then finetunes on them, or trains further with reinforcement learning to make the skill robust. Three points matter. Keep the user prompts diverse. For a small model, handle tokenisation and whitespace with care, and spread the work over many tokens: put the word in quotes, spell it out, then count with an explicit counter. And let the model solve the task two ways: by hand and with a Python tool. All solutions are clean, which is a weakness; adding mistakes with recoveries, or RL, would help. A bigger model might pick up the skill without this effort.
 
 ## Apply

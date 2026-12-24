@@ -14,6 +14,8 @@ kind: practice
 
 # With coding agents, your skill and token use are the limit
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says that since December 2025 he writes almost no code by hand. He delegates to agents
 and works in "macro actions": a whole feature goes to one agent, a separate feature to a second,
 a research task to a third. His model is Peter Steinberger, who fills a screen with Codex agents. Each

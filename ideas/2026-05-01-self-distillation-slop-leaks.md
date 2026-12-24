@@ -14,6 +14,8 @@ kind: view
 
 # Self-distilled corrections still leak slop
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A user described a workflow: record a long rambling voice note, have the LLM turn it into an
 artifact, then give 10 to 15 rounds of corrections. The user compared it to on-policy
 self-distillation. Karpathy agrees it is tempting because it works so well. But he still sees slop

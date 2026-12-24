@@ -14,6 +14,8 @@ kind: view
 
 # LLMs reverse the usual path of technology diffusion
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Electricity, computers, flight and the internet all reached the military and large firms before
 they reached individuals. LLMs went the other way. ChatGPT reached hundreds of millions of
 weekly users, and it costs little or nothing. Karpathy gives three reasons why firms gain less.

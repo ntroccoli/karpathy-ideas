@@ -14,6 +14,8 @@ kind: practice
 
 # Explain things to agents, and let agents teach people
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy boiled GPT training down to about 200 lines of Python, called microGPT. He started a
 video guide, then stopped. The code is so short that anyone can ask an agent to explain it in
 their own language, as often as they like. So he now explains to agents. A skill can script the

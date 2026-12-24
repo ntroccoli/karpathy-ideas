@@ -14,6 +14,8 @@ kind: practice
 
 # Say what number you expect before you run it
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In a four-hour video Karpathy rebuilds GPT-2 from an empty file. The way he works is as useful as the
 code. Before a run he says what he expects and why. A random model should score a loss near 10.8,
 since all 50,257 tokens are equally likely. He sees about 11 and goes on. He first makes the model

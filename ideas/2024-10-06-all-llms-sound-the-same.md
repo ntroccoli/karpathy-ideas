@@ -14,6 +14,8 @@ kind: practice
 
 # Break the shared LLM house voice with a style guide
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy is puzzled that all LLMs sound alike. They overuse lists and words like multifaceted, they offer help too often, and their answers have the same length. In 2024 he was not fully sure why. Our reading: you can change it with explicit instructions on length, format and tone.
 
 ## Apply

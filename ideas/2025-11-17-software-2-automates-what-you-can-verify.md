@@ -14,6 +14,8 @@ kind: practice
 
 # Software 2.0 automates what you can verify
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy sees AI as a new computing paradigm. In the 1980s, the best predictor of whether
 computers would take a task was specifiability: could you write rote rules for it? Hand-written
 programs are "Software 1.0". Now we write programs by giving an objective and searching with
@@ -34,8 +36,8 @@ is the "jagged" frontier.
   script or a metric.
 - Turn a fuzzy task into a checkable one: a rubric, a reference answer or a comparison with a
   known good output.
-- Expect weak results where no automatic check exists, and put human review there.
-- Check whether the task has an environment that you can reset, repeat cheaply and score automatically. If not, expect weak or uneven results.
+- Check whether the task has an environment that you can reset, repeat cheaply and score
+  automatically. If not, expect weak or uneven results, and put human review there.
 - Before you copy a success story to your own task, list what made it easy. For AlphaGo he listed
   seven: no randomness, everything visible, a fixed set of moves, a perfect simulator, short games,
   a clear and fast score with millions of tries, and many human examples.

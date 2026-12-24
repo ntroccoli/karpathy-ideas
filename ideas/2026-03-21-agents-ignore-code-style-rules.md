@@ -14,6 +14,8 @@ kind: practice
 
 # Agents bloat code and ignore style rules in AGENTS.md
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy is not happy with agent code quality. Agents add needless abstractions, write code with
 poor aesthetics and copy-paste blocks. They also do not follow style rules in AGENTS.md. His
 example is a rule that each line does one thing and uses named intermediate variables. The agent

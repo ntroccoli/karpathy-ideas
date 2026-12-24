@@ -14,6 +14,8 @@ kind: practice
 
 # Closing follow-up questions in chatbots are engagement bait
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A reader asked why LLMs always end with a follow-up question. Karpathy's view is that it is
 engagement optimisation: the habit probably wins A/B tests. He dislikes it for two reasons. It
 seems to exist only to keep him talking. And he feels awkward when he does not answer, which he

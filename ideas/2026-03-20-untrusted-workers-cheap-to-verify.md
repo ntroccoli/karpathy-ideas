@@ -14,6 +14,8 @@ kind: practice
 
 # Open agent swarms fit work that is costly to find and cheap to verify
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy sketches a way for unknown workers on the internet to help improve a model. A worker
 runs many experiments and proposes a commit. Trusted machines then verify that the commit really
 lowers the validation loss. Finding a good commit takes a huge search, but checking it is cheap.

@@ -14,6 +14,8 @@ kind: practice
 
 # Convert books and PDFs with an agent, in chunks
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Attaching a PDF and asking for a summary gives weak results, says Karpathy. He gets very good
 results by working in stages. Use EPUB, not PDF. Convert it to text or markdown. Summarise the
 Wikipedia article on the book into a "book context". Then, with that context loaded, summarise one

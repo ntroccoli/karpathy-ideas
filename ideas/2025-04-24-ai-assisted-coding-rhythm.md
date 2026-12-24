@@ -14,6 +14,8 @@ kind: practice
 
 # Keep the AI on a tight leash for code you care about
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 For code he cares about, Karpathy uses a fixed loop. Put the relevant context into the prompt.
 Describe one small change and ask for several approaches with pros and cons, not code. Pick one and
 get a first draft. Review it and learn, with the API docs open. Test. Commit, ask what to do next,

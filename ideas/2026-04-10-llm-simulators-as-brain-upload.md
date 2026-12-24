@@ -14,6 +14,8 @@ kind: view
 
 # LLM simulators are the tractable form of brain upload
 
+*Unofficial summary in our words.*
+
 Science fiction about brain upload needs exotic technology, such as scanning and simulating a
 brain. Karpathy says a lossy, approximate version will arrive much sooner through LLM simulators
 of people. He sketches a startup: you visit for a few days of detailed video interviews, with

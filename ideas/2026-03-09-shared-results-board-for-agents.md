@@ -14,6 +14,8 @@ kind: practice
 
 # Give parallel agents one shared results board, failures included
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A branch of autoresearch holds a draft brief for many agents that work on one goal without a manager.
 It separates two kinds of memory. A message board gets every result, also discards and crashes, in
 one fixed line: commit, hardware, score, memory, short description. Git gets only commits that

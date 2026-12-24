@@ -14,6 +14,8 @@ kind: practice
 
 # Read a few cases in depth, not only dashboards
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says he learns more from a detailed look at a few random examples than from dashboards
 of statistics over every example. Both views are useful. The aggregate view, he says, is far
 more common than it should be. For work with LLMs this means a score on an eval set tells you

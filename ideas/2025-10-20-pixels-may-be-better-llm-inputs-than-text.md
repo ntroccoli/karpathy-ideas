@@ -14,6 +14,8 @@ kind: view
 
 # Pixels may be better LLM inputs than text tokens
 
+*Unofficial summary in our words.*
+
 Prompted by the DeepSeek-OCR paper, Karpathy asks whether text tokens are a poor input. Perhaps every input should be an image, even pure text, which you would render first. He lists four gains: more compression and so shorter contexts; a richer stream that carries bold text, colour and pictures; bidirectional attention by default; and no tokenizer at the input. He dislikes the tokenizer: it brings Unicode and byte-encoding baggage and jailbreak risks, and it gives two look-alike characters different tokens. Using raw bytes does not fix it, since byte encoding is still arbitrary. The output side stays text. In a reply he says nothing in principle stops text from using bidirectional attention; text is just trained left to right for efficiency.
 
 ## In his words

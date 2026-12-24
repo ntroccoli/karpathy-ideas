@@ -14,6 +14,8 @@ kind: practice
 
 # Go back to RSS, with a feed you control
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy wants to go back to RSS because it is open and you own your content. In April 2025 he
 found RSS readers too raw and proposed a better one: a feed that fades instead of an inbox that
 piles up, the social features of Twitter (reply, quote, repost, like, follow), and an algorithmic

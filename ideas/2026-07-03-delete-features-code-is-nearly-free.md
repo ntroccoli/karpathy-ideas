@@ -14,6 +14,8 @@ kind: practice
 
 # Delete features on purpose, because an LLM can add them back
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 On 2 and 3 July 2026 Karpathy cleaned nanochat by deletion. The web chat interface went, about a
 thousand lines. So did the report generator, which he now calls a bad idea that only bloats the
 code, and the "cute" demo tasks. He removed three Hugging Face packages and wrote a short stand-in for

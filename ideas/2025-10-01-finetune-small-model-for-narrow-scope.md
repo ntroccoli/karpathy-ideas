@@ -14,6 +14,8 @@ kind: practice
 
 # Finetune a small model to narrow the scope of one pipeline step
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy welcomed Tinker, an API that runs the heavy parts of post-training (infrastructure and distributed training) and leaves data, loss and algorithm to the user. He says the field still has to learn when finetuning beats prompting a giant model. Early signs say finetuning does not mainly change style. It narrows scope, most of all when you have many training examples. A spam filter is the extreme case. Production LLM apps are more and more pipelines of models in graphs. Some steps work as prompts. Many may work better, and faster, as a finetune of a small model. In a reply he added that using a closed model API feels uneasy when you have no recourse.
 
 ## Apply

@@ -14,6 +14,8 @@ kind: view
 
 # Making a model know your own data is still research; use retrieval for now
 
+*Unofficial summary in our words.*
+
 A reader asked whether nanochat could be trained on personal notes. Karpathy said no. Micro models are like very young children: they lack the raw intelligence of larger ones. Training one on your writing gives amusing parroting in your style, but it is slop. A better recipe, which he calls research and not obvious: take your raw data, add heavy synthetic rewrites, finetune a strong open model on it, and mix in pretraining data so the model keeps its general skill. The best plan that is not research is to give your writing to a retrieval tool. Your data reaches the context window in chunks but does not change the weights, so the model does not truly know you.
 
 ## Context

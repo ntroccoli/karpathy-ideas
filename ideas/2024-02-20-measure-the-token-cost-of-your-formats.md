@@ -14,6 +14,8 @@ kind: practice
 
 # Measure what your text costs in tokens, not in characters
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A model reads tokens, which are chunks of text cut by a separate program, the tokenizer. Karpathy
 shows that the cut is uneven. The same small data set took 116 tokens as JSON and 99 as YAML. A short
 greeting took 5 tokens in English and 15 in Korean, so other languages fill the context window faster.

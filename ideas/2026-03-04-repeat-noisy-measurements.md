@@ -14,6 +14,8 @@ kind: practice
 
 # Repeat a noisy measurement before you believe it
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 For a new nanochat speed record, a model must beat GPT-2 on the CORE benchmark. Karpathy ran the
 identical command seven times. The scores went from 0.2512 to 0.2677, around a threshold of 0.2565.
 Three of the seven runs were below it, so one run could have shown either result. He claimed the
@@ -21,7 +23,7 @@ record on the mean, and used five runs for each of the next two records. He also
 number, validation loss, because it is smoother than the benchmark, and notes that it can be
 compared only while the dataset stays the same. The autoresearch reports show a related trap. Two
 changes that one overnight run had kept, a warmup phase and a lucky random seed, made the result
-worse in the next run, though the report says that other changes may have played a part.
+worse in the next run. For the warmup, the report says that other changes may have played a part.
 
 ## In his words
 

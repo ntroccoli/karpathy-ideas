@@ -14,6 +14,8 @@ kind: practice
 
 # Build a small app in a language you do not know, one chat step at a time
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy built an iOS app in Swift, which he had not used before, and had it running on his
 phone about an hour later. He read no docs. He opened a ChatGPT conversation and followed its
 instructions, step by step. The app is a calorie countdown. It was about 200 lines at first.

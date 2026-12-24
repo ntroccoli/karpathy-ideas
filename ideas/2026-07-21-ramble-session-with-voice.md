@@ -14,6 +14,8 @@ kind: practice
 
 # Give the LLM more context by rambling into voice mode
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Sometimes the model needs more information about your goal, but typing it is a chore. Karpathy
 then switches to voice and talks for about ten minutes with no structure at all. He may say at the
 start that this is speech recognition, so the model expects typos. He may also turn it into a short

@@ -14,6 +14,8 @@ kind: practice
 
 # Put the answer first and spend effort when you write
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy praises a format that gets to the point first and then expands for those who want more.
 He calls it good and under-used, and says he gives the same advice for email: open with the
 specific request, then add context below. He admits he finds it hard to apply to a talk, which is

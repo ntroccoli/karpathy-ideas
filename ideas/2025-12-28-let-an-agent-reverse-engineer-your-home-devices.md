@@ -14,6 +14,8 @@ kind: practice
 
 # Let an agent find your local devices and build a better control app
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Inspired by a post where an agent controlled an oven, Karpathy tried Claude Code on his Lutron home system. The agent found the controllers on the local network, scanned ports, read metadata and firmware, and found the vendor's PDF online. It wrote a script to start pairing and told him which button to hold for 3 seconds. Then it got the certificates, listed all lights, shades, heating and sensors, and switched the kitchen lights to test. He is now vibe coding his own command centre and dropping the slow vendor app. Setup needs: the agent must be on the same Wi-Fi, and pairing needed a physical button press on the panel. He notes that many other devices may have no such step.
 
 ## Apply

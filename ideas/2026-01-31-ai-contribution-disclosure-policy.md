@@ -14,6 +14,8 @@ kind: practice
 
 # Ask contributors to disclose LLM-written code they do not understand
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy does not ban AI-written pull requests in nanochat. The policy is disclosure. When you
 submit a PR, you declare any parts where an LLM did a large share of the work and you either did
 not write them or do not fully understand them. Our reading: the reviewer then

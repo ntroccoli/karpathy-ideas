@@ -14,6 +14,8 @@ kind: view
 
 # LLM help is less a speedup than an expansion
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says it is hard to measure the speedup from LLM help. He feels faster at tasks he already planned. But the larger effect is that he does more in total. Two reasons: code that was never worth writing is now cheap to write, and code outside his skill is now within reach. So the gain is partly speed and partly a wider range of work. A related note: agents also lower the cost of stamina. They do not tire or lose heart. He calls stamina a core bottleneck of work, and LLMs have raised it a lot.
 
 ## In his words

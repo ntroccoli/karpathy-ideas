@@ -14,6 +14,8 @@ kind: view
 
 # This is the decade of agents, not the year of agents
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy uses Claude and Codex daily and finds them impressive. But he says they do not yet work
 like an employee or intern you would hand work to. They are not smart enough, they cannot use a
 computer well, and they have no continual learning: you cannot tell them something and expect

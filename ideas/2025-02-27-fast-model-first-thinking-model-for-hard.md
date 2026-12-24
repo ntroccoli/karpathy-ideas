@@ -14,6 +14,8 @@ kind: practice
 
 # Try a fast model first, switch to a thinking model for hard problems
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy asks users to check which model answers them. Free tiers often use a smaller model that
 writes worse and makes up more. Bigger models cost the vendor more, so they sit behind paid tiers.
 Thinking models can spend minutes on a chain of thought. They help most on hard math and code. For

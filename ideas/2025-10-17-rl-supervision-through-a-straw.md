@@ -14,6 +14,8 @@ kind: view
 
 # Reinforcement learning sucks supervision through a straw
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says reinforcement learning is much worse than most people think, and that what came
 before, imitating humans, is worse still. In RL on a math problem, the model tries many
 solutions. It then marks the ones with the right answer and boosts every token in them, even the

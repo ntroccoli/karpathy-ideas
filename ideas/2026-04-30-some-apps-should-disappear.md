@@ -14,6 +14,8 @@ kind: practice
 
 # Some apps should disappear into the model
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy built MenuGen as a normal web app: OCR the menu, generate a picture for each dish,
 show the page. It needed a front end, APIs, deployment, auth and payments. He later saw a
 version where you photograph the menu and a multimodal model draws the dishes straight onto the

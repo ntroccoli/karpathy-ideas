@@ -14,6 +14,8 @@ kind: practice
 
 # Coding agents are weak on novel code
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Building the nanochat repo, Karpathy found agents of little help. He sees three styles of coding:
 write by hand, write with autocomplete, or hand the task to an agent. Agents do well on boilerplate
 and on code common on the internet. They did badly on nanochat because it is unusual. The models

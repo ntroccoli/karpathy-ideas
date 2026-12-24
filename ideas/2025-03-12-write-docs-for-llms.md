@@ -14,6 +14,8 @@ kind: practice
 
 # Build docs and tools for agents, which curl instead of click
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In March 2025 Karpathy said most content is still written for humans, while nearly all attention
 will become LLM attention. In April he put it as a notice: the main audience of your product or
 library is now an LLM. LLMs scrape, read and run curl; they do not look and click. He prefers one

@@ -14,6 +14,8 @@ kind: practice
 
 # Let the agent run experiments and keep a results log
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy reports a day in which Claude ran his nanochat experiments. It implemented ideas and
 debugged them on toy examples. It wrote tests and made them fail, then pass. It launched training
 runs and watched them by reading the end of the logs and pulling numbers from the experiment

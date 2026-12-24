@@ -14,6 +14,8 @@ kind: practice
 
 # With strong models, write shorter prompts
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says his prompts are shrinking and getting blunter, because the model understands the
 intent from fewer words. He now fears giving too much detail. A long list of requirements can
 confine the model to a worse answer than the one it would have found alone. So he sees the
@@ -33,9 +35,9 @@ embarrassing.
 ## Context
 
 - A Hacker News reply of 2026-11-01 in the thread on HackerTube, an app he built by talking to Claude.
-- **He limits it to the strongest models.** A reader in the same thread concluded that they had been overprompting and
-  that a more relaxed way may be better. He answered: only with Opus 5.5 or later. He would not trust weaker models
-  this much.
+- **How far it reaches.** About an hour earlier in the same thread, a reader concluded that they had been
+  overprompting and that a more relaxed way may be better. He answered that he trusts that only with Opus 5.5 or
+  later. Our reading: the same limit holds for shorter prompts; the reply about them names none.
 - His example: to harden his server he sometimes types a few words, such as "check recent cyber stuff", and the model
   sends out subagents.
 - Compare [Success criteria, not steps](2026-01-26-success-criteria-not-steps.md), and the case

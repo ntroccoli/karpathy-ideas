@@ -14,6 +14,8 @@ kind: practice
 
 # LLMs excel at translating code, which reopens language design
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says LLMs change the constraints of software, so it is a good time for work on programming languages and formal methods. He sees early signs in ports from C to Rust and in upgrades of old COBOL systems. LLMs are better at translation than at new generation for two reasons: the source code works as a very detailed prompt, and it gives a reference for concrete tests. Even Rust is not the best target language for LLMs, he says. Which language is best, and what stays for humans, are open questions. He expects that much of all software will be rewritten many times.
 
 ## In his words

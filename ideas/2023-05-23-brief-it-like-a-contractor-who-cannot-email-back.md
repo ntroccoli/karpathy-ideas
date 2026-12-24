@@ -14,6 +14,8 @@ kind: practice
 
 # Write the prompt for a contractor who cannot email you back
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy gives a test for a detailed prompt. Imagine that you hand the task to a contractor who
 cannot email you back. What would you have to tell them? You would give the context, the
 information they need and clear instructions. Then he adds a second step. A contractor is a clever

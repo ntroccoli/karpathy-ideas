@@ -14,6 +14,8 @@ kind: practice
 
 # Code is now free, custom and disposable
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In 2025, models crossed the threshold where English is enough to build many useful programs.
 Professionals can now write software that would never have been worth writing. Karpathy had a
 custom Rust tokenizer written this way, and he built a whole temporary app just to find one bug.

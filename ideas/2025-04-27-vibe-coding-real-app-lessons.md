@@ -14,6 +14,8 @@ kind: practice
 
 # Vibe coding a real app is easy locally and hard to ship
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy built MenuGen (photo of a menu in, dish images out) without writing code himself. The
 first local version took very little time and felt 80% done; it was closer to 20%. The slow part
 was the glue: API keys, rate limits, deployment, auth, payments, a custom domain. The model

@@ -14,6 +14,8 @@ kind: practice
 
 # A quoted tilde is not expanded, so check an agent's delete commands
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A user posted about a close call: while they coded with AI on a plane, a delete command almost
 went wrong. Nobody lost files. Karpathy replied that this almost happened to him the day before.
 His LLM suggested the safe form, `rm -rf '~'`, with the tilde in single quotes. He explained the

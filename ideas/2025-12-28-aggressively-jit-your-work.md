@@ -14,6 +14,8 @@ kind: practice
 
 # Arrange your work so that it needs almost no action from you
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy gave a short rule: aggressively JIT your work. The task at hand matters only a little. What
 matters more is how you could have added almost no latency and taken almost no actions yourself. He
 calls it digital Factorio time, a reference to a game about automating factory chains. Our reading:

@@ -14,6 +14,8 @@ kind: practice
 
 # Fast, no-thinking LLMs fill an under-served niche
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A product was described as a zero-shot classifier built on a strong LLM. Karpathy explains its
 success this way: it sits at one point of the Pareto curve of LLM trade-offs. At that point there
 is no thinking, one output token and low latency, with "good enough" intelligence. Demand there

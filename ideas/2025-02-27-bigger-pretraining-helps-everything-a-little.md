@@ -14,6 +14,8 @@ kind: view
 
 # Bigger pretraining improves everything a little, and is hard to point to
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy used the release of GPT-4.5 to read the slope of gains from scaling pretraining alone.
 Each 0.5 step in the version number is roughly 10X pretraining compute. GPT-3.5 was where chat
 became a product. GPT-4 was better in a subtle way: word choice, nuance, analogies, rare

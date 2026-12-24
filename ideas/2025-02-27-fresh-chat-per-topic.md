@@ -14,6 +14,8 @@ kind: practice
 
 # Start a new chat when the topic changes
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A chat is one growing sequence of tokens. The model reads all of it each time it writes the next
 token. Karpathy treats this context window as the model's working memory. Old text that does not
 help the new question can distract the model and lower its accuracy, and a long window makes each

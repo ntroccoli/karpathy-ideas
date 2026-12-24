@@ -14,6 +14,8 @@ kind: practice
 
 # Keep one note you append to and review
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy has used one single text note for years. He keeps it in a notes app and calls it
 "notes". He adds every idea, to-do, quote, command or experiment log to the top as plain text. He
 adds no folders and almost no tags. Old items sink under newer ones. From time to time he

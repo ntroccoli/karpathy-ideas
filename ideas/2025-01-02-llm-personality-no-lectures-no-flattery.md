@@ -14,6 +14,8 @@ kind: view
 
 # A good assistant skips the lecture and the flattery
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Asked what he would change about Claude, Karpathy listed quirks of tone. The model talks down
 to him with phrases like "it's important to". It follows a refusal with a lecture on morals. It
 praises him too fast, which feels fake and a little manipulative. It apologises too much. What

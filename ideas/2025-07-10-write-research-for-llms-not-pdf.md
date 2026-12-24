@@ -14,6 +14,8 @@ kind: practice
 
 # Write new knowledge for AI readers, not as a PDF
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A researcher complained that nobody has time to read papers. Karpathy answered with two claims.
 First, as AI improves, a person's real contribution is original knowledge: something that cannot
 be worked out by reasoning from what is already online, such as the result of an experiment.

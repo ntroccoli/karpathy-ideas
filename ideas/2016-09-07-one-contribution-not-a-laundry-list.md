@@ -14,6 +14,8 @@ kind: practice
 
 # Report one main point and justify each step, not a list of what you did
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy's writing advice for papers has two rules that fit any technical report. First, find the single
 thing the text contributes, and build everything around it. He once added a second, minor result
 because two seemed better than one. It distracted readers, and nobody cared. Second, avoid

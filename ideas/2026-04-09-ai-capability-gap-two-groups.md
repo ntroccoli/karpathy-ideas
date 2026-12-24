@@ -14,6 +14,8 @@ kind: view
 
 # People judge AI differently because they use different AI
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy sees a growing gap in how people understand AI. One group tried a free or old model, saw
 silly errors and formed a view from that. Another pays for top agentic models and uses them in
 code, maths and research, where models restructure a code base in an hour or find security holes.

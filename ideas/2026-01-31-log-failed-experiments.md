@@ -14,6 +14,8 @@ kind: practice
 
 # Log failed experiments with numbers, and retry them later
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 nanochat keeps a file, `dev/LOG.md`, with one dated entry per experiment. Many entries are marked
 as negative results. Each says what was tried, at which model size, the numbers against the
 baseline, and a verdict such as "not adopted". Some name the branch that holds the dead code. The

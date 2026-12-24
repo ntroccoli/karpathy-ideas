@@ -14,6 +14,8 @@ kind: practice
 
 # Invisible Unicode characters can smuggle data and prompts into an LLM
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy knew about look-alike characters such as a Latin "e" and a Cyrillic "е". He then
 pointed to a write-up showing that you can also hide any byte stream inside a single character
 using Unicode "variation selectors". An emoji that looks like one symbol then turns into dozens

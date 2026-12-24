@@ -14,6 +14,8 @@ kind: practice
 
 # LLM memory over-uses old facts about you
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy sees a common flaw in personalisation across all LLMs he uses. One question from months
 ago can come back again and again, as if it were a deep interest. The model tries too hard. He
 offers two guesses. In training, most of the context is relevant to the task, so models learn to

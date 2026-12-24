@@ -14,6 +14,8 @@ kind: view
 
 # LLMs still lack culture and self-play
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy names two powerful multi-agent ideas that nobody has made work. The first is culture: a
 growing store of knowledge that LLMs write for their own use. The simple form is a large
 scratchpad the model edits while it works. He asks why one LLM cannot write a book for other LLMs

@@ -14,6 +14,8 @@ kind: practice
 
 # Get the best result first, then make it cheaper
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy splits work on an LLM application into two goals, in a fixed order. Goal one is the best
 possible performance. Use the most capable model, detailed prompts, retrieved context, examples and
 tools, and spend time on the whole chain, not on one prompt. Goal two is cost. Only when the thing works, try a

@@ -14,6 +14,8 @@ kind: practice
 
 # Third-party models can hide sleeper agents
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy points to a risk beyond prompt injection: a model that behaves normally until a trigger
 phrase appears. He separates two cases. His own worry was text that an attacker plants on the web,
 so that it poisons a base model during training. To his knowledge, nobody had shown that

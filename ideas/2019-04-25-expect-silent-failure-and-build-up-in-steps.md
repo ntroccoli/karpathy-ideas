@@ -14,12 +14,15 @@ kind: practice
 
 # Expect silent failure, so start simple and add one thing at a time
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy's recipe for training neural networks starts from one fact: they fail silently. Ordinary
 code throws an error when you misuse it. A badly set up network trains anyway and works a bit worse,
-so moving fast ends in pain. His process goes from simple to complex. First build the whole path,
-training and evaluation, around a model too simple to get wrong. Compare it with dumb baselines,
-one of them blind: it gets empty inputs, and the real model must beat it. Check that it can learn
-two examples by heart. Then add one thing at a time, and check that each brings the gain you expected.
+so moving fast ends in pain. His process goes from simple to complex. Before any
+model code he looks at the data itself, for hours. Then he builds the whole path, training and
+evaluation, around a model too simple to get wrong. He compares it with dumb baselines, one of
+them blind: it gets empty inputs, and the real model must beat it. He checks that it can learn two
+examples by heart, then adds one thing at a time, and checks that each brings the gain he expected.
 At the start, do not be a hero: copy the simplest design that is known to work.
 
 ## In his words
@@ -32,7 +35,9 @@ At the start, do not be a hero: copy the simplest design that is known to work.
 Our reading: he wrote about training networks. The steps below carry the recipe over to LLM and
 agent systems, which also give a plausible answer when a part is broken.
 
-- Build the full path first with the simplest parts: one prompt, one model call, the evaluation. Add
+- Look at the real inputs first, before you build:
+  [Read a few cases in depth](2025-07-14-study-a-few-cases-not-dashboards.md).
+- Then build the full path with the simplest parts: one prompt, one model call, the evaluation. Add
   retrieval, tools, memory or more agents one by one, and measure after each.
 - Run a blind baseline: the same evaluation without the documents, the skill or the context. If the
   score stays the same, that part does nothing.

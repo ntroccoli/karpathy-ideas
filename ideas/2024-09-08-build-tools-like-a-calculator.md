@@ -14,6 +14,8 @@ kind: practice
 
 # Build tools like a pocket calculator, with no other master
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy praises the pocket calculator as a philosophy of technology. You buy it once and it is
 yours. It has almost no dependencies: light or a battery is enough. It needs no account, no network,
 no location, no updates and no subscription, it collects nothing, and it cannot break when a server

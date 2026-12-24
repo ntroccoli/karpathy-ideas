@@ -14,6 +14,8 @@ kind: view
 
 # AI will blend into the same 2% growth curve
 
+*Unofficial summary in our words.*
+
 Karpathy sees AI as an extension of computing and automation. He looked for AI in GDP data and
 could not find a jump, just as computers and phones leave no visible step. Technology spreads
 slowly and averages into one exponential growth rate. He expects the same for AI. So he

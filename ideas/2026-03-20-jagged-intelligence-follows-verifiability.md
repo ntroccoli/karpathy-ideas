@@ -14,6 +14,8 @@ kind: practice
 
 # Jagged intelligence follows verifiability and training focus
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy feels he talks to a brilliant systems programmer and a ten-year-old at once. His
 explanation is a guess: labs train with reinforcement learning, which works best where a result
 can be checked, such as code that passes tests. Softer skills improve less: grasping what you

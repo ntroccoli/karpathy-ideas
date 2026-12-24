@@ -14,6 +14,8 @@ kind: view
 
 # How you could have predicted LLMs from the 1970s
 
+*Unofficial summary in our words.*
+
 Replying to a post on how science fiction got AI wrong, Karpathy says most pre-2000 stories missed.
 To get it right from about 1970, you would imagine the world 50 years later and make six
 inferences. Most knowledge work moves onto screens. A global network connects computers. That

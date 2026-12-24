@@ -14,6 +14,8 @@ kind: practice
 
 # Ask the model to write a small app just for you
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In the video, Karpathy asks Claude for 20 flashcards from a text. Then he asks it to use the
 artifacts feature to write an app that quizzes him on them. The model writes a small React app
 and the interface runs it in the browser. It has no backend or database. He calls this a different

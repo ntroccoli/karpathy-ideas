@@ -14,6 +14,8 @@ kind: practice
 
 # System prompt learning, where the model writes its own lessons
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy names a missing way for LLMs to learn: they should edit their own system prompt or notes,
 like the man in the film Memento who writes notes to himself. This is separate from changing
 weights. A very long production system prompt (about 17,000 words) holds problem-solving strategies,

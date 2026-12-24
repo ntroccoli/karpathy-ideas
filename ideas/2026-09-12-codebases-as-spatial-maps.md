@@ -14,6 +14,8 @@ kind: practice
 
 # Show big codebases as spatial maps, not file lists
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Someone built a 120 Hz explorer for a 2.5-million-line codebase. Karpathy replies that he sees large
 projects such as Linux as digital megastructures, but you cannot see them. An office looks like
 people staring at screens. For an explorer he suggests 3D, or at least 2D with modules grouped in

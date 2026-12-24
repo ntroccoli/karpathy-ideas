@@ -14,6 +14,8 @@ kind: practice
 
 # Run coding agents on the developer's own computer
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy calls Claude Code the first convincing agent: it strings tool use and reasoning into
 long problem solving. He adds that it runs on your computer, with your environment, data and
 context. He thinks OpenAI chose wrongly when it focused early agent work on cloud containers

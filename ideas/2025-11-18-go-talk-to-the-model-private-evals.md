@@ -14,6 +14,8 @@ kind: practice
 
 # Public benchmarks are gameable, so keep your own evals
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Reacting to a new frontier model in November 2025, Karpathy said public benchmarks are gameable and
 advised people to talk to the model themselves. He looked forward to the combined results of private
 evals, which many people and organisations now build for themselves and sometimes report on. His

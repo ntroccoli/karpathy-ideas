@@ -14,6 +14,8 @@ kind: view
 
 # Tic-tac-toe is harder for LLMs than it looks
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Someone asked why models cannot play Pokémon well. He answered that they cannot even play tic-tac-toe, so something deeper is going on. In a follow-up he said the game is secretly hard for a text model. There are eight lines to check, and each check is a tricky indexing step. To play well you must also roll the game forward a few moves. Humans find it easy because they see the board and use the paper to keep track. A text-only 1D version is much harder, since you must do it all in your head.
 
 ## In his words

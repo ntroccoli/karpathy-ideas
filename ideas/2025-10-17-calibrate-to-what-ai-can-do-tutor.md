@@ -14,6 +14,8 @@ kind: practice
 
 # Build for the capability that exists; a real tutor is a high bar
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 While learning Korean, Karpathy had a one-on-one tutor. Within a short talk she saw what he knew
 and did not, probed his mental model, and gave material that was neither too hard nor too easy.
 He felt he was the only limit on learning. No LLM does this yet, so he judged it too early to build

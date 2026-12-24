@@ -14,6 +14,8 @@ kind: practice
 
 # Models cannot yet check their own work in video and games
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 While Opus 5 built a Lord of the Rings scene in code, Karpathy saw a limit. The model could not
 watch a video or play a game at speed. To audit its work it took screenshots at chosen moments,
 slowly and with care, and still made mistakes and left rough parts. He calls this a missing raw

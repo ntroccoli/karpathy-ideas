@@ -14,6 +14,8 @@ kind: view
 
 # Jobs change before they vanish, and supervision grows
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Using radiologists as the example, Karpathy argues that AI and jobs is more complex than benchmarks
 show. Benchmarks are narrow, jobs have many parts, and deployment meets friction. Demand may rise
 as work gets cheaper (the Jevons effect). The most exposed work is repetitive, independent, closed,

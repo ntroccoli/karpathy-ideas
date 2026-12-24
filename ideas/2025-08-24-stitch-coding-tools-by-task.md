@@ -14,6 +14,8 @@ kind: practice
 
 # Stitch several coding tools together, by task size
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy describes a layered setup. Tab completion gives about 75 percent of his AI help. He says writing the concrete code in the right place is the highest-bandwidth way to state a task. Highlight-and-modify covers small edits. A terminal agent handles larger chunks that are easy to specify. He does not run it unattended: he presses ESC often and runs one instance, because parallel runs are hard to follow. A top reasoning model handles the hardest bugs and literature review. He finds agents lack taste: they add defensive try/catch, over-complicated abstractions, bloat and duplication. He also writes large throwaway code, such as 1,000 lines of visualization to find one bug, and deletes it.
 
 ## In his words

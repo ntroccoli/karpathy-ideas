@@ -14,6 +14,8 @@ kind: view
 
 # Learn the physical lens of computing
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 He called it a major mistake of his undergraduate years that he leaned too far on the mathematical view of computing: computability, decidability and asymptotic complexity. He gave too little time to the physical view: the energy and heat of changing state, data locality, parallelism and computer architecture. The mathematical view is interesting. The physical view is where the power is. Our reading: this matters most for anyone who trains or serves large models, where memory movement and parallel hardware set the speed.
 
 ## In his words

@@ -14,6 +14,8 @@ kind: view
 
 # A small cognitive core that reasons and looks facts up
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy sketches a "cognitive core": an always-on model of a few billion parameters on every
 computer. It is multimodal, has dials for capability and reasoning, uses tools freely,
 personalises with on-device LoRA, and hands hard tasks to cloud models. The gains are low

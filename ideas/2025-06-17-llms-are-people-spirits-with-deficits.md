@@ -14,6 +14,8 @@ kind: practice
 
 # LLMs are people spirits with superpowers and deficits
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy describes an LLM as a stochastic simulation of people, with a human-like psychology
 that comes from its training text. It has perfect-seeming recall, like the savant in the film
 Rain Man. It also has deficits. It hallucinates. Its skill is jagged: it can solve hard

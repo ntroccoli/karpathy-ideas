@@ -14,6 +14,8 @@ kind: view
 
 # Model self-knowledge comes from text about models
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy notes that a model's picture of itself builds up from pretraining on text in which people
 talk about models. The picture is late and partial. For example, models still say a task "would
 take a human team six months", which describes human speed, not theirs. But it is improving: he

@@ -14,6 +14,8 @@ kind: practice
 
 # For deep reading, put the whole text in the context window
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 When Karpathy studied a long podcast, he did not use a tool that retrieves chunks. He feared that such a tool does retrieval (RAG) under the hood. The transcript is not many tokens, so he wanted all of it in the context window. His own test: paste the full transcript, the essay it discusses and his own notes into one chat. Then fork that chat to ask any question and follow any direction. Our reading: chunk retrieval is a good fit for huge corpora, but for a few documents you care about, a full paste costs little and loses nothing.
 
 ## In his words

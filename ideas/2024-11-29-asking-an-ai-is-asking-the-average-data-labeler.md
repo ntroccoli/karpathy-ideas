@@ -14,6 +14,8 @@ kind: view
 
 # Asking an AI is like asking the average data labeler
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says that people have too much awe for "asking an AI". A model learns mostly by imitating
 human labelers. So in general you ask the average data labeler on the internet. He adds two caveats.
 In many fields, such as code, math and creative writing, the companies hire skilled labelers, so

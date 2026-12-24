@@ -14,6 +14,8 @@ kind: practice
 
 # Autoresearch: the agent edits the code, the human edits the prompt
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Autoresearch is a small repo: a single-GPU, one-file LLM training script of about 630 lines. The
 human edits a markdown prompt. The agent edits the training code. Each experiment is a full
 training run of exactly five minutes. The agent works on a git feature branch, keeps a change

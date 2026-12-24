@@ -14,6 +14,8 @@ kind: practice
 
 # Spend 80% of time on a setup that works, 20% exploring the next
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy comments on a chart from Cursor that shows agent requests overtaking tab-completion. At each level of model capability there is a best setup, and it keeps moving: none, tab, agent, parallel agents, agent teams, and more. If you are too careful, you leave leverage unused. If you are too bold, you create chaos instead of work. His rule: spend about 80% of your time getting work done in a setup you trust, and about 20% exploring the next step, even if it does not work yet.
 
 ## In his words

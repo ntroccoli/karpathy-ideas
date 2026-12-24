@@ -14,6 +14,8 @@ kind: view
 
 # The LLM OS, with the model as CPU and the agent as kernel
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In 2023 Karpathy said the LLM is not a chatbot but the core of a new operating system. It
 orchestrates input and output across text, images and audio, a code interpreter, a browser and an
 embeddings memory. In November 2023 he sketched this "LLM OS": the model is the CPU, the context

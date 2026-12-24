@@ -14,6 +14,8 @@ kind: practice
 
 # Give a model an identity with synthetic conversations, and make them diverse
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 By default a language model has no personality and no knowledge of its own abilities. Karpathy says it is not an animal-like entity, so it does not know what it is, who made it or what it can do. All of that must be added on purpose. His recipe for nanochat: describe in words what the conversations should look like, ask a bigger model to write about 1,000 multi-turn chats, then mix them into midtraining and finetuning. The hard part is diversity. Even at high temperature, a model writes near-identical samples. His script adds variety with lists of opening messages and topics that it samples explicitly, and with few-shot examples in the prompt. He also used it to make the model call him "King".
 
 ## In his words

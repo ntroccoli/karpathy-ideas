@@ -14,6 +14,8 @@ kind: practice
 
 # Write the agent's operating rules as a program.md skill
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In autoresearch, the human does not edit the Python code. The human edits `program.md`, which
 Karpathy calls a very light "skill". The file shows how to brief an agent that runs for hours.
 Setup steps come first: agree a run tag, create a branch, read the in-scope files, check the

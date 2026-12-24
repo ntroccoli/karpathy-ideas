@@ -14,6 +14,8 @@ kind: view
 
 # Big labs' roadmaps are predictable, which leaves room for startups
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Simon Willison noted that OpenAI's voice mode runs on an old and weak model, while people
 assume that the assistant they speak with is the best one. Karpathy agrees. He finds the concept very good, but does not expect
 OpenAI to keep pushing it, which makes sense for the lab. He hopes a startup will

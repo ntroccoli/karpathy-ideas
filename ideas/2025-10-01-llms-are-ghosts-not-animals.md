@@ -14,6 +14,8 @@ kind: view
 
 # LLMs are ghosts, not animals
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 After he heard Richard Sutton on a podcast, Karpathy gave his own view. Sutton wants agents that
 learn from experience alone, like animals, and doubts that LLMs fit that ideal. Karpathy agrees
 that today's systems are full of human input: human text, curated finetuning data and

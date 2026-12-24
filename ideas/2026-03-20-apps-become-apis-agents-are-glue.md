@@ -14,6 +14,8 @@ kind: practice
 
 # Apps should be APIs, and agents the glue between them
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy built a home agent he calls Dobby. He asked it to find his Sonos system on the local
 network. It scanned the network, found the system, and read the web to learn its API. In a few
 prompts it played music. It did the same for lights, heating, shades, pool and security cameras, and

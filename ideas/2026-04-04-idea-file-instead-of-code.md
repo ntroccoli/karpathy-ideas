@@ -14,6 +14,8 @@ kind: practice
 
 # Share an idea file, not code
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 The LLM-wiki gist says at the top that it is an "idea file". It is written to be copy-pasted into
 the reader's own agent (Codex, Claude Code, OpenCode or similar). It states the high-level
 pattern and leaves the details open: folder layout, page formats, tools. The agent and the

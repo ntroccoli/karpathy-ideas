@@ -14,6 +14,8 @@ kind: view
 
 # Future LLMs will read everything we do today
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 While he graded old Hacker News threads, Karpathy noted a side effect. If analysing a past
 discussion costs a few cents, then everything we write or do in public can be read in detail
 later. Much of today's behaviour assumes security by obscurity: nobody will look closely. If

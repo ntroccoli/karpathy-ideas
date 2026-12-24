@@ -14,6 +14,8 @@ kind: view
 
 # Software engineering climbs an autonomy ladder like self-driving
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In March 2024 Karpathy compared software engineering to self-driving. The steps: manual coding, autocomplete of lines, chat that writes chunks, editors that write larger diffs, and agents that coordinate the terminal, browser and editor with a human watching at a higher level. The editor and the oversight experience must change a lot: what to look at, how to nudge, how to debug. Engineering becomes supervising automation in English.
 
 ## In his words

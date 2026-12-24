@@ -14,6 +14,8 @@ kind: practice
 
 # Review every human intervention, and plan the work that removes it
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 When a customer's car crossed the United States with no human takeover, Karpathy described how his old Autopilot team had worked toward that goal from the start. They picked one concrete target, a coast-to-coast drive, and tried legs of it over time. Each time a person had to take over, that was an intervention. The team sat in long sessions and watched the clips of those moments. They triaged them, put them into categories, and planned projects to close the gap, with zero interventions as the goal. In November 2025 he told the other half. He used to come back from a short test drive with about 20 clips of things to improve. When a drive gives none, you must look for failures across the whole fleet.
 
 ## Apply

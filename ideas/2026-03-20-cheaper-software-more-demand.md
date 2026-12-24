@@ -14,6 +14,8 @@ kind: view
 
 # Cheaper software raises the demand for software
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Asked about jobs, Karpathy says he is no economist and the answer will differ by field. On
 software he is cautiously optimistic. Software was scarce and costly. As it gets cheaper, demand
 can rise, which is the Jevons paradox; bank tellers and cash machines are the usual example.

@@ -14,6 +14,8 @@ kind: practice
 
 # Treat small apps as disposable; ask your LLM to change them
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy released several small tools with the same notice: reader3 (about 90% vibe coded),
 llm-council (99%) and hn-time-capsule (99%, built in a few hours with Opus 4.5). Each says he will
 not support or improve it. It is there for inspiration. His reasoning is that code is now cheap

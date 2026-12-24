@@ -14,6 +14,8 @@ kind: practice
 
 # Agents make old software abstractions optional
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Someone wrote model code as one compilable forward-and-backward function, with no autograd.
 Karpathy agrees with the direction. Many abstractions were built for a world where industry had
 finite intelligence and attention. Now agents can do the math, the drudgery and the verification,

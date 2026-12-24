@@ -157,9 +157,9 @@ embarrassing.
 ## Context
 
 - A Hacker News reply of 2026-11-01 in the thread on HackerTube, an app he built by talking to Claude.
-- **He limits it to the strongest models.** A reader in the same thread concluded that they had been overprompting and
-  that a more relaxed way may be better. He answered: only with Opus 5.5 or later. He would not trust weaker models
-  this much.
+- **How far it reaches.** About an hour earlier in the same thread, a reader concluded that they had been
+  overprompting and that a more relaxed way may be better. He answered that he trusts that only with Opus 5.5 or
+  later. Our reading: the same limit holds for shorter prompts; the reply about them names none.
 - His example: to harden his server he sometimes types a few words, such as "check recent cyber stuff", and the model
   sends out subagents.
 - Compare [Success criteria, not steps](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2026-01-26-success-criteria-not-steps.md), and the case
@@ -1859,7 +1859,7 @@ record on the mean, and used five runs for each of the next two records. He also
 number, validation loss, because it is smoother than the benchmark, and notes that it can be
 compared only while the dataset stays the same. The autoresearch reports show a related trap. Two
 changes that one overnight run had kept, a warmup phase and a lucky random seed, made the result
-worse in the next run, though the report says that other changes may have played a part.
+worse in the next run. For the warmup, the report says that other changes may have played a part.
 
 ## In his words
 
@@ -3279,8 +3279,8 @@ is the "jagged" frontier.
   script or a metric.
 - Turn a fuzzy task into a checkable one: a rubric, a reference answer or a comparison with a
   known good output.
-- Expect weak results where no automatic check exists, and put human review there.
-- Check whether the task has an environment that you can reset, repeat cheaply and score automatically. If not, expect weak or uneven results.
+- Check whether the task has an environment that you can reset, repeat cheaply and score
+  automatically. If not, expect weak or uneven results, and put human review there.
 - Before you copy a success story to your own task, list what made it easy. For AlphaGo he listed
   seven: no randomness, everything visible, a fixed set of moves, a perfect simulator, short games,
   a clear and fast score with millions of tries, and many human examples.
@@ -6824,10 +6824,11 @@ Date: 2019-04-25 · Kind: practice · Source: https://karpathy.github.io/2019/04
 
 Karpathy's recipe for training neural networks starts from one fact: they fail silently. Ordinary
 code throws an error when you misuse it. A badly set up network trains anyway and works a bit worse,
-so moving fast ends in pain. His process goes from simple to complex. First build the whole path,
-training and evaluation, around a model too simple to get wrong. Compare it with dumb baselines,
-one of them blind: it gets empty inputs, and the real model must beat it. Check that it can learn
-two examples by heart. Then add one thing at a time, and check that each brings the gain you expected.
+so moving fast ends in pain. His process goes from simple to complex. Before any
+model code he looks at the data itself, for hours. Then he builds the whole path, training and
+evaluation, around a model too simple to get wrong. He compares it with dumb baselines, one of
+them blind: it gets empty inputs, and the real model must beat it. He checks that it can learn two
+examples by heart, then adds one thing at a time, and checks that each brings the gain he expected.
 At the start, do not be a hero: copy the simplest design that is known to work.
 
 ## In his words
@@ -6840,7 +6841,9 @@ At the start, do not be a hero: copy the simplest design that is known to work.
 Our reading: he wrote about training networks. The steps below carry the recipe over to LLM and
 agent systems, which also give a plausible answer when a part is broken.
 
-- Build the full path first with the simplest parts: one prompt, one model call, the evaluation. Add
+- Look at the real inputs first, before you build:
+  [Read a few cases in depth](https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/ideas/2025-07-14-study-a-few-cases-not-dashboards.md).
+- Then build the full path with the simplest parts: one prompt, one model call, the evaluation. Add
   retrieval, tools, memory or more agents one by one, and measure after each.
 - Run a blind baseline: the same evaluation without the documents, the skill or the context. If the
   score stays the same, that part does nothing.

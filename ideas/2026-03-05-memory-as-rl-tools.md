@@ -14,6 +14,8 @@ kind: practice
 
 # Make memory and compaction tools that RL trains
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy guesses that the current paradigm can go far on long-term memory. Today's compaction and
 memory features are early and bolted on. They can become "memory operations" that the model calls
 as tools, and reinforcement learning can optimise them like any other tool. He doubts that this

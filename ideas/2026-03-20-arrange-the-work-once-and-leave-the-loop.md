@@ -14,6 +14,8 @@ kind: practice
 
 # Arrange the work once, then take yourself out of the loop
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says that he had become the bottleneck: a person who must type the next prompt holds the whole
 system back. The aim is leverage. You put in few tokens, once in a while, and a lot of work happens. So he
 asks how to rebuild a job so that he arranges it once and starts it. For a research lab he sketches one queue

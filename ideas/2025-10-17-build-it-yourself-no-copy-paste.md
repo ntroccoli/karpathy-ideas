@@ -14,6 +14,8 @@ kind: practice
 
 # To learn something, build it yourself without copy-paste
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Asked how to learn from his nanochat repo, Karpathy says to put the repo on one monitor and
 rebuild it on the other. You may look. You may not copy and paste. Building forces you to meet
 what you do not know that you do not know. Tiny details are misarranged and you only think you

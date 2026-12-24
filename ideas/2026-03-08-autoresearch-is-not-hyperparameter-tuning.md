@@ -14,6 +14,8 @@ kind: view
 
 # Autoresearch is not hyperparameter tuning
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A critic said autoresearch is only hyperparameter tuning. Karpathy names three differences. The
 agent may change code freely, so the idea of a "hyperparameter" dissolves. It needs no sweeps,
 the parallel and wasteful standard method, because an agent works one step after another and can

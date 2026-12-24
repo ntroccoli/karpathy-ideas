@@ -14,6 +14,8 @@ kind: practice
 
 # Any metric that is cheap to evaluate can be autoresearched
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy left an agent tuning a depth-12 model for about two days. It tried roughly 700 changes
 and kept about 20. All of them added up, and they carried over to a depth-24 model. The time to
 reach GPT-2 quality on his leaderboard fell from 2.02 to 1.80 hours, about 11 percent, on a

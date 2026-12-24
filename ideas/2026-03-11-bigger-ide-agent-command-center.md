@@ -14,6 +14,8 @@ kind: practice
 
 # The IDE is not dead; the unit of work is now an agent
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Many people say agents end the age of the IDE. Karpathy says the opposite: people now program one
 level higher, and the basic unit is an agent, not a file. So the IDE must grow. He wants an "agent
 command center" for teams of agents: show or hide each one, see which are idle, open related tools

@@ -14,6 +14,8 @@ kind: view
 
 # People may train their minds the way they go to the gym
 
+*Unofficial summary in our words.*
+
 A reply to a worry that skills AI can teach, AI can also perform for the economy, so learning
 loses its point. Karpathy answers with an analogy from the physical world. Machines removed the
 economic need for muscle, but people still go to the gym in large numbers. In a world of high

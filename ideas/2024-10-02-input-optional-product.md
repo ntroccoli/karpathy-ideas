@@ -14,6 +14,8 @@ kind: practice
 
 # Make input optional, predict it and let people steer
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy tells product builders not to ask users for input. To come up with input is hard, so it
 keeps people out. Think of users as people who want to play. The AI can predict the input. The
 product then runs by itself, and the user steers it a little.

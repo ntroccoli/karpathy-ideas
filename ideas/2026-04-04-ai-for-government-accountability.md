@@ -14,6 +14,8 @@ kind: practice
 
 # AI can make governments more legible and accountable
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy is optimistic about people using AI to see their governments more clearly. Governments
 usually make society legible to themselves. AI lets society do the same in reverse. He argues
 that accountability was not limited by access, since governments publish huge amounts of data. It

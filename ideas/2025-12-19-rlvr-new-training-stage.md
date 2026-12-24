@@ -14,6 +14,8 @@ kind: view
 
 # RLVR became the major new training stage of 2025
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Until 2025, labs trained a production model in three stages: pretraining, supervised
 finetuning, and reinforcement learning from human feedback. In 2025, Reinforcement Learning
 from Verifiable Rewards (RLVR) became the new major stage. The model trains against rewards

@@ -14,6 +14,8 @@ kind: practice
 
 # Judge an agent as you would a junior intern
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says the capability to watch is not PhD-level problems. It is the junior intern: you say set up your Slack, read the onboarding docs, do this task, and check in next week. Our reading: that test needs long coherent work, not clever answers. It is a useful way to rate an agent and to write briefs for one.
 
 ## In his words

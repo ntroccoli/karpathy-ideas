@@ -14,6 +14,8 @@ kind: practice
 
 # Pack your project into one prompt for a quick, scoped question
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In February 2025 Karpathy asked more apps to offer an "Export for prompt" button, after a trick
 that turns a GitHub repo URL into a gitingest URL to get the whole repo as one text. In August he
 described his own routine. When agents search the whole repo and think for minutes, he sometimes

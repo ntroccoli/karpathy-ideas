@@ -14,6 +14,8 @@ kind: practice
 
 # Have the model transcribe an image before you ask about it
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy is not sure that a model reads a picture correctly. So he works in two steps when he can.
 First he asks for the content of the picture as text or as a table, and checks that the values are
 right. Then he asks his questions about that text. In the video he does this with the ingredient

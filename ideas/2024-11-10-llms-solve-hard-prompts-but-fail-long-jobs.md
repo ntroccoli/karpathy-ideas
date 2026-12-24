@@ -14,6 +14,8 @@ kind: view
 
 # Hard closed problems are easy; long autonomous jobs are hard
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy applies Moravec's paradox to LLM evals. Models solve hard, closed problems that arrive neatly in a prompt. They struggle with long, autonomous, coherent sequences, so you would not hire them for menial jobs. He asks for evals of such "menial job" work: long context, coherence, autonomy and common sense.
 
 ## Apply

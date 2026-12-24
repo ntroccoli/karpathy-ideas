@@ -14,6 +14,8 @@ kind: practice
 
 # Evaluate models by making them play each other
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Fixed evals saturate. Karpathy likes the idea of using games to compare LLMs head to head.
 When a model plays another intelligent player, the difficulty balances itself: a strong player
 meets a strong opponent, so the same environment keeps giving a signal. He pointed to early

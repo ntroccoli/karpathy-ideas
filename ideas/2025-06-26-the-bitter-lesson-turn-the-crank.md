@@ -14,6 +14,8 @@ kind: view
 
 # The bitter lesson as "turn the crank"
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 He explains the bitter lesson as a preference for algorithms where you only turn a crank. When you get more compute, which is a faster crank, you should not have to change anything: you run it faster and the result improves. You can break this rule on purpose, and locally that is often right. The risk is that you may not be around when the new, faster crank arrives.
 
 ## In his words

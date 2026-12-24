@@ -14,6 +14,8 @@ kind: practice
 
 # Keep the codebase minimal and forkable, with one dial
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 nanochat is a full pipeline for training a small chat model: tokenizer, pretraining, finetuning,
 evaluation and a chat interface. It is built around one setting, `--depth`, the number of
 transformer layers. Width, heads, learning rates, training length and weight decay all follow from

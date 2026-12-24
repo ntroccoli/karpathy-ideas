@@ -14,6 +14,8 @@ kind: practice
 
 # Treat LLM output as a first draft and check the sources
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy shows several cases where a good-looking answer was wrong. A deep-research table of US
 model labs left out a major lab and listed one that did not fit. A data-analysis run quietly
 replaced a missing value with an invented number. It also reported a forecast of 1.7 trillion

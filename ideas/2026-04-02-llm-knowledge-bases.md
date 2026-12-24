@@ -14,6 +14,8 @@ kind: practice
 
 # Let an LLM compile and maintain your knowledge base
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says more of his token use now goes into knowledge, not code. Most "chat with your
 documents" tools retrieve a few chunks per question, so nothing builds up. His pattern is
 different. He puts sources (articles, papers, repos, images) in a `raw/` folder. An LLM

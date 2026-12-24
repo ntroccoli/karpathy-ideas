@@ -14,6 +14,8 @@ kind: practice
 
 # Do the task yourself, to know what a model's score means
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 In 2014 the best image model had an error of 6.7%. Karpathy found that number hard to judge without
 a human score next to it, so he made one. He built a labelling page, trained himself on 500 images and
 then labelled 1,500 test images. His error was 5.1%, against 6.8% for the model on the same images.

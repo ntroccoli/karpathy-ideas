@@ -14,6 +14,8 @@ kind: practice
 
 # Make the whole DevOps lifecycle agent-native
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 When Karpathy built MenuGen, the code was not the hardest part. The hard part was assembling many
 services like furniture: payments, auth, database, security, domain names. He wants to tell an
 agent "build menugen" and get a deployed site. The agent would browse the services, read docs, get

@@ -14,6 +14,8 @@ kind: practice
 
 # You can outsource thinking, but not understanding
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 The line in the title is by @yacineMTB (2026-02-04), and Karpathy cites it often. He said he
 thinks about this often, because he feels it become the bottleneck. What is in his head is private
 to the LLM. It does not know what he knows, and he does not know what he does not know, so the

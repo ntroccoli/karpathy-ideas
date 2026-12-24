@@ -14,6 +14,8 @@ kind: practice
 
 # Ask several models, then let them rank each other anonymously
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 LLM Council is a local web app. You ask one question and it goes to several models through
 OpenRouter. Stage 1 collects the first opinions, shown in tabs. In stage 2, each model gets the
 other answers with the model names replaced by "Response A", "Response B" and so on, so it

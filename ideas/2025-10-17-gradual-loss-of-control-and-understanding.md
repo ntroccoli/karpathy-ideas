@@ -14,6 +14,8 @@ kind: view
 
 # The likely risk is a gradual loss of control and understanding
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy treats superintelligence as automation continued: more digital work, then physical work, done
 by autonomous entities. He expects it to look strange. What makes him nervous is slow loss of
 understanding, as we layer AI through everything and fewer people know how it works. He also

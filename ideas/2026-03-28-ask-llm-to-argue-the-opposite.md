@@ -14,6 +14,8 @@ kind: practice
 
 # Ask the LLM to argue the opposite side
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy tells a short story. He drafted a blog post and spent four hours improving the argument
 with an LLM. It felt convincing. Then he asked the LLM to argue the opposite. It took the first
 argument apart and convinced him that the reverse was true. His lesson: an LLM may give an opinion

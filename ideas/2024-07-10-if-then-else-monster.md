@@ -14,6 +14,8 @@ kind: practice
 
 # Cut options until a reader can tell which code runs
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy describes a common monster: a bloated function that takes dozens of keyword arguments.
 When you read it, you cannot tell which code runs, because the options multiply and no person can
 follow all the combinations. Most of the paths are deprecated, unsupported or not advisable. In a

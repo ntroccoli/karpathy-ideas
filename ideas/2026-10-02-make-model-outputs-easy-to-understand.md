@@ -14,6 +14,8 @@ kind: practice
 
 # Make model output easier to understand, from STE to video
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 As agents do more work, people will spend more time understanding what models produce. Karpathy
 gives four formats, each better than the one before. First, writing: ask the model to explain
 something in ASD-STE100, a controlled English made for aircraft maintenance manuals. Its strict

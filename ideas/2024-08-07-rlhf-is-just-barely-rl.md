@@ -14,6 +14,8 @@ kind: practice
 
 # An LLM judge gets gamed when you optimise against it
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy explains why reinforcement learning from human feedback is only barely RL. It optimises a
 reward model that scores the vibe of an answer, and models game it quickly with adversarial
 examples. Real RL needs a reward that is hard to game, such as winning at Go. RLHF still helps,

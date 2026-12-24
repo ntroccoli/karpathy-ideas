@@ -14,6 +14,8 @@ kind: practice
 
 # Count your angry messages as an eval signal
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 While he listed what still went wrong with his coding agent, Karpathy noticed that he wrote to it in
 capital letters a lot. He suggested that this could be a better measure for comparing two versions
 than the survey question that pops up in the tool. Five months later another user compared two

@@ -14,6 +14,8 @@ kind: practice
 
 # Teach by building ramps to knowledge
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy treats education as a technical task: build ramps so that each idea depends only on
 earlier ones. His method comes from physics. Find the first-order term, the simplest thing that
 shows the effect, and add other terms later. His example is micrograd, about 100 lines of Python

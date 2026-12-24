@@ -14,6 +14,8 @@ kind: practice
 
 # Write small, modular, copy-paste code like bacteria do
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy compares two ways to organise code. Bacterial genomes are small, split into swappable
 groups, and self-contained, so genes pass between cells by copying. This makes bacteria fast to
 adapt. Complex life needs the other style: a large, coupled monorepo that coordinates organs. He

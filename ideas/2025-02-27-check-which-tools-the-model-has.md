@@ -14,6 +14,8 @@ kind: practice
 
 # Check which tools the model has before you trust its answer
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 By default a model is a closed file of learned patterns with a knowledge cutoff. Two tools fix
 its main gaps. Web search brings recent or niche pages into the context window. A code
 interpreter lets it run a program instead of guessing a long calculation. Apps differ here.

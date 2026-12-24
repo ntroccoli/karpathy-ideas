@@ -14,6 +14,8 @@ kind: practice
 
 # Give examples in prompts, and save the prompts you reuse
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 When Karpathy writes instructions for an LLM, he gives a description and also concrete examples.
 This is a few-shot prompt. He says it always raises accuracy compared with a bare request. His
 case: a custom GPT for language learning that takes one sentence and returns the vocabulary in

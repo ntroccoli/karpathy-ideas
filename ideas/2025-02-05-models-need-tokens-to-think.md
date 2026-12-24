@@ -14,6 +14,8 @@ kind: practice
 
 # Let the model work before it answers, and use code for exact work
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 A model does about the same small amount of computation for every token. So it cannot do a hard
 problem inside one token. Karpathy compares two answers to a word problem. One opens with "The answer
 is $3" and then explains. The other works through the sums and ends with the answer. The first is a

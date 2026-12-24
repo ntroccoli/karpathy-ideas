@@ -14,6 +14,8 @@ kind: practice
 
 # Learn on demand through projects, then explain it to others
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Asked for study tips, Karpathy gives two. First, learn depth-first and on demand: pick a project
 with a reward and learn what it needs. Mix this with breadth-first study, the "trust me, you will
 need it" style of school. He likes the first more. Second, explain things to others. When you try

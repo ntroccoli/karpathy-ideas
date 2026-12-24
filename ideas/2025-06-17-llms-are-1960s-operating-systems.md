@@ -14,6 +14,8 @@ kind: view
 
 # LLMs are like 1960s operating systems
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy tries three analogies for LLMs. As utilities they are served by the labs, paid per token,
 and a global outage is an "intelligence brownout". As fabs they need huge capital and secret
 research, but the comparison is loose, because software is easier to change and so harder to defend.

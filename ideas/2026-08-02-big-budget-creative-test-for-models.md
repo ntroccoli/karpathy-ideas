@@ -14,6 +14,8 @@ kind: practice
 
 # Test frontier models with a large creative job
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy says simple tests such as a pelican riding a bicycle are no longer enough. His
 extension: give the model the opening paragraph of The Lord of the Rings, a budget of one million
 tokens (about ten dollars), and ask for a three.js render. Opus 5 worked for about two hours and

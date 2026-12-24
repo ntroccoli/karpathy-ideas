@@ -14,6 +14,8 @@ kind: practice
 
 # Human work rises into oversight, helped by throwaway software
 
+*Unofficial summary in our words; the Apply steps are ours, not his.*
+
 Karpathy ends his post on output formats with two claims. First, as models get better they do more
 of the legwork alone, so more human work moves up the abstraction ladder into oversight and
 understanding. Second, models can help with that too. Intelligence and code are becoming
