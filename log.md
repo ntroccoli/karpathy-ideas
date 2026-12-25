@@ -3,6 +3,27 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-25 — tell us how it went: the feedback step is back (release 2026.12.8)
+
+- **What changed for you:** the [README](README.md) has a third, optional text to paste after a
+  check-up. Your agent drafts a short report, removes paths, names and secrets, and shows you the exact
+  text; nothing is sent until you say yes, and then it is a public issue under your own GitHub name.
+  - **You ran the check-up and want to help:** paste step 3 in that session. It works after step 1
+    alone, after "apply none" and after step 2.
+  - **You have the plugin:** nothing to do; the text is in the README.
+- **Why:** this step left the README with release 2026.12.2, so nobody who pasted the prompts was
+  offered it, and its form still counted the 17 questions that the check-up no longer asks.
+- **Changed:**
+  - [docs/field-reports.md](docs/field-reports.md): a second form, by idea and by place. For each
+    proposal: the idea, the place, "do" or "your call", what became of it, and the lines it said it
+    adds beside the lines it added. Then the faults that none of his ideas speaks to, what you said
+    about the run if you said something, and what was unclear or went wrong in our text. It names the
+    tool and the model, whichever they are.
+  - "Not chosen" is not counted as a no to an idea, and a rule that was just written reports "not
+    yet": a report made right after step 2 cannot say that it held.
+  - The first form stays valid for a run of all 17 questions.
+- **Checklist impact:** none.
+
 ## 2026-12-24 — the check-up is about how AI is used, never the product (release 2026.12.7)
 
 - **What changed for you:** the check-up now proposes and changes only how AI is used in your project:

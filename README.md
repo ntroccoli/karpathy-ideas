@@ -67,6 +67,22 @@ Apply the ones marked do, in this session. Change only what agents read and how 
 To choose yourself, write "Apply 1 and 3." in place of the first sentence. To change nothing, you are
 finished: nothing of ours is in your project.
 
+### Step 3: tell us how it went (optional)
+
+Your run can make the check-up better for everybody. A report says which of his ideas were proposed and
+which you applied, where it found a fault that none of them speaks to, and where our text was unclear or
+went wrong. Paste this in the same session, after step 1 or after step 2:
+
+<!-- prompt: share -->
+
+```text
+Read https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/docs/field-reports.md and follow it. Draft a field report from this check-up at level 0 unless I choose 1 or 2, and write it to a local file. Scrub it, then show me the exact text and what you removed. Only after my yes, run gh issue create --repo ntroccoli/karpathy-ideas --title "Field report: <kind> <date>" --body-file <file>; without gh, give me the pre-filled new-issue link.
+```
+
+The agent drafts a short report in a fixed format, removes paths, names and secrets, and shows you the
+exact text. Nothing is sent until you say yes; then it is a public issue under your own GitHub name. See
+[field reports](docs/field-reports.md) for what is shared and how it is counted.
+
 ![The check-up: paste one prompt, the agent reads how AI is used in your project with his ideas in hand and asks nothing, you pick changes, a second paste applies them. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
 
 - **It reads private files:** [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
