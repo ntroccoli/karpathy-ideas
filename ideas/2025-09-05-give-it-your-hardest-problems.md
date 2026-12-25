@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/1964020416139448359
 also: [https://x.com/karpathy/status/1964022216108257638]
 themes: [agentic-coding]
-summary: When one coding agent is stuck, a different, stronger model may solve the problem in minutes; then hand the result back.
+summary: Give models your hardest problems or miss what they can do: when one agent is stuck, a stronger model may solve it in minutes; hand the result back.
 status: current
 superseded_by:
 anthropic: false

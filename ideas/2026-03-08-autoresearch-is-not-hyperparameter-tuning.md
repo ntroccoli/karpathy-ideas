@@ -5,7 +5,7 @@ source: hn
 url: https://news.ycombinator.com/item?id=47293311
 also: [https://news.ycombinator.com/item?id=47444075, https://news.ycombinator.com/item?id=47445847, https://x.com/karpathy/status/2033319201381966157, https://github.com/karpathy/nanochat/blob/master/dev/LEADERBOARD.md]
 themes: [research-and-training, verification]
-summary: An agent can change any code, search serially instead of in sweeps and run with no human, and it found real architecture changes.
+summary: An agent loop is more than tuning: it edits any code and searches step by step, and when given outside ideas it added real new parts.
 status: current
 superseded_by:
 anthropic: false

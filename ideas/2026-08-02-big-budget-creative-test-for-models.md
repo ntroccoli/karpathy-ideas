@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2083749667410727319
 also: [https://x.com/karpathy/status/2083948654377996480, https://x.com/karpathy/status/2084017844455690558, https://x.com/karpathy/status/2102484651072016848, https://x.com/karpathy/status/2084080419029549276, https://x.com/karpathy/status/2135415813972897808]
 themes: [ai-progress, agent-native-software]
-summary: Replace the pelican-on-a-bicycle test with a large open task, where models build custom worlds no person would make by hand.
+summary: Test models with a large open job on a fixed token budget, not a small picture; they can build custom worlds nobody would spend the time on.
 status: current
 superseded_by:
 anthropic: true

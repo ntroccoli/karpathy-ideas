@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2006436622909452501
 also: [https://x.com/karpathy/status/1988705360723763242]
 themes: [verification, agentic-coding]
-summary: Tesla's team chose one hard route, reviewed the clip of every takeover, sorted the causes and planned projects until the count could reach zero.
+summary: Record every time a person had to step in, review those moments in batches, group them by cause and plan fixes until the count can reach zero.
 status: current
 superseded_by:
 anthropic: false

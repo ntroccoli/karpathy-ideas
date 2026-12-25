@@ -5,7 +5,7 @@ source: talk
 url: https://www.youtube.com/watch?v=LCEmiRjPEtQ
 also: [https://www.dwarkesh.com/p/andrej-karpathy, https://x.com/karpathy/status/1910814329303425305]
 themes: [ai-progress, verification]
-summary: A system that works 90% of the time is a demo; reaching 99.999% takes years, so be sceptical of demos and agent timelines.
+summary: A demo must work once, a product in every situation it meets; each further nine of reliability takes about the same work, so be sceptical of demos.
 status: current
 superseded_by:
 anthropic: false

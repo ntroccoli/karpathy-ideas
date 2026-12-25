@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2030371219518931079
 also: [https://x.com/karpathy/status/2029701092347630069, https://x.com/karpathy/status/2029702379034267985, https://x.com/karpathy/status/2029957088022254014, https://x.com/karpathy/status/2030408126688850025, https://github.com/karpathy/autoresearch, https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688?i=1000756334966, https://x.com/karpathy/status/2030219327459225650, https://x.com/karpathy/status/2031144226696868077, https://github.com/karpathy/autoresearch/discussions/43]
 themes: [verification, research-and-training]
-summary: An agent loops on a training script against a fixed 5-minute run and a loss number, while the human only tunes the prompt file.
+summary: An agent edits the code, runs a fixed five-minute test and keeps only what improves one number, while the human tunes the prompt file.
 status: current
 superseded_by:
 anthropic: false

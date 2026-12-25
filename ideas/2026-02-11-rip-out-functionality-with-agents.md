@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2021633574089416993
 also: [https://x.com/karpathy/status/2021636275120583096, https://x.com/karpathy/status/2021637660532764999]
 themes: [agent-native-software, security-and-dependencies]
-summary: With DeepWiki MCP and the GitHub CLI, an agent can extract one feature from a big library, so you can drop the dependency.
+summary: Have an agent study a library's code and write only the part you need, with tests showing equal results, so you can drop the dependency.
 status: current
 superseded_by:
 anthropic: false

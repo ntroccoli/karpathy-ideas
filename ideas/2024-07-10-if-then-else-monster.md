@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/1811140282559385758
 also: [https://x.com/karpathy/status/1811149040211677421, https://x.com/karpathy/status/1926812469810368669]
 themes: [agentic-coding]
-summary: A function with dozens of options hides what runs, because nobody can follow every combination; most of its paths are dead or not advised.
+summary: Dozens of options hide which code runs, and most paths are dead or not advised; one argument set wrongly can worsen results a little with no error.
 status: current
 superseded_by:
 anthropic: false

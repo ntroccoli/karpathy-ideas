@@ -88,7 +88,9 @@ Field rules:
   file itself: an agent that cites an idea copies the address from there and never types it. A file
   without Apply steps has "*Unofficial summary in our words.*" before the address. `validate.mjs` checks
   the line, and `llms-full.txt` leaves it out.
-- `summary`: one sentence, at most 160 characters. It appears in `index.md`.
+- `summary`: one sentence, at most 160 characters. It appears in `index.md`, and a check-up chooses which
+  files to open from this line: it must lead to the practice in the file, not only to its topic, and every
+  claim in it must stand in the summary part of the file.
 - `status`: `current` or `superseded`. When `superseded`, `superseded_by` is the file name of the
   newer idea (without folder), and the newer idea's Context links back.
 - `anthropic`: `true` only when the date is 2026-05-19 or later and the idea concerns Claude,

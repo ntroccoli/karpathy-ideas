@@ -489,6 +489,9 @@ Worth it when a correction applies, a new idea fits, or an applied item failed; 
   Useful fields: `timestamp` and `isCompactSummary` (A2), `message.usage` per reply (A1),
   `message.model` (A3), the tool calls and their inputs (B2, B5, B8). Count one API call per
   `message.id`: a reply with several content blocks is written as several lines with the same usage.
+  What the person typed while the agent was working is written as `queue-operation` lines (operation
+  `enqueue`) and as attachments of type `queued_command`, and often in no `user` line: read those too
+  when you list what the person said, or you miss part of it.
 - **Codex:** `~/.codex/sessions/YYYY/MM/DD/` (or under `CODEX_HOME`), older ones in
   `archived_sessions/`. `token_count` events hold the usage; newer usage records carry a
   `response_id`: count each once

@@ -5,7 +5,7 @@ source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
 also: [https://www.youtube.com/watch?v=hM_h0UA7upI]
 themes: [research-and-training, llm-psychology]
-summary: Each sample from a model looks fine but the set is narrow; training on your own output makes models worse, so seek outside variety.
+summary: Each answer from a model looks fine, but ask ten times and they are nearly the same; training on many lowers quality. People too need outside input.
 status: current
 superseded_by:
 anthropic: false

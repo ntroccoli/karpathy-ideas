@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.bearblog.dev/sequoia-ascent-2026/
 also: [https://www.youtube.com/watch?v=96jN2OCOfLs]
 themes: [ai-progress, agentic-coding]
-summary: Replace coding puzzles with a work sample: build a big project with agents, deploy it, harden it, and let adversarial agents attack it.
+summary: Instead of coding puzzles, have people build a big project with agents and make it safe, then set other agents to break it; they should fail.
 status: current
 superseded_by:
 anthropic: false

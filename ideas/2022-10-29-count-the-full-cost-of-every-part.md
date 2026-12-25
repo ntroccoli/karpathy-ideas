@@ -5,7 +5,7 @@ source: talk
 url: https://www.youtube.com/watch?v=cdiD-9MMpb0
 also: []
 themes: [security-and-dependencies, agentic-coding]
-summary: An extra sensor looks like free information, but it brings upkeep, noise and lost focus; add a part only when its measured gain beats its full cost.
+summary: An extra part brings upkeep, noise and lost focus: compare with and without it, and remove even an existing one whose gain is not worth its full cost.
 status: current
 superseded_by:
 anthropic: false

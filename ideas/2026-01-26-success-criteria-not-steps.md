@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2015883857489522876
 also: [https://x.com/karpathy/status/2015887154132746653]
 themes: [agentic-coding, verification]
-summary: Agents loop well toward a checkable goal; describe the goal and the test, not the steps.
+summary: Give a goal the agent can check, not steps: tests written first, a browser to see its result, or a simple correct version to optimize against.
 status: current
 superseded_by:
 anthropic: false

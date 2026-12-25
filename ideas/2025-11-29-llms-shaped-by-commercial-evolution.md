@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.bearblog.dev/the-space-of-minds/
 also: [https://x.com/karpathy/status/1991910395720925418]
 themes: [llm-psychology]
-summary: Animal minds come from survival pressure, while LLMs come from imitating text, task rewards and user votes, which explains sycophancy and spiky skills.
+summary: Imitating text, task rewards and user votes shape LLMs, so they guess at the task, crave approval (sycophancy) and have spiky skills.
 status: current
 superseded_by:
 anthropic: false

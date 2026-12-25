@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/1976077806443569355
 also: [https://x.com/karpathy/status/1981009115523789169, https://x.com/karpathy/status/1976082963382272334]
 themes: [agentic-coding]
-summary: After RL, models wrap code in try/except and fallbacks, so tell the agent to let errors surface.
+summary: Models write over-defensive code that hides real failures and lets a program run on with wrong data; he mocks it and prefers the short, plain version.
 status: current
 superseded_by:
 anthropic: false

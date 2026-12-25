@@ -5,7 +5,7 @@ source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
 also: [https://x.com/karpathy/status/1977758204139331904, https://x.com/karpathy/status/1979644538185752935, https://x.com/karpathy/status/2008573036715475225]
 themes: [agentic-coding]
-summary: In October 2025 he found agents good for boilerplate and tested ports but poor on unusual code, and preferred autocomplete for precise work.
+summary: In late 2025 agents did well on boilerplate and tested ports, but on unusual code pushed the common way he had replaced, used old APIs and bloated it.
 status: superseded
 superseded_by: 2026-01-26-programming-in-english-december-shift.md
 anthropic: false

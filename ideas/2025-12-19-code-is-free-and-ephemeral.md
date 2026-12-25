@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.bearblog.dev/year-in-review-2025/
 also: [https://x.com/karpathy/status/2002118205729562949, https://x.com/karpathy/status/2024583544157458452, https://x.com/karpathy/status/2024653549263868347, https://x.com/karpathy/status/2024933972523057610, https://x.com/karpathy/status/2024936435816796165]
 themes: [agentic-coding, agent-native-software]
-summary: Models build programs from English, so software becomes custom and often single-use, and hunting for an app in a store becomes outdated.
+summary: Code is now free and disposable: have an agent write a small custom app, even just to find one bug, instead of searching a store for one.
 status: current
 superseded_by:
 anthropic: false

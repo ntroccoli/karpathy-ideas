@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2105909609487872075
 also: [https://x.com/karpathy/status/2105912048668590090]
 themes: [llm-psychology, verification]
-summary: Ask a model many times whether a latitude and longitude is land or water and plot the answers, and it draws the world from text alone.
+summary: A cheap eval shows how models differ: ask many times whether coordinates are land or water, score the answers and draw them as a map.
 status: current
 superseded_by:
 anthropic: true

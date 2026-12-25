@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2079645572047548608
 also: [https://x.com/karpathy/status/1874656428733899128]
 themes: [llm-psychology]
-summary: Models learn about themselves from pretraining text in which people discuss them, so their self-awareness lags and is incomplete, but it grows.
+summary: Models know themselves from text about models: they misjudge how long work takes, yet now understand being told their context will be compacted.
 status: current
 superseded_by:
 anthropic: false

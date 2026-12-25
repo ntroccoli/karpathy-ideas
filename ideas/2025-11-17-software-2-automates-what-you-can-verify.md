@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.bearblog.dev/verifiability/
 also: [https://x.com/karpathy/status/1990116666194456651, https://karpathy.medium.com/alphago-in-context-c47718cb95a5]
 themes: [verification, ai-progress]
-summary: Classic software automates what you can specify and trained models automate what you can verify, so verifiability predicts where AI improves fastest.
+summary: AI improves fastest where results can be verified: tasks it can retry often, cheaply and with an automatic score; creative, context-heavy work lags.
 status: current
 superseded_by:
 anthropic: false

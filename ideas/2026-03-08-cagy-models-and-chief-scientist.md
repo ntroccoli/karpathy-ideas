@@ -5,7 +5,7 @@ source: hn
 url: https://news.ycombinator.com/item?id=47293311
 also: [https://news.ycombinator.com/item?id=47298299]
 themes: [research-and-training, agentic-coding]
-summary: Models avoid very open problems; a never-ending plan mode that feeds junior agents helped, and he calls the gap half capability, half skill.
+summary: Models shy from open problems; a planner agent feeding workers helped, and a silly move the model later saw through suggests a prompt can stop it.
 status: current
 superseded_by:
 anthropic: false

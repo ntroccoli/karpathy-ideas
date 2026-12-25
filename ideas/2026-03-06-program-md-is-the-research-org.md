@@ -5,7 +5,7 @@ source: github
 url: https://github.com/karpathy/autoresearch/blob/master/program.md
 also: [https://github.com/karpathy/autoresearch, https://x.com/karpathy/status/2029701092347630069]
 themes: [context-and-prompting, verification]
-summary: The autoresearch program.md shows how to brief a long-running agent: fixed scope, read-only judge, ledger, simplicity rule, crash policy.
+summary: program.md briefs an agent that runs for hours: one editable file, a read-only judge, one deciding number, a ledger and a simplicity rule.
 status: current
 superseded_by:
 anthropic: false

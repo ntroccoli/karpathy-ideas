@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.medium.com/yes-you-should-understand-backprop-e2f06eab496b
 also: [https://karpathy.github.io/2019/04/25/recipe/]
 themes: [learning-and-education, research-and-training]
-summary: Why write backprop by hand when a library does it? Because the hidden part leaks: it fails in ways you can only debug if you know how it works.
+summary: Know what your tool does underneath: it can fail with no error, and a sensible-looking line, like a clip, can remove the very signal it learns from.
 status: current
 superseded_by:
 anthropic: false

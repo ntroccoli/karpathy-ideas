@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2019137879310836075
 also: [https://x.com/karpathy/status/2026743030280237562, https://karpathy.bearblog.dev/sequoia-ascent-2026/, https://x.com/karpathy/status/1903870973126045712, https://x.com/karpathy/status/1975740493855400153]
 themes: [agentic-coding]
-summary: A year after vibe coding, professionals orchestrate agents with oversight; he prefers the name agentic engineering.
+summary: Vibe coding fits throwaway work; professionals direct agents and review, so that quality does not drop: he calls this agentic engineering.
 status: current
 superseded_by:
 anthropic: false

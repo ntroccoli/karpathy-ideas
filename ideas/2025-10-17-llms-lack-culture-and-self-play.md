@@ -5,7 +5,7 @@ source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
 also: [https://x.com/karpathy/status/1981165079090647493]
 themes: [research-and-training, agent-native-software]
-summary: Two multi-agent ideas are unclaimed: models writing notes for other models, and models posing problems for each other to solve.
+summary: He wants models to grow notes for their own later use and to pose harder problems for each other: two multi-agent ideas not yet made to work.
 status: current
 superseded_by:
 anthropic: false

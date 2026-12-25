@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2015883857489522876
 also: [https://x.com/karpathy/status/2015888674739912910, https://x.com/karpathy/status/2019851952033771710, https://x.com/karpathy/status/2027503094016446499]
 themes: [agentic-coding, llm-psychology]
-summary: Agent errors are no longer syntax slips but wrong assumptions and bloat, so keep an IDE open and review code you care about.
+summary: Agents assume wrongly, do not push back and bloat code, and short CLAUDE.md rules did not fix it: review closely and ask for a simpler way.
 status: current
 superseded_by:
 anthropic: false

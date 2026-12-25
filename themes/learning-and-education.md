@@ -17,7 +17,7 @@ Ways of working you can apply. 21, newest first.
 - 2025-11-24 · [Use AI to learn, but test without it](../ideas/2025-11-24-learn-with-ai-but-test-without-it.md) — AI work cannot be detected, so test in class: students must use AI well and still be able to work, and check answers, without it.
 - 2025-11-17 · [Read with an LLM in three passes](../ideas/2025-11-17-read-everything-with-llms-three-passes.md) — Read the text yourself first, then ask for an explanation or summary, then ask questions, and you end with deeper understanding.
 - 2025-10-17 · [To learn something, build it yourself without copy-paste](../ideas/2025-10-17-build-it-yourself-no-copy-paste.md) — Writing the code from scratch, only looking at a reference, shows what you do not understand; blog posts and slides do not.
-- 2025-10-17 · [Build for the capability that exists; a real tutor is a high bar](../ideas/2025-10-17-calibrate-to-what-ai-can-do-tutor.md) — A good tutor finds your level and serves what fits; chat models do not yet, so build with AI in the loop and say when not to use AI.
+- 2025-10-17 · [Build for the capability that exists; a real tutor is a high bar](../ideas/2025-10-17-calibrate-to-what-ai-can-do-tutor.md) — Build for what AI can do now: he keeps the creating and the control, gives AI the dull work, and often advised firms not to use it.
 - 2025-10-17 · [Learn on demand through projects, then explain it to others](../ideas/2025-10-17-learn-on-demand-then-explain.md) — Alternate project-driven learning with broad study, and re-explain what you learn; you find the gaps when you cannot explain.
 - 2025-10-17 · [Teach by building ramps to knowledge](../ideas/2025-10-17-ramps-to-knowledge.md) — Find the first-order core, show it in the smallest working code, and order material so each step needs only the one before; show the pain before the fix.
 - 2025-10-17 · [Share your beginner questions to an LLM with the author](../ideas/2025-10-17-share-dumb-llm-questions-with-experts.md) — Put the paper in an LLM's context, ask your naive questions, and share the thread; it shows authors where beginners get lost.
@@ -30,7 +30,7 @@ Ways of working you can apply. 21, newest first.
 - 2024-12-11 · [Read books together with an LLM, one chapter at a time](../ideas/2024-12-11-read-books-with-an-llm.md) — Paste one chapter at a time into an LLM, ask for a summary, then read it yourself and ask questions; EPUB parses cleanly, so prefer it to PDF.
 - 2024-02-21 · [Build the thing, then build the ramp](../ideas/2024-02-21-build-the-thing-then-build-the-ramp.md) — Code plus a README is not enough; a from-scratch explainer can bring ten to a hundred times more people to a project.
 - 2024-02-10 · [Learning takes effort, unlike entertainment](../ideas/2024-02-10-learning-is-not-supposed-to-be-fun.md) — Much educational short video is entertainment; real learning feels like effort, so use real sources, time, notes and rephrasing.
-- 2016-12-19 · [Learn the layer under your tool, because abstractions leak](../ideas/2016-12-19-learn-the-layer-under-your-tool.md) — Why write backprop by hand when a library does it? Because the hidden part leaks: it fails in ways you can only debug if you know how it works.
+- 2016-12-19 · [Learn the layer under your tool, because abstractions leak](../ideas/2016-12-19-learn-the-layer-under-your-tool.md) — Know what your tool does underneath: it can fail with no error, and a sensible-looking line, like a clip, can remove the very signal it learns from.
 
 ## Views
 

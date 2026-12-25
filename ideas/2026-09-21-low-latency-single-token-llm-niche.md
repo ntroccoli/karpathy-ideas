@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2102124533729955960
 also: []
 themes: [ai-progress, agent-native-software]
-summary: A zero-shot classifier with frontier-level knowledge is a point on the LLM trade-off curve that the race for raw intelligence left empty.
+summary: The smartest model is not always the best one: a fast model with no thinking and a one-token answer can be good enough to classify.
 status: current
 superseded_by:
 anthropic: false

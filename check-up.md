@@ -63,7 +63,9 @@ a file, a date. To count from session logs, read "Measuring from session logs" i
 Two things before you match anything:
 
 - **List what the person complained about** in the request and in the recent sessions, in their own
-  words. Each complaint gets an answer in the report.
+  words. Each complaint gets an answer in the report. A session log may keep what the person typed
+  while the agent was working apart from their other messages: read those lines too ("Measuring from
+  session logs" in `checklist.md` says where they are).
 - **Take the problem that cost most and follow it to its cause in the way AI is used:** what the agents
   were told, what was checked and by whom, what the person had to repeat. Count how often it happens.
   A problem that is half understood gets an idea hung on its first fact, and the real fault stays.
@@ -90,9 +92,10 @@ Skip a place that the project does not have. When the person named places, go de
 
 For each place:
 
-1. Go through `index.md` again with only this place in mind, and open every idea that may speak to it:
-   rather one too many than one too few. **Read each of those idea files in full.** Follow
-   `superseded_by` to his newer view.
+1. Go through `index.md` again with only this place and what you saw of it in mind. Open an idea's
+   file when its line may speak to something you saw here; in doubt, open it: rather one too many than
+   one too few. **Read each of those idea files in full.** A line with nothing here to hold it against
+   stays closed. Follow `superseded_by` to his newer view.
 2. Then read the place itself with those ideas in hand: the files, not a summary of them. Run only what
    the person will not see, hear or lose by: no window, no sound, nothing that takes the keyboard or the
    focus, and no write outside a scratch folder of your own. Do not copy or change the person's own data
@@ -100,11 +103,13 @@ For each place:
    with what it would show.
 3. For each idea you opened, look for the place where it shows here: a file and a line, a session and
    its date, a count. An idea is proposed when, read in full, it really speaks to that detail.
-4. Keep a list for the report: the ideas opened, proposed, already followed here, and read and not
-   fitting.
+4. Keep a list for the report: the ideas opened, proposed, and read and not fitting; and the ones this
+   project already follows. You may say "already followed" from an idea's line without opening its
+   file, but only when you can name where the project does it; mark it so. A line that speaks to a
+   complaint of the person is never "already followed": open its file.
 
 And the other way round: for each problem you noted in step 3, which idea of his speaks to it? Search
-`index.md` and `ideas/`.
+`index.md` and `ideas/` by command, for the cause of the problem in several wordings.
 
 **A fault in the product is evidence, not a proposal.** When the sessions or the complaints led you to
 one, ask: what in the way AI was used let this through? An instruction that was missing or not loaded
@@ -136,6 +141,12 @@ write "none", search once more by the cause of the problem, not by its symptom.
   A change that needs a new program, or code in the product, is not proposed.
 - **The change is what the idea brings.** Read the idea once more against your change. When he says to
   keep a note and review it, a change that replaces the note is yours, not his: it is not proposed.
+- **A change that can only show later names who looks again.** A rule cannot be seen to hold right
+  after it was written: its "Done when" waits for the next compaction, the next brief, the next
+  release. When the project keeps a handoff or status file that its sessions read, the change includes
+  one line there: which rule, since when, and the moment that will show it, to be deleted once it was
+  seen. "Adds" counts that line. Without such a file, your last message says what to watch for, and
+  when.
 - Set no size or count limits. Say so when a proposal goes against a habit of the person.
 - Run a new check once and time it, without changing the project, before you state its cost.
 
@@ -164,10 +175,12 @@ title, and why. Then these parts, in this order:
 5. One line on what is fine as it is.
 6. **Your choice.** What the person can say: "apply the ones marked do", numbers, or "apply none". The
    person may stop reading here.
-7. **Reach,** for whoever reads on. One row for each place of step 4, by its name: the ideas you opened
-   for it, and of those the ones proposed, already followed here, and read and not fitting, each of the
-   last with its reason in a few words. A place you did not look at keeps its row, with the reason.
-   Then one line: the tool and the model that ran this check-up, as far as you know them.
+7. **Reach,** for whoever reads on. One row for each place of step 4, by its name: the ideas proposed;
+   the ones you opened and found not fitting, each with its reason in a few words; and the ones already
+   followed here, under "Already followed (by their line, not opened)" for those you did not open. A
+   proposal stands in the row of the place where its fault showed, not where its change lives. A place
+   you did not look at keeps its row, with the reason. Then one line: how many idea files you opened,
+   and the tool and the model that ran this check-up, as far as you know them.
 
 Each entry has every line:
 
@@ -186,8 +199,10 @@ N. <short title>
   part 4.
 - "He said" holds only what the summary part of the file, the text under its title, says he said. The
   Apply steps of a file are ours: what comes from them goes after "Our reading:".
-- **Copy the address of an idea from its file**, the line under its title; never type it. Name no idea
-  that you did not open. Quote no more than the quote in its file, and say "Anthropic period" where the
+- **Copy the address of an idea from its file**, the line under its title; never type it. Every entry
+  carries the link of its idea in its "He said" line, also when the report linked that idea further
+  up. Outside the reach part's "Already followed (by their line, not opened)", name no idea that you
+  did not open. Quote no more than the quote in its file, and say "Anthropic period" where the
   idea is marked so.
 
 Two last acts before you send the report:
@@ -222,8 +237,10 @@ at a time: say in one line what the change will add, make it, run its check, rep
 
 ## 8. Finish, and leave nothing of ours behind
 
-- Report each check's result, and where the branch or the backup is.
+- Report each check's result, and where the branch or the backup is. For a change that can only show
+  later, say what to watch for and when, or where you wrote the line that says it (step 5).
 - Delete anything you downloaded again for these steps.
 - A project that has a record: [update it](checklist.md#the-record) after any answer, "apply none"
-  included. A project without one gets none, unless the person asks. End your last message, after
+  included. The new entry goes where the record's own order puts it: in a record of our layout the
+  newest review stands above the older ones. A project without one gets none, unless the person asks. End your last message, after
   "apply none" too, with: "If you will run this again, I can keep a record in `docs/karpathy-ideas.md`."

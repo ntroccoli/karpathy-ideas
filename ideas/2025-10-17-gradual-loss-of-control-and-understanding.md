@@ -5,7 +5,7 @@ source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
 also: []
 themes: [ai-progress]
-summary: He expects fewer people to understand systems built by AI, and many competing autonomous agents, rather than one machine taking over.
+summary: He fears a slow loss of understanding as AI is layered into everything and fewer people know how systems work, more than one machine taking over.
 status: current
 superseded_by:
 anthropic: false

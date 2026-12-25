@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/1959703967694545296
 also: [https://x.com/karpathy/status/1947019163949731891]
 themes: [agentic-coding]
-summary: In August 2025 he used tab-complete for most edits, an agent for big easy chunks and a stronger model for hard bugs, and found agents lacked taste.
+summary: In August 2025 he chose tools by task size, often interrupted his one agent, found it bloated code, and wrote throwaway code to find a bug.
 status: superseded
 superseded_by: 2026-01-26-programming-in-english-december-shift.md
 anthropic: false

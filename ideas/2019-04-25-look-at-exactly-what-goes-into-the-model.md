@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.github.io/2019/04/25/recipe/
 also: []
 themes: [verification, context-and-prompting]
-summary: Inspect the data at the last point before the model call, decoded back to readable form; every earlier view can hide a preparation bug.
+summary: Read the exact input just before the model gets it, decoded, to catch preparation bugs; while it trains, watch its output on the same fixed examples.
 status: current
 superseded_by:
 anthropic: false

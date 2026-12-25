@@ -5,7 +5,7 @@ source: github
 url: https://github.com/karpathy/reader3
 also: [https://github.com/karpathy/llm-council, https://github.com/karpathy/hn-time-capsule]
 themes: [agent-native-software, agentic-coding]
-summary: He publishes vibe-coded apps unsupported, as inspiration, and tells readers to have their own LLM adapt them instead of waiting for maintainers.
+summary: He ships vibe-coded apps unsupported, says how much a model wrote, and tells readers to have their own LLM adapt them instead of awaiting maintainers.
 status: current
 superseded_by:
 anthropic: false

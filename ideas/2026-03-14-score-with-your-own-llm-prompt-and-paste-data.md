@@ -5,7 +5,7 @@ source: github
 url: https://github.com/karpathy/jobs
 also: [https://karpathy.ai/jobs/, https://x.com/karpathy/status/2033229482316992999, https://x.com/karpathy/status/2033298710101393488]
 themes: [ai-progress, output-and-reading]
-summary: His jobs repo scores 342 occupations for AI exposure with an LLM rubric, lets you swap in your own prompt, and packs all data into one file for chat.
+summary: An LLM scored 342 jobs by a rubric with examples per band and a written reason; the question can be swapped, and all data fits one file for chat.
 status: current
 superseded_by:
 anthropic: false

@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/1917546757929722115
 also: [https://x.com/karpathy/status/1909520827155992833, https://x.com/karpathy/status/1909642960935043581, https://x.com/karpathy/status/1917612148345430377, https://x.com/karpathy/status/1896266683301659068, https://www.youtube.com/watch?v=7xTGNNLPyMI]
 themes: [verification, ai-progress]
-summary: A top rank on a public arena can mean the lab tuned for the arena. Trust your own use first; rankings by real usage may become a good signal.
+summary: Public arenas get gamed: he goes by his own use and word of mouth from many small private evals; rankings by real usage may become a good signal.
 status: current
 superseded_by:
 anthropic: false

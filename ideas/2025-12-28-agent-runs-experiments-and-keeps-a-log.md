@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2005421816110862601
 also: []
 themes: [agentic-coding, verification]
-summary: An agent can write code, run and watch training jobs and log results, but a human is still needed for design and subtle errors.
+summary: An agent debugs on toy examples with tests, runs and watches long jobs and keeps a table of every run; a human still judges design and errors.
 status: current
 superseded_by:
 anthropic: false

@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2035173492447224237
 also: [https://x.com/karpathy/status/1875189497551339799, https://x.com/karpathy/status/2019851952033771710]
 themes: [agentic-coding, llm-psychology]
-summary: Coding agents copy-paste, bloat abstractions and skip style rules; hooks or review may be needed because AGENTS.md alone does not enforce them.
+summary: Coding agents copy-paste, bloat abstractions and skip the style rules in AGENTS.md; he says hooks or slash commands could clean this up.
 status: current
 superseded_by:
 anthropic: false

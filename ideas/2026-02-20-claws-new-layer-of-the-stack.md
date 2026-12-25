@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2024987174077432126
 also: [https://x.com/karpathy/status/2024997757757653224, https://x.com/karpathy/status/2024990400713556258]
 themes: [agent-native-software, security-and-dependencies]
-summary: Claws add orchestration, scheduling and persistence above agents; prefer small auditable ones in containers over a large vibe-coded one.
+summary: Always-on agents holding your keys are risky, with poisoned skills and exposed instances reported; he prefers small auditable ones in containers.
 status: current
 superseded_by:
 anthropic: false

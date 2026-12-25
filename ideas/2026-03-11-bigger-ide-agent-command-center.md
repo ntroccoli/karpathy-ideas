@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2031767720933634100
 also: [https://x.com/karpathy/status/2031616709560610993, https://x.com/karpathy/status/2031770607466291393, https://x.com/karpathy/status/2031774631498273005, https://x.com/karpathy/status/2031621392609980754, https://x.com/karpathy/status/2031626487401771219, https://x.com/karpathy/status/2031083551387701698]
 themes: [agentic-coding, agent-native-software]
-summary: Developers need a bigger IDE built around many supervised agents, not one file; headless loops lose the supervision that makes agent work trustworthy.
+summary: He wants a command center for many agents he can watch and step into, not headless loops, with idle ones shown and a script to restart them.
 status: current
 superseded_by:
 anthropic: false

@@ -5,7 +5,7 @@ source: talk
 url: https://www.youtube.com/watch?v=LCEmiRjPEtQ
 also: [https://karpathy.bearblog.dev/sequoia-ascent-2026/, https://x.com/karpathy/status/1935518272667217925, https://x.com/karpathy/status/1935519334123848101, https://x.com/karpathy/status/2049903821095354523]
 themes: [agent-native-software]
-summary: Code is Software 1.0, trained weights are 2.0, and an LLM's context window is 3.0; learn all three and pick the right one per task.
+summary: Prompts and context are now programs written in English: pick code, trained weights or a prompt per task; even a setup script can be text for an agent.
 status: current
 superseded_by:
 anthropic: false

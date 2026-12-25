@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2015883857489522876
 also: []
 themes: [agentic-coding, ai-progress]
-summary: Measuring speedup misses the main effect: you do more, and you reach work you could not do before.
+summary: LLM help widens your work more than it speeds it up: code once not worth writing or beyond your skill is in reach, and agents never tire.
 status: current
 superseded_by:
 anthropic: false

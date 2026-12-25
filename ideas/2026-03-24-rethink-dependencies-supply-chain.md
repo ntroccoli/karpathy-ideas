@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2036487306585268612
 also: [https://x.com/karpathy/status/2036577318194520206, https://x.com/karpathy/status/2038849654423798197, https://x.com/karpathy/status/2038850469163106535, https://x.com/karpathy/status/1926800109167149321, https://x.com/karpathy/status/1919697240886501536, https://karpathy.github.io/2021/06/21/blockchain/]
 themes: [security-and-dependencies]
-summary: After the litellm and axios attacks, he prefers fewer dependencies, uses LLMs to write simple functions himself, and wants safer package manager defaults.
+summary: After two poisoned packages he avoids dependencies, has an LLM write small functions instead, and lists release-age limits and containers as defences.
 status: current
 superseded_by:
 anthropic: false

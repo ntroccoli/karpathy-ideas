@@ -5,7 +5,7 @@ source: blog
 url: https://karpathy.github.io/2019/04/25/recipe/
 also: []
 themes: [verification, research-and-training]
-summary: A broken neural net often raises no error, only gets a bit worse; start from a simple end-to-end version you trust and add one piece at a time.
+summary: Broken networks fail with no error: start simple, add one piece at a time, and check the model beats a baseline that gets empty inputs.
 status: current
 superseded_by:
 anthropic: false

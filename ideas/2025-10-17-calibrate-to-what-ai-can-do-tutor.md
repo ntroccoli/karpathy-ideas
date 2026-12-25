@@ -5,7 +5,7 @@ source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
 also: [https://x.com/karpathy/status/1957561075744010253]
 themes: [learning-and-education, ai-progress]
-summary: A good tutor finds your level and serves what fits; chat models do not yet, so build with AI in the loop and say when not to use AI.
+summary: Build for what AI can do now: he keeps the creating and the control, gives AI the dull work, and often advised firms not to use it.
 status: current
 superseded_by:
 anthropic: false

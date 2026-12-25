@@ -5,7 +5,7 @@ source: talk
 url: https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688?i=1000756334966
 also: []
 themes: [verification, research-and-training]
-summary: Untrusted agents on the internet can search for better code; a trusted pool checks each candidate, as in folding at home.
+summary: Untrusted agents can search for better code if a trusted side checks each result cheaply and safely, since running strangers' code is dangerous.
 status: current
 superseded_by:
 anthropic: false

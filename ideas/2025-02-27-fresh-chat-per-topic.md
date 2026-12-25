@@ -5,7 +5,7 @@ source: talk
 url: https://www.youtube.com/watch?v=EWvNQjAaOHw
 also: [https://x.com/karpathy/status/1902737525900525657, https://x.com/karpathy/status/1902743929554121131]
 themes: [context-and-prompting]
-summary: Old context distracts the model and costs more per token, so reset when the topic changes; the lasting fix is context managed by the agent.
+summary: Old context distracts and costs tokens, so start fresh on a new topic and keep earlier text only if it still helps; in the end agents should manage this.
 status: current
 superseded_by:
 anthropic: false

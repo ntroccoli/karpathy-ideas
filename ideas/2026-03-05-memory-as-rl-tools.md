@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2029696850366971921
 also: []
 themes: [research-and-training, context-and-prompting]
-summary: Long-term memory may need less than new weights at first: treat memory and compaction as tools and train them with RL.
+summary: He calls today's compaction and memory features crude early versions, which could become tools the model calls and that training improves.
 status: current
 superseded_by:
 anthropic: false

@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2030705271627284816
 also: [https://x.com/karpathy/status/2031435625854021730, https://github.com/karpathy/autoresearch/discussions/43, https://news.ycombinator.com/item?id=47294063, https://news.ycombinator.com/item?id=47392564]
 themes: [agentic-coding, research-and-training]
-summary: Autoresearch should become asynchronous and massively parallel; git and pull requests assume one main branch and strain under many agents.
+summary: Agents should work like a research community, reading each other's run reports and adding their own, on many branches that git handles poorly.
 status: current
 superseded_by:
 anthropic: false

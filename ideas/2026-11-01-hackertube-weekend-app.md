@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2116957135661945283
 also: [https://karpathy.bearblog.dev/hacker-tube/, https://news.ycombinator.com/item?id=50319793, https://news.ycombinator.com/item?id=50321177, https://news.ycombinator.com/item?id=50322851, https://x.com/karpathy/status/2116970707867566106, https://x.com/karpathy/status/2117431189074330032, https://x.com/karpathy/status/2119114537442189652, https://x.com/karpathy/status/2119130029699547594]
 themes: [agentic-coding, agent-native-software]
-summary: Hand a data task to cheap models in bulk and let a strong model build and deploy the app, so only keys, domain and server stay manual.
+summary: Filter with scripts first, have a cheap model label in bulk, and let a strong one build, harden and deploy; keys, server and domain stay manual.
 status: current
 superseded_by:
 anthropic: true

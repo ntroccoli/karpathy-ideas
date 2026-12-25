@@ -3,6 +3,35 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-25 — the check-up opens fewer files and reads all you said (release 2026.12.9)
+
+- **What changed for you:** the check-up opens an idea's file when its one line may speak to something
+  it saw in your project, not every file that might fit, and it reads what you typed while your agent
+  was working, which a session log keeps apart from your other messages.
+  - **You ran the check-up before:** there is no need to run it again for this.
+  - **You saved the older prompts:** they still work and get the new steps.
+  - **You have the plugin:** update it; `review` follows the new steps.
+- **Why:** the first field report in the new form said that 61 idea files were read whole for seven
+  proposals. And two runs on one project differed because one of them had read only part of what the
+  person said.
+- **Changed:**
+  - [check-up.md](check-up.md), step 3: the list of your complaints also takes the messages you typed
+    during work. [checklist.md](checklist.md), "Measuring from session logs", says where they are.
+  - Step 4: a file is opened when its line may speak to something seen here; a line with nothing to
+    hold it against stays closed. In our runs that halved the files opened. "Already followed" may be
+    said from a line only with the place where your project does it, and a line that speaks to a
+    complaint of yours is always opened.
+  - Step 5: a change that can only show later (a rule shows at the next compaction, not now) names who
+    looks again: one line in the project's handoff when it keeps one, else a sentence in the last
+    message.
+  - Step 8: a new entry in a record goes where the record's own order puts it.
+  - The reach part of the report puts each proposal in the row of the place where its fault showed.
+  - 51 summary lines are mended, because the check-up chooses from them. Three of the old lines said
+    more than the summary of what he said in their own file holds; those are corrected.
+- **Tried and left out:** one page of his ideas sorted by the place where they apply. In two runs on
+  a real project it saved no tokens and found no more than the index, and it was larger.
+- **Checklist impact:** none; one sentence in "Measuring from session logs".
+
 ## 2026-12-25 — tell us how it went: the feedback step is back (release 2026.12.8)
 
 - **What changed for you:** the [README](README.md) has a third, optional text to paste after a

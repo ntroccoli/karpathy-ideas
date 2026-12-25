@@ -5,7 +5,7 @@ source: talk
 url: https://www.dwarkesh.com/p/andrej-karpathy
 also: [https://x.com/karpathy/status/1882544526033924438, https://x.com/karpathy/status/1979644538185752935, https://www.youtube.com/watch?v=cdiD-9MMpb0]
 themes: [ai-progress]
-summary: Agents are useful today but lack memory, multimodality and reliability; he expects about ten years of work before they match a good intern.
+summary: Agents impress him but are not yet like an employee: they do not remember what you tell them and use computers poorly; he expects a decade of work.
 status: current
 superseded_by:
 anthropic: false

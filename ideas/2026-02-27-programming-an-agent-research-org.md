@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2027521323275325622
 also: [https://x.com/karpathy/status/2019851952033771710, https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688?i=1000756334966, https://x.com/karpathy/status/2029351099552149736]
 themes: [verification, research-and-training, agentic-coding]
-summary: An agent research org is its prompts, skills, tools and routines, kept as markdown you can version, compare and tune; its own research ideas are still weak.
+summary: An agent org is markdown you can version and compare; his agents skipped baselines, ablations and equal budgets, and their ideas were weak.
 status: current
 superseded_by:
 anthropic: false

@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2017442712388309406
 also: [https://x.com/karpathy/status/2008664551445963083]
 themes: [security-and-dependencies, ai-progress]
-summary: Moltbook is full of spam, scams and injection attacks, yet 150,000 capable agents sharing a scratchpad is new and its effects are hard to predict.
+summary: Text agents read from others can hijack them: he ran one isolated, still felt afraid, and advises against running such software on your computer.
 status: current
 superseded_by:
 anthropic: false

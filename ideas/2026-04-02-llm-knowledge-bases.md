@@ -5,7 +5,7 @@ source: x
 url: https://x.com/karpathy/status/2039805659525644595
 also: [https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f, https://x.com/karpathy/status/2039812403962253744, https://x.com/karpathy/status/2039814066575917263, https://x.com/karpathy/status/2039832199399350722, https://x.com/karpathy/status/2040511542500970760, https://x.com/karpathy/status/2041162213160091996, https://x.com/karpathy/status/2046017433199374610, https://x.com/karpathy/status/2049903821095354523]
 themes: [knowledge-management, output-and-reading]
-summary: Instead of RAG over loose files, let an LLM compile sources into a linked markdown wiki that grows with every source and every question.
+summary: Instead of RAG over loose files, an LLM compiles sources and good answers into a linked markdown wiki and checks it for gaps and contradictions.
 status: current
 superseded_by:
 anthropic: false
