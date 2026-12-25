@@ -3,6 +3,38 @@
 Each update of the collection: when it ran, the period of sources it covered, and what changed.
 Newest first.
 
+## 2026-12-24 — the check-up is about how AI is used, never the product (release 2026.12.7)
+
+- **What changed for you:** the check-up now proposes and changes only how AI is used in your project:
+  what your agents are told, what they remember, what they may do, how their work is split and checked,
+  and your own habits with them. It no longer goes through your product, and its second text never
+  touches the product's code.
+  - **You pasted the second text of 2026.12.6:** look at what it built. In one of our own projects a
+    proposal marked "do" grew into about 760 lines of code, where a saved list and a few lines of
+    instruction would have done. Keep what you want of it; the new text would not have built it.
+  - **You saved the older prompts:** take the two new ones from the [README](README.md). The old second
+    text does not hold the agent to the agents' files.
+  - **You have the plugin:** update it; `review` follows the new steps.
+- **Why:** 2026.12.6 was a mistake of ours. These are his ideas on working with LLMs and agents, and
+  the check-up is there to bring them into the way you use AI, not to review or mend your product. On a
+  real project its second step ran for an hour and a half and wrote product code.
+- **Changed:**
+  - [check-up.md](check-up.md), step 4: six places where AI is used replace the eight parts of the
+    project. A fault in the product that the agent meets on the way is followed to what in the use of
+    AI let it through; the fault itself gets one line, "yours to mend".
+  - Step 5: the smallest form that would do comes first (a line changed or deleted, a line added, a
+    setting, one more case in a check or a hook that exists), held against two of his ideas: the full
+    cost of a part, and deleting on purpose. Each proposal says what it adds: which file and about how
+    many lines. The change must be what the idea brings.
+  - Step 7 and the second text: only the agents' files, in the same session; the agent says first what
+    a change adds and stops when it grows past that.
+  - Where to paste it: into the session that does the work, while you are using it. The report says in
+    its first line whether that session or a fresh one wrote it.
+  - The prompts that your own product sends to a model are product: left out unless you name them.
+- **What you lose:** faults in your product as worked-out proposals. Use a code review for those.
+- **Checklist impact:** none; the questions are the same. "Ask all 17" still covers its two questions
+  on the product.
+
 ## 2026-12-24 — the check-up looks at the whole project and asks nothing (release 2026.12.6)
 
 - **What changed for you:** the check-up now goes through your project part by part, not only through the

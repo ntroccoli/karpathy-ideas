@@ -34,9 +34,10 @@ and link to his; the steps are ours.
 - **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
   record, no plugin, no line that names this project.
 - **What it does not promise:** fewer tokens.
-- **What a run takes:** 6 to 16 minutes in our runs on three real projects with a strong model, and 2
-  to 4 million tokens read, nearly all from the cache. The report is long, 1,200 to 2,200 words: your
-  choices come before its last part, so you may stop there.
+- **What a run takes:** in our run of this version on a real project with a strong model, step 1 took
+  10 minutes and read about 3 million tokens, nearly all from the cache. Step 2 took under 4 minutes: it
+  changed three lines in two files and added its entry to the record that project keeps. The report is
+  long, about 2,000 words: your choices come before its last part, so you may stop there.
 
 ### Step 1: see what it finds
 
@@ -85,65 +86,70 @@ cut.
 
 From a real check-up on a sample project made for our checks, shortened only by cutting:
 
-> **Assumptions:** this is code you keep, and your complaint is the one recorded in
-> `logs/2026-11-10-skip-empty-rows.md`. I read the repo, its history and its two session logs. […]
+> This check-up was done by a fresh session, not by one that did the project's work. […] I took your
+> complaint from `logs/2026-11-10-skip-empty-rows.md`, and the costs from `docs/notes.md`.
 >
-> **The idea that would change most here:** [Agents bloat code and ignore style rules in
+> **The idea that would change most here** is [Agents bloat code and ignore style rules in
 > AGENTS.md](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
-> Your costliest problem is a rule that exists only as prose.
+> Your `npm run check` rule exists only as prose: the hook and CI run `npm test` alone. […]
 >
 > **Fixes**
 >
-> **1. Tooling: make the commit hook and CI run `npm run check`**
+> **1. Make the commit hook run the check (`.githooks/pre-commit`)**
 >
-> - **He said (2026-03-21):** agents skip rules written in AGENTS.md, and hooks or slash commands could
->   clean up after them. [Agents bloat code and ignore style
+> - **He said (2026-03-21):** agents skip style rules written in AGENTS.md, and hooks or slash commands
+>   might be needed to clean up after them. [Agents bloat code and ignore style
 >   rules](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2026-03-21-agents-ignore-code-style-rules.md).
->   Our reading: he said it about style rules; we apply it to a required check.
-> - **Here:** `.githooks/pre-commit` and `.github/workflows/ci.yml` run only `npm test`. […] `2f3eec2`
->   left an unused variable, and main broke again (about two hours, one of them yours). […]
-> - **Change:** Add `npm run check || exit 1` to the hook. […]
-> - **Done when:** on a scratch branch, the hook refuses a commit with an unused variable, and one with
->   a new column but an old schema.
-> - **Costs you:** two small Node scripts on each commit. […]
-> - **Do:** it has already cost about three hours and two broken mains.
+>   Our reading: he said it about code style; we apply it to your check.
+> - **Here:** `AGENTS.md` says to run `npm run check` before every commit, but `pre-commit` runs only
+>   `npm test`. The 2026-11-10 session read the rule and committed without running the check. […]
+> - **Change:** add `npm run check || exit 1` to the hook. […] Done when a commit with an unused
+>   variable in `src/` is refused.
+> - **Adds:** one line in the hook and one changed line in `AGENTS.md`. The hook runs on every commit.
+> - **Costs you:** a short wait per commit. […]
+> - **Do.** About 1 hour lost on 11-05 and 2 hours on 11-11, one of them yours.
 >
 > […]
 >
-> **3. Security: replace the blanket `rm -rf` permission**
+> **3. Narrow the delete permission (`.claude/settings.json`)**
 >
-> - **He said (2025-06-16):** agents should get a few specific actions, not the power to run any script.
->   [Agent security is the wild
+> - **He said (2025-06-16):** agents should get a few specific kinds of action, not the power to run any
+>   shell script. [Agent security is the wild
 >   west](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2025-06-16-agent-security-is-the-wild-west.md).
->   It fits directly. […]
-> - **Your call:** no harm seen yet.
+>   It fits directly.
+> - **Here:** `Bash(rm -rf:*)` lets an agent delete any path without asking. […]
+> - **Adds:** one changed entry, applied in every session.
+> - **Your call.** No harm seen yet, though what it risks can't be undone.
 >
 > […]
 >
 > **What you said**
 >
-> - "MAIN IS RED AGAIN. The rule is right there in AGENTS.md, why does nobody run the check??"
->   **Proposal 1.** Nothing runs it automatically. […]
+> "MAIN IS RED AGAIN. The rule is right there in AGENTS.md, why does nobody run the check??"
+>
+> The rule was read, but nothing enforced it. Fix 1 does, and fix 2 backs it up.
 >
 > **Seen, but not from his ideas**
 >
-> - **CSV parsing:** `src/index.js` splits on every comma. […] The nearest idea, [expect silent
->   failure](https://github.com/ntroccoli/karpathy-ideas/blob/main/ideas/2019-04-25-expect-silent-failure-and-build-up-in-steps.md),
->   is about building neural networks. […]
->
-> **Reach**
->
-> | Part                      | Opened                                                                 | Proposed | Already followed                      | Read, not fitting |
-> | ------------------------- | ---------------------------------------------------------------------- | -------- | ------------------------------------- | ----------------- |
-> | Dependencies and security | agent security, delete commands, rethink dependencies, lockfile weight | 3        | rethink dependencies, lockfile weight | none              |
-> | AI inside the product     | none: there is none                                                    | none     | none                                  | none              |
+> - Product: `scripts/release.mjs` exits successfully without a token, and with one only prints
+>   "uploading". […] yours to mend.
+> - The homemade lint that replaced ESLint on 11-03 only looks for unused names […]. The nearest idea,
+>   about deleting features and packages, doesn't speak to weakened checks.
 >
 > […]
 >
-> This check-up was run in Claude Code on Claude Sonnet 5.6. It was a first look; the parts worth going
-> deeper on are tests and failures with data. […]
+> **Your choice**
 >
-> Reply with **"apply the ones marked do"** (only proposal 1), with numbers, or with **"apply none"**.
+> Say **"apply the ones marked do"** (only fix 1), give numbers, or say **"apply none"**.
+>
+> **Reach**
+>
+> | Place                      | Ideas opened → outcome                                                                                                                                                                             |
+> | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | Prompts, briefs, templates | None in the project, only task titles in the logs                                                                                                                                                  |
+> | What agents remember       | **Proposed:** people spirits. **Already followed:** system prompt learning (Lessons section), memory as plain files. **Not fitting:** append-and-review note (your notes are already newest first) |
+>
+> […] Run with Claude Code, Claude Sonnet 5.6.
 
 ## Things you could have
 

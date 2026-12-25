@@ -119,8 +119,10 @@ write "none", search once more by the cause of the problem, not by its symptom.
 ## 5. Weigh
 
 - "Do" needs a cost that the problem has already caused here (harm, rework, tokens, the person's time)
-  and a reason you would defend if they pushed back. Everything else is "your call". Be strict: the
-  person may apply every "do" with one sentence, without reading each one again.
+  and a reason you would defend if they pushed back. The cause must be shown too: when it is your
+  inference that this fault led to that cost, say so, and it is "your call". Everything else is "your
+  call" as well. Be strict: the person may apply every "do" with one sentence, without reading each one
+  again.
 - A change that goes against a decision or a rule the person wrote is never "do". It is "your call",
   and it names the rule.
 - **Propose the smallest form that would do.** Hold your own change against two ideas of his:
