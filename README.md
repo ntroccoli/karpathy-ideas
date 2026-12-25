@@ -40,8 +40,9 @@ and link to his; the steps are ours.
 
 ### Step 1: see what it finds
 
-Open your agent in the project, in a fresh session, and paste this as it is. A session that already
-holds a long conversation reads all of it again at every step, and it would be checking its own work.
+Paste this, as it is, into the session that works on the project, while you are using it: it knows the
+work, and what you said twice is in it. Take a fresh session when that one has sat idle for hours or is
+nearly full, or when you want a second opinion.
 
 <!-- prompt: review -->
 

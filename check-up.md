@@ -13,9 +13,9 @@ how their work is split and checked, and the person's own habits with AI (step 4
 propose or make a change to the product: its code, its features, its bugs, its dependencies, its tests,
 its data.
 
-Run it in a fresh session. A session that built or runs the project fills gaps from memory and reviews
-its own work, and at every step it reads again all that it already holds. When you are that session, say
-so in the first line of the report, and that a fresh one would see more and read less.
+When you are the session that works on this project, you know the work, and you are judging your own:
+take every fault from a log, a file or a count, never from memory, and say in the first line of the
+report that the session which did the work wrote it. When you are a fresh session, say that instead.
 
 ## 1. Get the ideas
 
