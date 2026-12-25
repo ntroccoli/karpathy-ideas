@@ -30,8 +30,10 @@ from somebody else and a way to send data out are the three parts of the "lethal
 
 In the same session, paste the second text of the [README](../README.md#step-2-make-the-changes): it
 applies the ones marked "do". Or say "apply 1 and 3", or nothing at all: until you say something,
-nothing changes. The agent works on a new branch or after a backup, one proposal at a time, and stops at
-the first check that fails. A "do" has already cost you something in this project and never goes against
+nothing changes. The agent changes only what agents read and how they are set up (instructions, skills,
+templates, notes, settings, hooks), never the product's code. It works in that session, on a new branch
+or after a backup, one proposal at a time. It says first what each change adds, and it stops when a
+change grows past that or at the first check that fails. A "do" has already cost you something in this project and never goes against
 a rule you wrote, because that one sentence applies them all.
 
 In a new session, paste the report and this prompt:
@@ -39,7 +41,7 @@ In a new session, paste the report and this prompt:
 <!-- prompt: apply -->
 
 ```text
-Apply the proposals marked "do" in this review. Follow steps 7 and 8 of https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/check-up.md (download it with curl into a temporary folder outside this project and read it from disk): a new branch or a backup first, one proposal at a time, stop at the first check that fails and leave the later ones unapplied. Before you change a file outside this project, show me the exact text and wait for my yes. Report each check: pass or fail, and the result. Delete the downloaded files when you are done.
+Apply the proposals marked "do" in this review. Follow steps 7 and 8 of https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/check-up.md (download it with curl into a temporary folder outside this project and read it from disk): change only what agents read and how they are set up, never the product's code; a new branch or a backup first, one proposal at a time, in this session; say first what each change adds and stop when it grows past that; stop at the first check that fails and leave the later ones unapplied. Before you change a file outside this project, show me the exact text and wait for my yes. Report each check: pass or fail, and the result. Delete the downloaded files when you are done.
 ```
 
 When it is done, only your changes stay, on the branch or beside the backup the agent names.

@@ -20,8 +20,8 @@ steps. Not affiliated with or endorsed by Andrej Karpathy.
 
 Three ways, the same in `README.md`, `llms.txt`, `checklist.md` and the skills:
 
-1. **A one-time check-up:** the user wants their project held against his ideas, part by part, the
-   way of working with coding agents included. Read `check-up.md` in full: it is the procedure. `checklist.md` holds 17 questions for
+1. **A one-time check-up:** the user wants the way AI is used in their project held against his ideas.
+   It never proposes or makes a change to the product's code. Read `check-up.md` in full: it is the procedure. `checklist.md` holds 17 questions for
    whoever asks for all of them, the record's layout and how to count from session logs.
 2. **Browse or ask:** follow "Browse or ask" in `skills/ideas/SKILL.md`.
 3. **A task at hand:** the user is about to do something. Follow the steps in

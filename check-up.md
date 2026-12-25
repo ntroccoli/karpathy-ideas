@@ -1,15 +1,21 @@
 # The check-up
 
-How to hold a project against Karpathy's ideas, once. This is way 1 of the three ways to use the
-collection: [a one-time check-up, browse or ask, or a task at hand](README.md). The procedure is ours,
-not his. The ideas are his, in our words; each idea file has his quote and the source.
+How to hold the way AI is used in a project against Karpathy's ideas, once. This is way 1 of the three
+ways to use the collection: [a one-time check-up, browse or ask, or a task at hand](README.md). The
+procedure is ours, not his. The ideas are his, in our words; each idea file has his quote and the source.
 
 The person decides. Every proposal is an option, nothing changes without their yes, and nothing of ours
 stays in their project.
 
+**It improves how AI is used in the project, and nothing else.** You read the project to understand it.
+You propose and change only the use of AI: what agents are told, what they remember, what they may do,
+how their work is split and checked, and the person's own habits with AI (step 4 has the list). You never
+propose or make a change to the product: its code, its features, its bugs, its dependencies, its tests,
+its data.
+
 Run it in a fresh session. A session that built or runs the project fills gaps from memory and reviews
-its own work: when you are that session, say so at the top of the report, and that a fresh one would
-see more.
+its own work, and at every step it reads again all that it already holds. When you are that session, say
+so in the first line of the report, and that a fresh one would see more and read less.
 
 ## 1. Get the ideas
 
@@ -31,7 +37,7 @@ Do not ask the person anything, and do not wait: the report is the first thing t
 - When the project says of itself that it is throwaway code, say so and stop
   ([vibe coding](ideas/2025-02-02-vibe-coding-for-throwaway-projects.md)).
 
-## 3. Read the project
+## 3. Read how AI is used here
 
 - The instruction files, skills and settings, in the project and at user level. The written decisions,
   handoffs and lessons.
@@ -58,44 +64,53 @@ Two things before you match anything:
 
 - **List what the person complained about** in the request and in the recent sessions, in their own
   words. Each complaint gets an answer in the report.
-- **Take the problem that cost most and follow it to its cause.** Run the thing, count how often it
-  happens, and look for others of the same kind. A problem that is half understood gets an idea hung on
-  its first fact, and the real fault stays.
+- **Take the problem that cost most and follow it to its cause in the way AI is used:** what the agents
+  were told, what was checked and by whom, what the person had to repeat. Count how often it happens.
+  A problem that is half understood gets an idea hung on its first fact, and the real fault stays.
 
-## 4. Go through the project, part by part
+The product is not gone through. You read its code, its tests and its history as far as the sessions
+and the complaints lead you there, to understand what happened. Do not look for faults in it.
 
-His ideas speak to every part of a project, not only to the way of working. The parts:
+## 4. Hold the use of AI against his ideas
 
-- what it gives its users, and how they see and steer it;
-- its code and its structure;
-- failures and data: what it does when something is wrong, and what it does with its data;
-- dependencies and security: what it pulls in, and what may run and read;
-- tests and proof;
-- docs and knowledge;
-- AI inside the product: its prompts, model calls and evals;
-- the way of working with agents (what you read in step 3).
+The places where AI is used in a project, and the only ones this check-up proposes on:
 
-Skip a part that the project does not have. When the person named parts, go deep in those and say so.
-Otherwise take a first look at each part, and end the report with the parts worth going deep in, for the
-person to pick.
+- what agents are told: instruction files in the project and at user level, skills, subagent files;
+- prompts, briefs and templates that people or agents give to agents;
+- what agents remember: handoffs, notes, lessons, docs written for agents;
+- what agents may do and what holds them: settings, permissions, hooks, the checks they run;
+- how the work is run: which model and effort for which work, when to start fresh, how work is split,
+  checked and accepted;
+- the person's own habits with AI.
 
-For each part:
+The prompts and model calls inside the product are product: leave them out, unless the person names
+them.
 
-1. Go through `index.md` again with only this part in mind, and open every idea that may speak to it:
+Skip a place that the project does not have. When the person named places, go deep in those and say so.
+
+For each place:
+
+1. Go through `index.md` again with only this place in mind, and open every idea that may speak to it:
    rather one too many than one too few. **Read each of those idea files in full.** Follow
    `superseded_by` to his newer view.
-2. Then read the part itself with those ideas in hand: the files, not a summary of them. Run only what
+2. Then read the place itself with those ideas in hand: the files, not a summary of them. Run only what
    the person will not see, hear or lose by: no window, no sound, nothing that takes the keyboard or the
    focus, and no write outside a scratch folder of your own. Do not copy or change the person's own data
-   (saves, records, databases); to try a failure, make a small file of your own. A check that needs more
-   than this is not run: name it in the report, with what it would show.
-3. For each idea you opened, look for the place where it shows here: a file and a line, a command and
-   its output, a count. An idea is proposed when, read in full, it really speaks to that detail.
+   (saves, records, databases). A check that needs more than this is not run: name it in the report,
+   with what it would show.
+3. For each idea you opened, look for the place where it shows here: a file and a line, a session and
+   its date, a count. An idea is proposed when, read in full, it really speaks to that detail.
 4. Keep a list for the report: the ideas opened, proposed, already followed here, and read and not
    fitting.
 
 And the other way round: for each problem you noted in step 3, which idea of his speaks to it? Search
 `index.md` and `ideas/`.
+
+**A fault in the product is evidence, not a proposal.** When the sessions or the complaints led you to
+one, ask: what in the way AI was used let this through? An instruction that was missing or not loaded
+when it was needed, a check that nobody ran, a review that asked nothing in particular. That answer may
+be a proposal. The fault itself gets at most one line in the report, for the person to mend as they see
+fit.
 
 Do not stretch an idea to a detail it does not speak to. A problem that none of his ideas speaks to gets
 one line in the report and no proposal: this check-up proposes only what his ideas bring. Before you
@@ -108,48 +123,58 @@ write "none", search once more by the cause of the problem, not by its symptom.
   person may apply every "do" with one sentence, without reading each one again.
 - A change that goes against a decision or a rule the person wrote is never "do". It is "your call",
   and it names the rule.
-- Put the change where it will hold. A check, a hook or a template that the project already has comes
-  before a line of prose; a line in a file that every session loads comes last.
+- **Propose the smallest form that would do.** Hold your own change against two ideas of his:
+  [count the full cost of a part before you add it](ideas/2022-10-29-count-the-full-cost-of-every-part.md)
+  and [delete on purpose](ideas/2026-07-03-delete-features-code-is-nearly-free.md). In this order: a
+  line changed or deleted where it stands; a line added to a file that is loaded when it is needed; a
+  setting; one more case in a check or a hook that exists. A new hook comes last, and only for a rule
+  that was written and was broken with the rule in view. A line in a file that every session loads
+  costs every session: say so.
+- **Say what the change adds:** which file, about how many lines, who reads or runs it, and how often.
+  A change that needs a new program, or code in the product, is not proposed.
+- **The change is what the idea brings.** Read the idea once more against your change. When he says to
+  keep a note and review it, a change that replaces the note is yours, not his: it is not proposed.
 - Set no size or count limits. Say so when a proposal goes against a habit of the person.
 - Run a new check once and time it, without changing the project, before you state its cost.
 
 ## 6. Report, his ideas first
 
-Keep it short enough to read at once. Every proposal comes from an idea of his: the purpose is not to
-fix the project in general, but to bring his ideas into it. The one exception is the repair of a
-correction (step 3). Open with what you assumed and where the person's complaints come from, in a line
-or two. Then the idea of his that would change most here, named by its title, and why. Then these
-parts, in this order:
+Keep it short enough to read at once. Every proposal comes from an idea of his and is about the use of
+AI: the purpose is not to fix the project, but to bring his ideas into the way AI is used in it. The
+one exception is the repair of a correction (step 3). Open with what you assumed and where the person's
+complaints come from, in a line or two. Then the idea of his that would change most here, named by its
+title, and why. Then these parts, in this order:
 
-1. **Fixes.** An idea of his speaks to a fault that you can show here, in any part of the project. A
-   cost already paid makes it a "do"; without one it is "your call". Name the part in each title.
+1. **Fixes.** An idea of his speaks to a fault in the way AI is used that you can show here. A cost
+   already paid makes it a "do"; without one it is "your call". Name the place in each title.
 2. **Worth trying.** What he brings: a way of working that this person would not have thought of, tied
    to something they do every week, and what it would look like here; never marked "do". Leave out a
    general precaution with nothing seen here. An empty part is a good answer.
 3. **What you said.** The complaints from step 3 that are still open or not proven, each in the person's
-   words with its answer: the number of a proposal, "none of his ideas speaks to this", or "nothing I
-   would defend". The ones that the project already mended go together in one line: "fixed, seen by
-   <what>".
-4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. The costliest
-   problem you followed stands here too, if none of his ideas speaks to it. Each line names the idea
-   that came nearest and, in a few words, why it does not speak to this fault. When it does speak to
-   the fault, it is a proposal.
+   words with its answer: the number of a proposal, "none of his ideas speaks to this", "nothing I
+   would defend", or "this is about the product, not about the use of AI". The ones that the project
+   already mended go together in one line: "fixed, seen by <what>".
+4. **Seen, but not from his ideas.** One line each, with the evidence, and no proposal. A fault in the
+   use of AI that none of his ideas speaks to: name the idea that came nearest and, in a few words, why
+   it does not speak to this fault. When it does speak to the fault, it is a proposal. And a fault in
+   the product that you met on the way: start the line with "Product:", and end it with "yours to
+   mend".
 5. One line on what is fine as it is.
 6. **Your choice.** What the person can say: "apply the ones marked do", numbers, or "apply none". The
    person may stop reading here.
-7. **Reach,** for whoever reads on. One row for each of the eight parts of step 4, by its name: the
-   ideas you opened for it, and of those the ones proposed, already followed here, and read and not
-   fitting, each of the last with its reason in a few words. A part you did not look at keeps its row,
-   with the reason. Then one line: the tool and the model that ran this check-up, as far as you know
-   them. And, when you took a first look only, the parts worth going deep in.
+7. **Reach,** for whoever reads on. One row for each place of step 4, by its name: the ideas you opened
+   for it, and of those the ones proposed, already followed here, and read and not fitting, each of the
+   last with its reason in a few words. A place you did not look at keeps its row, with the reason.
+   Then one line: the tool and the model that ran this check-up, as far as you know them.
 
 Each entry has every line:
 
 ```text
 N. <short title>
    - He said (<date>): <what the summary part of the idea file says he said, in one or two sentences of your own>. [<idea title>](<the address in the idea file, copied>). <"It fits directly." or "Our reading: he said it about <what>; <what we add to it>.">
-   - Here: <what this project does today, with the place: a file and a line, a command and its output, a count; and "known since <when>, from <whom>" when the project or this session had already been told of it>
-   - Change: <the change, and where it lives>. Done when: <the check that proves it>
+   - Here: <what this project does today, with the place: a file and a line, a session and its date, a count; and "known since <when>, from <whom>" when the project or this session had already been told of it>
+   - Change: <the change, and the file it lives in>. Done when: <the check that proves it>
+   - Adds: <which file; about how many lines added, changed or removed; who reads or runs it, and how often>
    - Costs you: <prompts, clicks, waiting, tokens>
    - Do, or your call: <the cost already seen here, or "no cost seen yet">
 ```
@@ -175,8 +200,14 @@ Two last acts before you send the report:
 
 Change nothing before the person answers. "Apply the ones marked do" means every "do" and nothing else;
 numbers mean those; "apply none" means none. Then work on a new branch or after a backup, one proposal
-at a time: make the change, run its check, report the result.
+at a time: say in one line what the change will add, make it, run its check, report the result.
 
+- Change only the places of step 4: instruction files, skills, prompts and templates for agents, notes
+  and handoffs, settings, hooks and the checks that exist. Never the product's code, its tests or its
+  data, and no new program.
+- When a change grows past what its entry said it adds, or turns out to need code, stop. Say what it
+  would take: it is the person's call now.
+- Do the work in this session. Open no other session and hand it to no other agent.
 - Stop at the first check that fails and leave the later proposals unapplied. When the check itself is
   wrong, say why and let the person decide: do not bend the project to satisfy it, and do not change the
   check yourself.

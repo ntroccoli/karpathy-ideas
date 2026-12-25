@@ -1,8 +1,8 @@
 # Karpathy Ideas
 
-Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that holds your
-project against them, part by part. Paste one prompt and read what it finds; paste a second one and it
-makes the changes. It asks you nothing.
+Andrej Karpathy's public ideas on working with LLMs and agents, and a one-time check-up that holds the
+way AI is used in your project against them. Paste one prompt and read what it finds; paste a second one
+and it makes the changes. It asks you nothing, and it never touches your product's code.
 
 **Unofficial.** Karpathy did not write, review or endorse this. The summaries are in our own words
 and link to his; the steps are ours.
@@ -15,19 +15,22 @@ and link to his; the steps are ours.
 
 <a id="2-a-project-review"></a><a id="step-1-review-first-time-or-again"></a><a id="step-3-revisit-later"></a>
 
-- **What it does:** your agent first reads the list of his ideas, one line each. Then it goes through
-  your project part by part: what it gives its users, its code, failures and data, dependencies and
-  security, tests, docs, AI inside the product, and how you work with coding agents on it. For each part
-  it opens the ideas that may speak to it, reads them whole, and looks for the place where each one
-  shows.
+- **What it does:** your agent first reads the list of his ideas, one line each. Then it reads how AI
+  is used in your project: what your agents are told (instructions, skills, briefs), what they remember,
+  what they may do and what checks them, how the work is split and accepted, and what you had to say
+  twice in your sessions. For each of these it opens the ideas that may speak to it, reads them whole,
+  and looks for the place where each one shows.
+- **It never touches your product.** It reads your code as far as it must to understand what happened.
+  It proposes and changes only how AI is used: instructions, skills, templates, notes, settings, hooks.
+  A bug it meets on the way gets one line, for you to mend as you see fit.
 - **It asks you nothing.** What the project is for and what has annoyed you lately it takes from the
   project's own files and sessions, and it says at the top what it assumed. You may add a line of your
   own after the prompt, such as "What annoys me most is ...".
 - **What you get:** proposals that each come from an idea of his: what he said, with the date and the
-  link, the place in your project, the change and what it costs you. A fault that none of his ideas
-  speaks to gets one line and no proposal: the purpose is to bring his ideas into your project, not to
-  fix it in general. The report ends with its reach: the ideas it opened for each part, and the parts it
-  did not look at.
+  link, the place in your project, the change, what it adds (which file, about how many lines) and what
+  it costs you. A fault that none of his ideas speaks to gets one line and no proposal: the purpose is
+  to bring his ideas into the way you use AI, not to fix your project. The report ends with its reach:
+  the ideas it opened for each place, and the places it did not look at.
 - **What you end up with:** the changes you chose, each with its check, and nothing of ours: no
   record, no plugin, no line that names this project.
 - **What it does not promise:** fewer tokens.
@@ -37,12 +40,13 @@ and link to his; the steps are ours.
 
 ### Step 1: see what it finds
 
-Open your agent in the project, best in a fresh session, and paste this as it is:
+Open your agent in the project, in a fresh session, and paste this as it is. A session that already
+holds a long conversation reads all of it again at every step, and it would be checking its own work.
 
 <!-- prompt: review -->
 
 ```text
-Do a one-time check-up of this project against Karpathy's ideas, and of how I work with coding agents in it. Ask me nothing. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete what you downloaded before you report.
+Do a one-time check-up of how AI is used in this project, against Karpathy's ideas: how I work with coding agents here, what they are told and how their work is checked. Not the product's code. Ask me nothing. Download https://raw.githubusercontent.com/ntroccoli/karpathy-ideas/main/llms.txt with curl into a temporary folder outside this project, and follow it. Download the files it names the same way and read them from disk, in full: a web fetch gives a summary, not the text. Change nothing until I choose. Delete what you downloaded before you report.
 ```
 
 You get numbered proposals, each marked "do" or "your call". A "do" has already cost you something in
@@ -55,18 +59,19 @@ Read the list. Then paste this in the same session:
 <!-- prompt: apply-do -->
 
 ```text
-Apply the ones marked do. Work on a new branch or after a backup, one change at a time. Run its check, and stop at the first check that fails: tell me why, and do not bend the check. Before you change a file outside this project, show me the exact text and wait for my yes. Before you cut or move instructions, list each sentence that leaves and where it goes. At the end tell me what changed, what each check showed, and where the branch or the backup is.
+Apply the ones marked do, in this session. Change only what agents read and how they are set up (instructions, skills, templates, notes, settings, hooks), never the product's code. Work on a new branch or after a backup, one change at a time. Say first what each change adds, and stop when it grows past that. Run its check, and stop at the first check that fails: tell me why, and do not bend the check. Before you change a file outside this project, show me the exact text and wait for my yes. Before you cut or move instructions, list each sentence that leaves and where it goes. At the end tell me what changed, what each check showed, and where the branch or the backup is.
 ```
 
 To choose yourself, write "Apply 1 and 3." in place of the first sentence. To change nothing, you are
 finished: nothing of ours is in your project.
 
-![The check-up: paste one prompt, the agent reads your project part by part with his ideas in hand and asks nothing, you pick changes, a second paste applies them. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
+![The check-up: paste one prompt, the agent reads how AI is used in your project with his ideas in hand and asks nothing, you pick changes, a second paste applies them. Two more ways: browse or ask, and a task at hand. Changes only after your yes.](.github/three-ways.svg)
 
 - **It reads private files:** [what the agent can see and how to limit it](docs/review.md#what-the-agent-can-see).
 - **Will you run it again?** Ask the agent to keep a record ([details](docs/review.md)).
-- **Only some parts:** add "Go deep in: the code, the tests." after the prompt. Without it you get a first
-  look at every part, and the report says where going deep would pay.
+- **Only some places:** add "Go deep in: the skills, the briefs." after the prompt.
+- **The prompts inside your product** (the ones your own software sends to a model) are product, so it
+  leaves them out. To have them looked at, add "Look at the product's prompts too." after the prompt.
 - **All 17 questions:** the check-up starts from his ideas, not from a list of questions. To have the 17
   questions of the [checklist](checklist.md) measured as well, add "Ask all 17." after the prompt
   ([details](docs/review.md#all-17-questions)).
